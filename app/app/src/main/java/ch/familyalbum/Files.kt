@@ -174,6 +174,8 @@ private fun turn(exif: ExifInterface?): Matrix? = when (exif?.getAttributeInt(Ex
 fun decode(bytes: ByteArray): Bitmap? = try {
     if (Build.VERSION.SDK_INT >= 28) {
         ImageDecoder.decodeBitmap(ImageDecoder.createSource(ByteBuffer.wrap(bytes))) { decoder, info, _ ->
+            // Many pictures lack their last bytes, often unnoticed for years. What is there counts.
+            decoder.setOnPartialImageListener { true }
             val longest = maxOf(info.size.width, info.size.height)
             if (longest > SHOWN) decoder.setTargetSize((info.size.width.toLong() * SHOWN / longest).toInt().coerceAtLeast(1), (info.size.height.toLong() * SHOWN / longest).toInt().coerceAtLeast(1))
         }

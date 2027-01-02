@@ -8,6 +8,8 @@ use std::rc::Rc;
 const NAME: &str = "org.freedesktop.portal.Flatpak";
 const PATH: &str = "/org/freedesktop/portal/Flatpak";
 const MONITOR: &str = "org.freedesktop.portal.Flatpak.UpdateMonitor";
+/// Where the newest version is named, by the hash flatpak knows it by.
+const NEWEST: &str = "https://amadeus-shift.github.io/leporello/repo/refs/heads/app";
 /// How far flatpak is. Nothing to do counts as done: a software centre was faster, and only the start is missing.
 const RUNNING: u32 = 0;
 const FAILED: u32 = 3;
@@ -21,6 +23,19 @@ async fn call(bus: &gio::DBusConnection, path: &str, interface: &str, method: &s
 
 fn nothing() -> glib::Variant {
     glib::VariantDict::new(None).end()
+}
+
+/// Flatpak first looks after half an hour. Nobody waits that long in front of a window, so the app looks itself when it opens.
+fn newer() -> Option<bool> {
+    let about = glib::KeyFile::new();
+    about.load_from_file("/.flatpak-info", glib::KeyFileFlags::NONE).ok()?;
+    let here = |key| about.string("Instance", key).ok();
+    let address = format!("{NEWEST}/{ID}/{}/{}", here("arch")?, here("branch")?);
+    let agent: ureq::Agent = ureq::Agent::config_builder().timeout_global(Some(std::time::Duration::from_secs(20))).build().into();
+    let newest = agent.get(&address).call().ok()?.body_mut().with_config().limit(100).read_to_string().ok()?;
+    let newest = newest.trim();
+    // Anything but a hash is an error page.
+    (newest.len() == 64 && newest.bytes().all(|b| b.is_ascii_hexdigit())).then_some(newest != here("app-commit")?)
 }
 
 /// Fills the banner as long as the app runs. `failed` tells the person that it did not work.
@@ -53,6 +68,11 @@ pub async fn watch(banner: adw::Banner, failed: impl Fn(&str) + 'static) -> Resu
                     trouble();
                 }
             }));
+        }));
+        glib::spawn_future_local(glib::clone!(#[strong] offer, async move {
+            if gio::spawn_blocking(newer).await.ok().flatten() == Some(true) {
+                offer();
+            }
         }));
         while let Ok(news) = news.recv().await {
             match news {

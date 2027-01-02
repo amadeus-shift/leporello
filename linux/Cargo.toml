@@ -19,6 +19,7 @@ gtk = { package = "gtk4", version = "0.11", features = ["v4_20"] }
 image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
 kamadak-exif = "0.6"
 qrcode = { version = "0.14", default-features = false }
+ureq = { version = "3", default-features = false, features = ["rustls"] }
 
 [patch.crates-io]
 # The same as in ../node/Cargo.toml.
