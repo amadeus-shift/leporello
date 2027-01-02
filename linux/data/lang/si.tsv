@@ -5,39 +5,72 @@ Scan Code	කේතය ස්කෑන් කරන්න
 Leporello is running already without a window.	Leporello දැනටමත් කවුළුවක් නැතිව ධාවනය වේ.
 The original has not arrived completely yet.	මුල් ගොනුව තවම සම්පූර්ණයෙන් පැමිණ නැත.
 This format cannot be read here.	මේ ආකෘතිය මෙහි කියවිය නොහැක.
+Delete {} Picture for Everyone?	පින්තූර {}ක් සැමටම මකන්නද?
+Delete {} Pictures for Everyone?	පින්තූර {}ක් සැමටම මකන්නද?
+They disappear for everyone in the family.	ඒවා පවුලේ සැමටම නැති වී යයි.
+Bin	කුණු කූඩය
+Gone for good in {} days	දින {}කින් සදහටම නැති වේ
+Delete for Everybody	සැමටම මකන්න
+Export	නිර්යාත කරන්න
+{0} of {1} pictures	පින්තූර {1} න් {0}
+Exported	නිර්යාත විය
+Move {} Picture	පින්තූර {}ක් ගෙන යන්න
+Move {} Pictures	පින්තූර {}ක් ගෙන යන්න
+New Album	නව ඇල්බමය
+Only Timeline	කාලරේඛාව පමණි
+Not in Any Album	කිසිම ඇල්බමයක නැත
+Taken	ගත් දිනය
+Added By	එක් කළේ
+Album	ඇල්බමය
+None	කිසිවක් නැත
+Size	ප්‍රමාණය
+Arrived with {0} of {1}	{1} න් {0}ක් සමඟ පැමිණියා
+Has It	ලැබී ඇත
+On Its Way	එමින් පවතී
+Info	තොරතුරු
+Rename	නම වෙනස් කරන්න
+Take Off This Device	මේ උපාංගයෙන් ඉවත් කරන්න
+This frees {0}. The family keeps “{1}”, and you can get it back.	මෙයින් {0} නිදහස් වේ. පවුල “{1}” තබා ගන්නා අතර, ඔබට එය ආපසු ගත හැක.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	පින්තූර {}ක් සැමටම නැති වී යයි. පරිපාලකයන්ට දින 30ක් යනතුරු ඇල්බමය ආපසු ගත හැක.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	පින්තූර {}ක් සැමටම නැති වී යයි. පරිපාලකයන්ට දින 30ක් යනතුරු ඇල්බමය ආපසු ගත හැක.
+Delete “{}” for Everybody?	“{}” සැමටම මකන්නද?
+More	තවත්
+Done	නිමයි
+Name of the Album	ඇල්බමයේ නම
+Get “{}” Back?	“{}” ආපසු ගන්නද?
+Cancel	අවලංගු කරන්න
+Get It	ගෙන්වන්න
 %-d %B %Y	%-d %B %Y
 Still Empty	තවම හිස්
 Drag pictures or videos here or open them with the plus.	පින්තූර හෝ වීඩියෝ මෙහි ඇද දමන්න, නැතහොත් එකතු ලකුණෙන් විවෘත කරන්න.
 No Results Found	ප්‍රතිඵල හමු නොවීය
 Search for an album, a month or a person.	ඇල්බමයක්, මාසයක් හෝ පුද්ගලයෙකු සොයන්න.
+Select	තෝරන්න
+Into Album	ඇල්බමයට
+picture	පින්තූරය
+pictures	පින්තූර
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	වීඩියෝව
 Photo	ඡායාරූපය
 Text for the Album	ඇල්බමය සඳහා පෙළ
 Write Text	යමක් ලියන්න
-No Comments Yet	තවම අදහස් නැත
-Write a Comment	අදහසක් ලියන්න
-Send	යවන්න
 Cannot Be Shown Here	මෙහි පෙන්විය නොහැක
 The original is here and can be saved.	මුල් ගොනුව මෙහි ඇති අතර සුරැකිය හැක.
 Previous Picture	පෙර පින්තූරය
 Next Picture	ඊළඟ පින්තූරය
 Save Original	මුල් ගොනුව සුරකින්න
+Other Album	වෙනත් ඇල්බමයක්
+Use as Cover	කවරය ලෙස තබන්න
 Comments	අදහස්
 Original saved	මුල් ගොනුව සුරැකිණි
 No Albums Yet	තවම ඇල්බම නැත
-picture	පින්තූරය
-pictures	පින්තූර
+Being Left	හැර යමින්
 Add Pictures to This Album	මේ ඇල්බමයට පින්තූර එක් කරන්න
-New Album	නව ඇල්බමය
 Create	සාදන්න
 Name	නම
 The bin is empty.	කුණු කූඩය හිස්ය.
-Gone for good in {} days	දින {}කින් සදහටම නැති වේ
 Bring Back	ආපසු ගන්න
-Bin	කුණු කූඩය
 Your photos, only on your devices.	ඔබේ ඡායාරූප, ඔබේ උපාංගවල පමණයි.
-Delete for Everybody	සැමටම මකන්න
 Invite	ආරාධනා කරන්න
 Start	ආරම්භ කරන්න
 Join	එක්වන්න
@@ -65,7 +98,6 @@ Later	පසුව
 Decline	ප්‍රතික්ෂේප කරන්න
 Add	එක් කරන්න
 Let In	ඇතුළු වීමට දෙන්න
-Cancel	අවලංගු කරන්න
 Delete “{}” from This Device?	“{}” මේ උපාංගයෙන් මකන්නද?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	ඔබ තවදුරටත් මේ පවුලේ නැත. මෙහි ඇති දේ සදහටම නැති වේ. අනෙක් අය සියල්ල තබා ගනී.
 Delete	මකන්න
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ප
 Leave “{}”?	“{}” හැර යන්නද?
 Leave	හැර යන්න
 New Head Admin	නව ප්‍රධාන පරිපාලක
-Delete “{}” for Everybody?	“{}” සැමටම මකන්නද?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	පවුල මෙතැනින් වහාම නැති වී යයි. අනෙක් අයගේ උපාංගවල සියලු ඇල්බම සහ පින්තූර දින 30කින් මැකේ. එතෙක් ඔබට මෙය ආපසු හැරවිය හැක.
 Your Name	ඔබේ නම
 Name and Picture	නම සහ පින්තූරය
-Done	නිමයි
 Name of the Family or Group	පවුලේ හෝ කණ්ඩායමේ නම
 No Longer Admin	තවදුරටත් පරිපාලක නොවේ
 Hand the Head Role to {}?	ප්‍රධාන භූමිකාව {} වෙත භාර දෙන්නද?
@@ -114,6 +144,15 @@ Scan with the Camera	කැමරාවෙන් ස්කෑන් කරන්
 {} invites you to “{}”.	{} ඔබට “{}” වෙත ආරාධනා කරයි.
 There is no code in this picture.	මේ පින්තූරයේ කේතයක් නැත.
 An admin still has to confirm you.	තවමත් පරිපාලකයෙකු ඔබව තහවුරු කළ යුතුයි.
+No Comments Yet	තවම අදහස් නැත
+Write a Comment	අදහසක් ලියන්න
+Send	යවන්න
+React with {}	{} සමඟ ප්‍රතිචාර දක්වන්න
+edited	සංස්කරණය කළ
+Reply to {}	{} වෙත පිළිතුරු දෙන්න
+Reply	පිළිතුරු දෙන්න
+Edit	සංස්කරණය
+Delete Comment?	අදහස මකන්නද?
 {} changed your text	{} ඔබේ පෙළ වෙනස් කළා
 Edit Text	පෙළ සංස්කරණය කරන්න
 Text	පෙළ
@@ -154,7 +193,6 @@ Family	පවුල
 Album, month or person	ඇල්බමය, මාසය හෝ පුද්ගලයා
 _New Album…	නව ඇල්බමය… (_N)
 Add Pictures	පින්තූර එක් කරන්න
-More	තවත්
 Main Menu	ප්‍රධාන මෙනුව
 Search	සොයන්න
 Families	පවුල්

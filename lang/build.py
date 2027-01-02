@@ -58,6 +58,11 @@ def holes(text):
     return sorted(re.findall(r'%\d\$[sd]|%d|\{\d?\}', text))
 
 
+def desk_holes(text):
+    """As GNOME writes the same text: {} for a single value, {0} and {1} for several."""
+    return re.sub(r'%(\d)\$[sd]', lambda m: '{%d}' % (int(m[1]) - 1) if '%2$' in text else '{}', text)
+
+
 def source():
     lines = []
     for key, text in android():
@@ -75,21 +80,25 @@ def build():
     english, desk, bad, codes = dict(android()), gnome(), 0, []
     twins = {}
     for key, text in english.items():
-        many = text if isinstance(text, str) else text['other']
-        twins.setdefault(many.replace('%1$d', '{}').replace('%1$s', '{}').lower(), key if isinstance(text, str) else key + '.other')
+        for form, words in ({'': text} if isinstance(text, str) else {'.other': text['other'], '.one': text['one']}).items():
+            twins.setdefault(desk_holes(words).lower(), key + form)
     for file in sorted(LANG.glob('*.txt')):
         code = file.stem
         have = dict(l.split('\t', 1) for l in file.read_text().splitlines() if '\t' in l)
-        problems, out = [], []
+        problems, out, ones = [], [], set()
 
         # What Android already says in this language, GNOME need not have again.
-        said = have if code not in BY_HAND else {k if isinstance(t, str) else k + '.other': t if isinstance(t, str) else t['other'] for k, t in android(code)}
+        said = have if code not in BY_HAND else {k + form: words for k, t in android(code) for form, words in ({'': t} if isinstance(t, str) else {'.' + q: w for q, w in t.items()}).items()}
         for key, text in desk.items():
             twin = twins.get(text.lower())
             if key not in have and twin:
                 form = twin.replace('.other', '.many') if code in ('ru', 'uk', 'be', 'pl') else twin
+                if form not in said:  # no form of its own for one
+                    form = form.replace('.one', '.other')
                 if form in said:
-                    have[key] = said[form].replace('%1$d', '{}').replace('%1$s', '{}')
+                    have[key] = desk_holes(said[form])
+                    if form.endswith('.one'):
+                        ones.add(key)
 
         def check(key, source, optional='', other=None):
             text = have.get(key, '').strip()
@@ -115,7 +124,7 @@ def build():
                     if t := check(f'{key}.{form}', full, number if form in ('zero', 'one', 'two') and code not in WIDE else '', full if code in WIDE else source):
                         items.append(f'        <item quantity="{form}">{escape(t)}</item>')
                 out.append(f'    <plurals name="{key[2:]}">\n' + '\n'.join(items) + '\n    </plurals>')
-        rows = [f'{t}\t{have_t}' for k, t in desk.items() if (have_t := check(k, t))]
+        rows = [f'{t}\t{have_t}' for k, t in desk.items() if (have_t := check(k, t, '{}' if k in ones else ''))]
         unknown = [k for k in have if k.split('.')[0] not in english and k not in desk]
         if unknown:
             problems.append(f'unknown keys: {unknown[:5]}')

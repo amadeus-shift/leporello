@@ -5,39 +5,72 @@ Scan Code	Кодты сканерлеу
 Leporello is running already without a window.	Leporello терезесіз іске қосылып тұр.
 The original has not arrived completely yet.	Түпнұсқа әлі толық келген жоқ.
 This format cannot be read here.	Бұл пішімді мұнда оқу мүмкін емес.
+Delete {} Picture for Everyone?	{} сурет барлығынан жойылсын ба?
+Delete {} Pictures for Everyone?	{} сурет барлығынан жойылсын ба?
+They disappear for everyone in the family.	Олар отбасындағы барлық адамнан жоғалады.
+Bin	Себет
+Gone for good in {} days	{} күннен кейін біржола жойылады
+Delete for Everybody	Барлығынан жою
+Export	Экспорттау
+{0} of {1} pictures	{1} суреттің {0}
+Exported	Экспортталды
+Move {} Picture	{} суретті жылжыту
+Move {} Pictures	{} суретті жылжыту
+New Album	Жаңа альбом
+Only Timeline	Тек уақыт желісінде
+Not in Any Album	Ешбір альбомда емес
+Taken	Түсірілген
+Added By	Қосқан
+Album	Альбом
+None	Жоқ
+Size	Өлшемі
+Arrived with {0} of {1}	Жетті: {0} / {1}
+Has It	Бар
+On Its Way	Жолда
+Info	Ақпарат
+Rename	Атын өзгерту
+Take Off This Device	Осы құрылғыдан алып тастау
+This frees {0}. The family keeps “{1}”, and you can get it back.	Бұл {0} босатады. «{1}» отбасында қалады және оны қайтара аласыз.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} сурет барлығынан жоғалады. Әкімшілер альбомды 30 күн ішінде қайтара алады.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} сурет барлығынан жоғалады. Әкімшілер альбомды 30 күн ішінде қайтара алады.
+Delete “{}” for Everybody?	«{}» барлығынан жойылсын ба?
+More	Тағы
+Done	Дайын
+Name of the Album	Альбом атауы
+Get “{}” Back?	«{}» қайтарылсын ба?
+Cancel	Бас тарту
+Get It	Жүктеп алу
 %-d %B %Y	%Y ж. %-d %B
 Still Empty	Әзірге бос
 Drag pictures or videos here or open them with the plus.	Суреттер мен бейнелерді осында сүйреп әкеліңіз немесе плюс арқылы ашыңыз.
 No Results Found	Нәтиже табылмады
 Search for an album, a month or a person.	Альбом, ай немесе адамды іздеңіз.
+Select	Таңдау
+Into Album	Альбомға
+picture	сурет
+pictures	сурет
 %A, %-d %B %Y	%Y ж. %-d %B, %A
 Video	Бейне
 Photo	Фото
 Text for the Album	Альбомға мәтін
 Write Text	Мәтін жазу
-No Comments Yet	Әзірге пікір жоқ
-Write a Comment	Пікір жазу
-Send	Жіберу
 Cannot Be Shown Here	Мұнда көрсету мүмкін емес
 The original is here and can be saved.	Түпнұсқа осында, оны сақтауға болады.
 Previous Picture	Алдыңғы сурет
 Next Picture	Келесі сурет
 Save Original	Түпнұсқаны сақтау
+Other Album	Басқа альбом
+Use as Cover	Мұқаба ету
 Comments	Пікірлер
 Original saved	Түпнұсқа сақталды
 No Albums Yet	Әзірге альбом жоқ
-picture	сурет
-pictures	сурет
+Being Left	Шығып жатырсыз
 Add Pictures to This Album	Осы альбомға суреттер қосу
-New Album	Жаңа альбом
 Create	Жасау
 Name	Атауы
 The bin is empty.	Себет бос.
-Gone for good in {} days	{} күннен кейін біржола жойылады
 Bring Back	Қалпына келтіру
-Bin	Себет
 Your photos, only on your devices.	Фотосуреттеріңіз тек өз құрылғыларыңызда.
-Delete for Everybody	Барлығынан жою
 Invite	Шақыру
 Start	Құру
 Join	Қосылу
@@ -65,7 +98,6 @@ Later	Кейінірек
 Decline	Қабылдамау
 Add	Қосу
 Let In	Кіргізу
-Cancel	Бас тарту
 Delete “{}” from This Device?	«{}» осы құрылғыдан жойылсын ба?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Сіз енді бұл отбасында емессіз. Мұнда барлары біржола жойылады. Басқаларда бәрі қалады.
 Delete	Жою
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	О�
 Leave “{}”?	«{}» ішінен шығасыз ба?
 Leave	Шығу
 New Head Admin	Жаңа бас әкімші
-Delete “{}” for Everybody?	«{}» барлығынан жойылсын ба?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Отбасы мұнан бірден жоғалады. Басқалардың құрылғыларында барлық альбом мен сурет 30 күннен кейін жойылады. Оған дейін бас тарта аласыз.
 Your Name	Атыңыз
 Name and Picture	Аты мен суреті
-Done	Дайын
 Name of the Family or Group	Отбасының немесе топтың атауы
 No Longer Admin	Енді әкімші емес
 Hand the Head Role to {}?	Бас әкімші рөлі {} дегенге берілсін бе?
@@ -114,6 +144,15 @@ Scan with the Camera	Камерамен сканерлеу
 {} invites you to “{}”.	{} сізді «{}» тобына шақырады.
 There is no code in this picture.	Бұл суретте код жоқ.
 An admin still has to confirm you.	Әкімші сізді әлі растауы керек.
+No Comments Yet	Әзірге пікір жоқ
+Write a Comment	Пікір жазу
+Send	Жіберу
+React with {}	{} реакциясын қою
+edited	өңделген
+Reply to {}	{} үшін жауап
+Reply	Жауап беру
+Edit	Өңдеу
+Delete Comment?	Пікір жойылсын ба?
 {} changed your text	{} мәтініңізді өзгертті
 Edit Text	Мәтінді өзгерту
 Text	Мәтін
@@ -154,7 +193,6 @@ Family	Отбасы
 Album, month or person	Альбом, ай немесе адам
 _New Album…	_Жаңа альбом…
 Add Pictures	Суреттер қосу
-More	Тағы
 Main Menu	Басты мәзір
 Search	Іздеу
 Families	Отбасылар

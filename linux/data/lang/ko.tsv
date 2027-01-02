@@ -5,39 +5,72 @@ Scan Code	코드 스캔
 Leporello is running already without a window.	Leporello가 이미 창 없이 실행 중이에요.
 The original has not arrived completely yet.	원본이 아직 다 도착하지 않았어요.
 This format cannot be read here.	이 형식은 여기에서 읽을 수 없어요.
+Delete {} Picture for Everyone?	모두에게서 사진 {}장을 삭제할까요?
+Delete {} Pictures for Everyone?	모두에게서 사진 {}장을 삭제할까요?
+They disappear for everyone in the family.	가족 모두에게서 사라져요.
+Bin	휴지통
+Gone for good in {} days	{}일 후 완전히 삭제
+Delete for Everybody	모두에게서 삭제
+Export	내보내기
+{0} of {1} pictures	사진 {0}/{1}장
+Exported	내보냈어요
+Move {} Picture	사진 {}장 이동
+Move {} Pictures	사진 {}장 이동
+New Album	새 앨범
+Only Timeline	타임라인만
+Not in Any Album	어느 앨범에도 넣지 않음
+Taken	촬영 날짜
+Added By	추가한 사람
+Album	앨범
+None	없음
+Size	크기
+Arrived with {0} of {1}	{1} 중 {0}에 도착
+Has It	받았어요
+On Its Way	가는 중
+Info	정보
+Rename	이름 바꾸기
+Take Off This Device	이 기기에서 빼기
+This frees {0}. The family keeps “{1}”, and you can get it back.	{0}가 확보돼요. ‘{1}’ 앨범은 가족에게 남고 다시 가져올 수 있어요.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	사진 {}장이 모두에게서 사라져요. 관리자는 30일 동안 앨범을 복원할 수 있어요.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	사진 {}장이 모두에게서 사라져요. 관리자는 30일 동안 앨범을 복원할 수 있어요.
+Delete “{}” for Everybody?	모두에게서 ‘{}’ 삭제할까요?
+More	더보기
+Done	완료
+Name of the Album	앨범 이름
+Get “{}” Back?	‘{}’ 다시 가져올까요?
+Cancel	취소
+Get It	가져오기
 %-d %B %Y	%Y년 %-m월 %-d일
 Still Empty	아직 비어 있어요
 Drag pictures or videos here or open them with the plus.	사진이나 동영상을 여기로 끌어오거나 더하기 버튼으로 여세요.
 No Results Found	결과 없음
 Search for an album, a month or a person.	앨범, 월 또는 사람을 검색하세요.
+Select	선택
+Into Album	앨범에 넣기
+picture	장의 사진
+pictures	장의 사진
 %A, %-d %B %Y	%Y년 %-m월 %-d일 %A
 Video	동영상
 Photo	사진
 Text for the Album	앨범에 넣을 글
 Write Text	글쓰기
-No Comments Yet	아직 댓글이 없어요
-Write a Comment	댓글 쓰기
-Send	보내기
 Cannot Be Shown Here	여기에서는 표시할 수 없어요
 The original is here and can be saved.	원본이 여기에 있어 저장할 수 있어요.
 Previous Picture	이전 사진
 Next Picture	다음 사진
 Save Original	원본 저장
+Other Album	다른 앨범
+Use as Cover	표지로 사용
 Comments	댓글
 Original saved	원본을 저장했어요
 No Albums Yet	아직 앨범이 없어요
-picture	장의 사진
-pictures	장의 사진
+Being Left	나가는 중
 Add Pictures to This Album	이 앨범에 사진 추가
-New Album	새 앨범
 Create	만들기
 Name	이름
 The bin is empty.	휴지통이 비어 있어요.
-Gone for good in {} days	{}일 후 완전히 삭제
 Bring Back	복원
-Bin	휴지통
 Your photos, only on your devices.	내 사진은 내 기기에만.
-Delete for Everybody	모두에게서 삭제
 Invite	초대
 Start	만들기
 Join	참여
@@ -65,7 +98,6 @@ Later	나중에
 Decline	거절
 Add	추가
 Let In	들이기
-Cancel	취소
 Delete “{}” from This Device?	이 기기에서 ‘{}’ 삭제할까요?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	더 이상 이 가족에 속해 있지 않아요. 여기 있는 것은 완전히 사라져요. 다른 사람들은 모두 그대로 가지고 있어요.
 Delete	삭제
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	이
 Leave “{}”?	‘{}’에서 나갈까요?
 Leave	나가기
 New Head Admin	새 대표 관리자
-Delete “{}” for Everybody?	모두에게서 ‘{}’ 삭제할까요?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	이 가족은 여기에서 바로 사라져요. 다른 사람들의 기기에서는 30일 후 모든 앨범과 사진이 삭제돼요. 그전까지는 취소할 수 있어요.
 Your Name	내 이름
 Name and Picture	이름과 사진
-Done	완료
 Name of the Family or Group	가족 또는 그룹 이름
 No Longer Admin	관리자 해제
 Hand the Head Role to {}?	{}님에게 대표 관리자를 넘길까요?
@@ -114,6 +144,15 @@ Scan with the Camera	카메라로 스캔
 {} invites you to “{}”.	{}님이 ‘{}’에 초대했어요.
 There is no code in this picture.	이 사진에는 코드가 없어요.
 An admin still has to confirm you.	아직 관리자가 나를 확인해야 해요.
+No Comments Yet	아직 댓글이 없어요
+Write a Comment	댓글 쓰기
+Send	보내기
+React with {}	{}(으)로 반응하기
+edited	수정됨
+Reply to {}	{}님에게 답글
+Reply	답글
+Edit	수정
+Delete Comment?	댓글을 삭제할까요?
 {} changed your text	{}님이 내 글을 수정했어요
 Edit Text	글 수정
 Text	글
@@ -154,7 +193,6 @@ Family	가족
 Album, month or person	앨범, 월 또는 사람
 _New Album…	새 앨범(_N)…
 Add Pictures	사진 추가
-More	더보기
 Main Menu	기본 메뉴
 Search	검색
 Families	가족

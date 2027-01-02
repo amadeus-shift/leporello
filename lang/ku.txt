@@ -502,3 +502,4 @@ g_6e858c	Guhertoyeke nû heye
 g_c1c100	Nû bike
 g_10814f	Tê nûkirin. Piştre Leporello ji nû ve vedibe.
 g_6982fd	Nûvekirin bi ser neket
+g_a61ab1	Ji vê cîhazê rake

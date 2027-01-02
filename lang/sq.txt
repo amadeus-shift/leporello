@@ -502,3 +502,4 @@ g_6e858c	Ka një version të ri
 g_c1c100	Përditëso
 g_10814f	Po përditësohet. Pastaj Leporello hapet sërish.
 g_6982fd	Përditësimi nuk funksionoi
+g_a61ab1	Hiqe nga kjo pajisje

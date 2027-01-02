@@ -5,39 +5,72 @@ Scan Code	کۆد سکان بکە
 Leporello is running already without a window.	Leporello پێشتر بەبێ پەنجەرە کاردەکات.
 The original has not arrived completely yet.	ڕەسەنەکە هێشتا بە تەواوی نەگەیشتووە.
 This format cannot be read here.	ئەم جۆرە لێرە ناخوێندرێتەوە.
+Delete {} Picture for Everyone?	{} وێنە بۆ هەمووان بسڕێتەوە؟
+Delete {} Pictures for Everyone?	{} وێنە بۆ هەمووان بسڕێنەوە؟
+They disappear for everyone in the family.	بۆ هەموو کەسێکی خێزان نامێنن.
+Bin	تەنەکەی خۆڵ
+Gone for good in {} days	دوای {} ڕۆژ بۆ هەمیشە نامێنێت
+Delete for Everybody	بۆ هەمووان بیسڕەوە
+Export	هەناردەکردن
+{0} of {1} pictures	{0} لە {1} وێنە
+Exported	هەناردە کرا
+Move {} Picture	{} وێنە بگوازەرەوە
+Move {} Pictures	{} وێنە بگوازەرەوە
+New Album	ئەلبوومی نوێ
+Only Timeline	تەنها هێڵی کات
+Not in Any Album	لە هیچ ئەلبوومێکدا نییە
+Taken	گیراوە
+Added By	زیادکراوە لەلایەن
+Album	ئەلبووم
+None	هیچ
+Size	قەبارە
+Arrived with {0} of {1}	گەیشتن: {0} لە {1}
+Has It	پێی گەیشتووە
+On Its Way	لە ڕێگایە
+Info	زانیاری
+Rename	ناو بگۆڕە
+Take Off This Device	لەم ئامێرە لایبە
+This frees {0}. The family keeps “{1}”, and you can get it back.	ئەمە {0} بەتاڵ دەکات. خێزان «{1}» دەهێڵێتەوە و دەتوانیت بیهێنیتەوە.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} وێنە بۆ هەمووان نامێنێت. بەڕێوەبەرەکان دەتوانن تا ٣٠ ڕۆژ ئەلبوومەکە بگەڕێننەوە.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} وێنە بۆ هەمووان نامێنن. بەڕێوەبەرەکان دەتوانن تا ٣٠ ڕۆژ ئەلبوومەکە بگەڕێننەوە.
+Delete “{}” for Everybody?	«{}» بۆ هەمووان بسڕێتەوە؟
+More	زیاتر
+Done	تەواو
+Name of the Album	ناوی ئەلبووم
+Get “{}” Back?	«{}» بهێنرێتەوە؟
+Cancel	هەڵوەشاندنەوە
+Get It	بیهێنەرەوە
 %-d %B %Y	%-d %B %Y
 Still Empty	هێشتا بەتاڵە
 Drag pictures or videos here or open them with the plus.	وێنە یان ڤیدیۆ ڕابکێشە بۆ ئێرە یان بە نیشانەی زیادکردن بیانکەرەوە.
 No Results Found	هیچ ئەنجامێک نەدۆزرایەوە
 Search for an album, a month or a person.	بگەڕێ بۆ ئەلبووم، مانگ یان کەسێک.
+Select	هەڵبژاردن
+Into Album	بۆ ناو ئەلبووم
+picture	وێنە
+pictures	وێنە
 %A, %-d %B %Y	%A، %-d %B %Y
 Video	ڤیدیۆ
 Photo	وێنە
 Text for the Album	دەقی ئەلبووم
 Write Text	دەق بنووسە
-No Comments Yet	هێشتا لێدوان نییە
-Write a Comment	لێدوانێک بنووسە
-Send	ناردن
 Cannot Be Shown Here	لێرە پیشان نادرێت
 The original is here and can be saved.	ڕەسەنەکە لێرەیە و دەتوانرێت پاشەکەوت بکرێت.
 Previous Picture	وێنەی پێشوو
 Next Picture	وێنەی دواتر
 Save Original	ڕەسەنەکە پاشەکەوت بکە
+Other Album	ئەلبوومێکی تر
+Use as Cover	وەک بەرگ بەکاریبهێنە
 Comments	لێدوانەکان
 Original saved	ڕەسەنەکە پاشەکەوت کرا
 No Albums Yet	هێشتا ئەلبووم نییە
-picture	وێنە
-pictures	وێنە
+Being Left	بەجێدەهێڵرێت
 Add Pictures to This Album	وێنە بۆ ئەم ئەلبوومە زیاد بکە
-New Album	ئەلبوومی نوێ
 Create	دروستکردن
 Name	ناو
 The bin is empty.	تەنەکەی خۆڵ بەتاڵە.
-Gone for good in {} days	دوای {} ڕۆژ بۆ هەمیشە نامێنێت
 Bring Back	گەڕاندنەوە
-Bin	تەنەکەی خۆڵ
 Your photos, only on your devices.	وێنەکانت، تەنها لەسەر ئامێرەکانی خۆت.
-Delete for Everybody	بۆ هەمووان بیسڕەوە
 Invite	بانگهێشت بکە
 Start	دروستکردن
 Join	بەشداربوون
@@ -65,7 +98,6 @@ Later	دواتر
 Decline	ڕەتکردنەوە
 Add	زیادکردن
 Let In	بیهێنە ناو
-Cancel	هەڵوەشاندنەوە
 Delete “{}” from This Device?	«{}» لەم ئامێرە بسڕێتەوە؟
 You are no longer in this family. What is here will be gone for good. The others keep everything.	چیتر لەم خێزانەدا نیت. ئەوەی لێرەیە بۆ هەمیشە دەفەوتێت. ئەوانی تر هەموو شتێک دەهێڵنەوە.
 Delete	سڕینەوە
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	خ�
 Leave “{}”?	«{}» بەجێدەهێڵیت؟
 Leave	بەجێهێشتن
 New Head Admin	سەرۆکی نوێی بەڕێوەبەران
-Delete “{}” for Everybody?	«{}» بۆ هەمووان بسڕێتەوە؟
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	خێزانەکە یەکسەر لێرە نامێنێت. لەسەر ئامێری ئەوانی تر، هەموو ئەلبووم و وێنەکان دوای ٣٠ ڕۆژ دەسڕێنەوە. تا ئەو کاتە دەتوانیت پاشگەز ببیتەوە.
 Your Name	ناوت
 Name and Picture	ناو و وێنە
-Done	تەواو
 Name of the Family or Group	ناوی خێزان یان گروپ
 No Longer Admin	چیتر بەڕێوەبەر نییە
 Hand the Head Role to {}?	ڕۆڵی سەرۆک بدرێتە {}؟
@@ -114,6 +144,15 @@ Scan with the Camera	بە کامێرا سکان بکە
 {} invites you to “{}”.	{} بانگهێشتت دەکات بۆ «{}».
 There is no code in this picture.	لەم وێنەیەدا کۆد نییە.
 An admin still has to confirm you.	هێشتا دەبێت بەڕێوەبەرێک پشتڕاستت بکاتەوە.
+No Comments Yet	هێشتا لێدوان نییە
+Write a Comment	لێدوانێک بنووسە
+Send	ناردن
+React with {}	بە {} کاردانەوە بنوێنە
+edited	دەستکاریکراوە
+Reply to {}	وەڵامی {} بدەرەوە
+Reply	وەڵامدانەوە
+Edit	دەستکاری
+Delete Comment?	لێدوانەکە بسڕێتەوە؟
 {} changed your text	{} دەقەکەتی گۆڕی
 Edit Text	دەق دەستکاری بکە
 Text	دەق
@@ -154,7 +193,6 @@ Family	خێزان
 Album, month or person	ئەلبووم، مانگ یان کەس
 _New Album…	_ئەلبوومی نوێ…
 Add Pictures	وێنە زیاد بکە
-More	زیاتر
 Main Menu	پێڕستی سەرەکی
 Search	گەڕان
 Families	خێزانەکان

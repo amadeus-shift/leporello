@@ -5,39 +5,72 @@ Scan Code	Skannaa koodi
 Leporello is running already without a window.	Leporello on jo käynnissä ilman ikkunaa.
 The original has not arrived completely yet.	Alkuperäinen ei ole vielä saapunut kokonaan.
 This format cannot be read here.	Tätä muotoa ei voi lukea täällä.
+Delete {} Picture for Everyone?	Poistetaanko {} kuva kaikilta?
+Delete {} Pictures for Everyone?	Poistetaanko {} kuvaa kaikilta?
+They disappear for everyone in the family.	Ne häviävät kaikilta perheessä.
+Bin	Roskakori
+Gone for good in {} days	Poistuu lopullisesti {} päivän päästä
+Delete for Everybody	Poista kaikilta
+Export	Vie
+{0} of {1} pictures	{0}/{1} kuvaa
+Exported	Viety
+Move {} Picture	Siirrä {} kuva
+Move {} Pictures	Siirrä {} kuvaa
+New Album	Uusi albumi
+Only Timeline	Vain aikajana
+Not in Any Album	Ei missään albumissa
+Taken	Otettu
+Added By	Lisääjä
+Album	Albumi
+None	Ei mitään
+Size	Koko
+Arrived with {0} of {1}	Perillä {0}/{1}
+Has It	On saanut
+On Its Way	Matkalla
+Info	Tiedot
+Rename	Nimeä uudelleen
+Take Off This Device	Poista tästä laitteesta
+This frees {0}. The family keeps “{1}”, and you can get it back.	Tämä vapauttaa {0}. ”{1}” säilyy perheellä, ja voit hakea sen takaisin.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} kuva häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} kuvaa häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.
+Delete “{}” for Everybody?	Poistetaanko ”{}” kaikilta?
+More	Lisää
+Done	Valmis
+Name of the Album	Albumin nimi
+Get “{}” Back?	Haetaanko ”{}” takaisin?
+Cancel	Peruuta
+Get It	Hae
 %-d %B %Y	%-d. %B %Y
 Still Empty	Vielä tyhjä
 Drag pictures or videos here or open them with the plus.	Vedä kuvia tai videoita tähän tai avaa ne plus-painikkeella.
 No Results Found	Ei tuloksia
 Search for an album, a month or a person.	Hae albumia, kuukautta tai henkilöä.
+Select	Valitse
+Into Album	Albumiin
+picture	kuva
+pictures	kuvaa
 %A, %-d %B %Y	%A %-d. %B %Y
 Video	Video
 Photo	Kuva
 Text for the Album	Albumin teksti
 Write Text	Kirjoita teksti
-No Comments Yet	Ei vielä kommentteja
-Write a Comment	Kirjoita kommentti
-Send	Lähetä
 Cannot Be Shown Here	Ei voi näyttää täällä
 The original is here and can be saved.	Alkuperäinen on täällä ja sen voi tallentaa.
 Previous Picture	Edellinen kuva
 Next Picture	Seuraava kuva
 Save Original	Tallenna alkuperäinen
+Other Album	Toinen albumi
+Use as Cover	Käytä kansikuvana
 Comments	Kommentit
 Original saved	Alkuperäinen tallennettu
 No Albums Yet	Ei vielä albumeja
-picture	kuva
-pictures	kuvaa
+Being Left	Poistutaan
 Add Pictures to This Album	Lisää kuvia tähän albumiin
-New Album	Uusi albumi
 Create	Luo
 Name	Nimi
 The bin is empty.	Roskakori on tyhjä.
-Gone for good in {} days	Poistuu lopullisesti {} päivän päästä
 Bring Back	Palauta
-Bin	Roskakori
 Your photos, only on your devices.	Kuvasi, vain omilla laitteillanne.
-Delete for Everybody	Poista kaikilta
 Invite	Kutsu
 Start	Perusta
 Join	Liity
@@ -65,7 +98,6 @@ Later	Myöhemmin
 Decline	Hylkää
 Add	Lisää
 Let In	Päästä sisään
-Cancel	Peruuta
 Delete “{}” from This Device?	Poistetaanko ”{}” tältä laitteelta?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Et ole enää tässä perheessä. Täällä olevat häviävät lopullisesti. Muilla säilyy kaikki.
 Delete	Poista
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Per
 Leave “{}”?	Poistutaanko: ”{}”?
 Leave	Poistu
 New Head Admin	Uusi pääylläpitäjä
-Delete “{}” for Everybody?	Poistetaanko ”{}” kaikilta?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Perhe häviää täältä heti. Muiden laitteilta kaikki albumit ja kuvat poistetaan 30 päivän kuluttua. Siihen asti voit perua.
 Your Name	Nimesi
 Name and Picture	Nimi ja kuva
-Done	Valmis
 Name of the Family or Group	Perheen tai ryhmän nimi
 No Longer Admin	Ei enää ylläpitäjä
 Hand the Head Role to {}?	Luovutetaanko päärooli: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skannaa kameralla
 {} invites you to “{}”.	{} kutsuu sinut ryhmään ”{}”.
 There is no code in this picture.	Tässä kuvassa ei ole koodia.
 An admin still has to confirm you.	Ylläpitäjän täytyy vielä vahvistaa sinut.
+No Comments Yet	Ei vielä kommentteja
+Write a Comment	Kirjoita kommentti
+Send	Lähetä
+React with {}	Reagoi: {}
+edited	muokattu
+Reply to {}	Vastaa: {}
+Reply	Vastaa
+Edit	Muokkaa
+Delete Comment?	Poistetaanko kommentti?
 {} changed your text	{} muutti tekstiäsi
 Edit Text	Muokkaa tekstiä
 Text	Teksti
@@ -154,7 +193,6 @@ Family	Perhe
 Album, month or person	Albumi, kuukausi tai henkilö
 _New Album…	_Uusi albumi…
 Add Pictures	Lisää kuvia
-More	Lisää
 Main Menu	Päävalikko
 Search	Haku
 Families	Perheet

@@ -5,39 +5,72 @@ Scan Code	Kód beolvasása
 Leporello is running already without a window.	A Leporello már fut ablak nélkül.
 The original has not arrived completely yet.	Az eredeti még nem érkezett meg teljesen.
 This format cannot be read here.	Ez a formátum itt nem olvasható.
+Delete {} Picture for Everyone?	Törölsz {} képet mindenkinél?
+Delete {} Pictures for Everyone?	Törölsz {} képet mindenkinél?
+They disappear for everyone in the family.	Eltűnnek mindenkinél a családban.
+Bin	Kuka
+Gone for good in {} days	{} nap múlva végleg eltűnik
+Delete for Everybody	Törlés mindenkinél
+Export	Exportálás
+{0} of {1} pictures	{0} / {1} kép
+Exported	Exportálva
+Move {} Picture	{} kép áthelyezése
+Move {} Pictures	{} kép áthelyezése
+New Album	Új album
+Only Timeline	Csak idővonal
+Not in Any Album	Egyik albumban sem
+Taken	Készült
+Added By	Hozzáadta
+Album	Album
+None	Nincs
+Size	Méret
+Arrived with {0} of {1}	Megérkezett: {0} / {1}
+Has It	Megvan neki
+On Its Way	Úton van
+Info	Infó
+Rename	Átnevezés
+Take Off This Device	Levétel erről az eszközről
+This frees {0}. The family keeps “{1}”, and you can get it back.	Ez {0} helyet szabadít fel. A család megtartja („{1}”), és visszahozhatod.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.
+Delete “{}” for Everybody?	Törlöd mindenkinél: „{}”?
+More	Több
+Done	Kész
+Name of the Album	Az album neve
+Get “{}” Back?	Visszahozod: „{}”?
+Cancel	Mégse
+Get It	Letöltés
 %-d %B %Y	%Y. %B %-d.
 Still Empty	Még üres
 Drag pictures or videos here or open them with the plus.	Húzz ide képeket vagy videókat, vagy nyisd meg őket a pluszjellel.
 No Results Found	Nincs találat
 Search for an album, a month or a person.	Keress albumot, hónapot vagy személyt.
+Select	Kijelölés
+Into Album	Albumba
+picture	kép
+pictures	kép
 %A, %-d %B %Y	%Y. %B %-d., %A
 Video	Videó
 Photo	Fotó
 Text for the Album	Szöveg az albumhoz
 Write Text	Szöveg írása
-No Comments Yet	Még nincs megjegyzés
-Write a Comment	Megjegyzés írása
-Send	Küldés
 Cannot Be Shown Here	Itt nem jeleníthető meg
 The original is here and can be saved.	Az eredeti itt van, és elmenthető.
 Previous Picture	Előző kép
 Next Picture	Következő kép
 Save Original	Eredeti mentése
+Other Album	Másik album
+Use as Cover	Legyen borító
 Comments	Megjegyzések
 Original saved	Eredeti elmentve
 No Albums Yet	Még nincs album
-picture	kép
-pictures	kép
+Being Left	Kilépés folyamatban
 Add Pictures to This Album	Képek hozzáadása ehhez az albumhoz
-New Album	Új album
 Create	Létrehozás
 Name	Név
 The bin is empty.	A kuka üres.
-Gone for good in {} days	{} nap múlva végleg eltűnik
 Bring Back	Visszaállítás
-Bin	Kuka
 Your photos, only on your devices.	A fotóid, csak a saját eszközeiden.
-Delete for Everybody	Törlés mindenkinél
 Invite	Meghívás
 Start	Alapítás
 Join	Csatlakozás
@@ -65,7 +98,6 @@ Later	Később
 Decline	Elutasítás
 Add	Hozzáadás
 Let In	Beengedés
-Cancel	Mégse
 Delete “{}” from This Device?	Törlöd erről az eszközről: „{}”?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Már nem vagy tagja ennek a családnak. Ami itt van, végleg eltűnik. A többiek mindent megtartanak.
 Delete	Törlés
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	A c
 Leave “{}”?	Kilépsz innen: „{}”?
 Leave	Kilépés
 New Head Admin	Új főadmin
-Delete “{}” for Everybody?	Törlöd mindenkinél: „{}”?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	A család azonnal eltűnik innen. A többiek eszközein 30 nap múlva törlődik minden album és kép. Addig visszavonhatod.
 Your Name	A neved
 Name and Picture	Név és kép
-Done	Kész
 Name of the Family or Group	A család vagy csoport neve
 No Longer Admin	Admin szerep elvétele
 Hand the Head Role to {}?	Átadod a főadmin szerepet neki: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Beolvasás kamerával
 {} invites you to “{}”.	{} meghív ide: „{}”.
 There is no code in this picture.	Ezen a képen nincs kód.
 An admin still has to confirm you.	Egy adminnak még jóvá kell hagynia.
+No Comments Yet	Még nincs megjegyzés
+Write a Comment	Megjegyzés írása
+Send	Küldés
+React with {}	Reagálás: {}
+edited	szerkesztve
+Reply to {}	Válasz neki: {}
+Reply	Válasz
+Edit	Szerkesztés
+Delete Comment?	Törlöd a megjegyzést?
 {} changed your text	{} módosította a szövegedet
 Edit Text	Szöveg szerkesztése
 Text	Szöveg
@@ -154,7 +193,6 @@ Family	Család
 Album, month or person	Album, hónap vagy személy
 _New Album…	Ú_j album…
 Add Pictures	Képek hozzáadása
-More	Több
 Main Menu	Főmenü
 Search	Keresés
 Families	Családok

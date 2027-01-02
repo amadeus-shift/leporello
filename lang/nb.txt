@@ -502,3 +502,4 @@ g_6e858c	Det finnes en ny versjon
 g_c1c100	Oppdater
 g_10814f	Oppdaterer. Leporello åpnes igjen etterpå.
 g_6982fd	Oppdateringen gikk ikke
+g_a61ab1	Fjern fra denne enheten

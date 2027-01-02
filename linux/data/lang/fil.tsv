@@ -5,39 +5,72 @@ Scan Code	I-scan ang code
 Leporello is running already without a window.	Tumatakbo na ang Leporello nang walang window.
 The original has not arrived completely yet.	Hindi pa kumpletong dumarating ang orihinal.
 This format cannot be read here.	Hindi mabasa rito ang format na ito.
+Delete {} Picture for Everyone?	I-delete ang {} larawan para sa lahat?
+Delete {} Pictures for Everyone?	I-delete ang {} larawan para sa lahat?
+They disappear for everyone in the family.	Mawawala ang mga ito para sa lahat sa pamilya.
+Bin	Basurahan
+Gone for good in {} days	Tuluyang mawawala sa loob ng {} araw
+Delete for Everybody	I-delete para sa lahat
+Export	I-export
+{0} of {1} pictures	{0} sa {1} larawan
+Exported	Na-export na
+Move {} Picture	Ilipat ang {} larawan
+Move {} Pictures	Ilipat ang {} larawan
+New Album	Bagong album
+Only Timeline	Timeline lang
+Not in Any Album	Wala sa anumang album
+Taken	Kinunan
+Added By	Idinagdag ni
+Album	Album
+None	Wala
+Size	Laki
+Arrived with {0} of {1}	Dumating na sa {0} sa {1}
+Has It	Mayroon na
+On Its Way	Paparating pa
+Info	Impormasyon
+Rename	Palitan ang pangalan
+Take Off This Device	Alisin sa device na ito
+This frees {0}. The family keeps “{1}”, and you can get it back.	Magbabakante ito ng {0}. Nasa pamilya pa rin ang “{1}”, at puwede mo itong kunin ulit.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.
+Delete “{}” for Everybody?	I-delete ang “{}” para sa lahat?
+More	Higit pa
+Done	Tapos na
+Name of the Album	Pangalan ng album
+Get “{}” Back?	Kunin ulit ang “{}”?
+Cancel	Kanselahin
+Get It	Kunin
 %-d %B %Y	%B %-d, %Y
 Still Empty	Wala pang laman
 Drag pictures or videos here or open them with the plus.	Mag-drag ng mga larawan o video rito o buksan gamit ang plus.
 No Results Found	Walang nakitang resulta
 Search for an album, a month or a person.	Maghanap ng album, buwan o tao.
+Select	Pumili
+Into Album	Sa album
+picture	larawan
+pictures	mga larawan
 %A, %-d %B %Y	%A, %B %-d, %Y
 Video	Video
 Photo	Larawan
 Text for the Album	Teksto para sa album
 Write Text	Sumulat ng teksto
-No Comments Yet	Wala pang komento
-Write a Comment	Sumulat ng komento
-Send	Ipadala
 Cannot Be Shown Here	Hindi maipakita rito
 The original is here and can be saved.	Nandito ang orihinal at puwedeng i-save.
 Previous Picture	Nakaraang larawan
 Next Picture	Susunod na larawan
 Save Original	I-save ang orihinal
+Other Album	Ibang album
+Use as Cover	Gawing pabalat
 Comments	Mga komento
 Original saved	Na-save ang orihinal
 No Albums Yet	Wala pang album
-picture	larawan
-pictures	mga larawan
+Being Left	Umaalis
 Add Pictures to This Album	Magdagdag ng larawan sa album na ito
-New Album	Bagong album
 Create	Gumawa
 Name	Pangalan
 The bin is empty.	Walang laman ang basurahan.
-Gone for good in {} days	Tuluyang mawawala sa loob ng {} araw
 Bring Back	Ibalik
-Bin	Basurahan
 Your photos, only on your devices.	Mga larawan mo, sa mga device mo lang.
-Delete for Everybody	I-delete para sa lahat
 Invite	Mag-imbita
 Start	Magsimula
 Join	Sumali
@@ -65,7 +98,6 @@ Later	Mamaya na
 Decline	Tanggihan
 Add	Idagdag
 Let In	Papasukin
-Cancel	Kanselahin
 Delete “{}” from This Device?	I-delete ang “{}” sa device na ito?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Wala ka na sa pamilyang ito. Tuluyang mawawala ang nandito. Nasa iba pa rin ang lahat.
 Delete	I-delete
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Aga
 Leave “{}”?	Umalis sa “{}”?
 Leave	Umalis
 New Head Admin	Bagong punong admin
-Delete “{}” for Everybody?	I-delete ang “{}” para sa lahat?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Agad na mawawala rito ang pamilya. Sa mga device ng iba, made-delete ang lahat ng album at larawan sa loob ng 30 araw. Puwede mo pa itong bawiin hanggang noon.
 Your Name	Pangalan mo
 Name and Picture	Pangalan at larawan
-Done	Tapos na
 Name of the Family or Group	Pangalan ng pamilya o grupo
 No Longer Admin	Hindi na admin
 Hand the Head Role to {}?	Ipasa kay {} ang pagiging punong admin?
@@ -114,6 +144,15 @@ Scan with the Camera	I-scan gamit ang camera
 {} invites you to “{}”.	Iniimbitahan ka ni {} sa “{}”.
 There is no code in this picture.	Walang code sa larawang ito.
 An admin still has to confirm you.	Kailangan ka pang kumpirmahin ng isang admin.
+No Comments Yet	Wala pang komento
+Write a Comment	Sumulat ng komento
+Send	Ipadala
+React with {}	Mag-react ng {}
+edited	na-edit
+Reply to {}	Sumagot kay {}
+Reply	Sumagot
+Edit	I-edit
+Delete Comment?	I-delete ang komento?
 {} changed your text	Binago ni {} ang teksto mo
 Edit Text	I-edit ang teksto
 Text	Teksto
@@ -154,7 +193,6 @@ Family	Pamilya
 Album, month or person	Album, buwan o tao
 _New Album…	_Bagong album…
 Add Pictures	Magdagdag ng larawan
-More	Higit pa
 Main Menu	Pangunahing menu
 Search	Maghanap
 Families	Mga pamilya

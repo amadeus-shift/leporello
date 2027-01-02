@@ -5,39 +5,72 @@ Scan Code	コードを読み取る
 Leporello is running already without a window.	Leporelloはウィンドウなしですでに実行中です。
 The original has not arrived completely yet.	オリジナルはまだ届ききっていません。
 This format cannot be read here.	この形式はここでは読み込めません。
+Delete {} Picture for Everyone?	写真{}枚を全員分削除しますか？
+Delete {} Pictures for Everyone?	写真{}枚を全員分削除しますか？
+They disappear for everyone in the family.	家族全員の端末から消えます。
+Bin	ゴミ箱
+Gone for good in {} days	{}日後に完全に削除
+Delete for Everybody	全員分削除
+Export	書き出す
+{0} of {1} pictures	写真 {0}/{1}枚
+Exported	書き出しました
+Move {} Picture	写真{}枚を移動
+Move {} Pictures	写真{}枚を移動
+New Album	新しいアルバム
+Only Timeline	タイムラインのみ
+Not in Any Album	どのアルバムにも入れない
+Taken	撮影日
+Added By	追加した人
+Album	アルバム
+None	なし
+Size	サイズ
+Arrived with {0} of {1}	{1}中{0}に届きました
+Has It	受け取り済み
+On Its Way	送信中
+Info	情報
+Rename	名前を変更
+Take Off This Device	この端末から外す
+This frees {0}. The family keeps “{1}”, and you can get it back.	{0}空きます。「{1}」は家族に残り、いつでも取り戻せます。
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	写真{}枚が全員の端末から消えます。管理者は30日以内ならアルバムを元に戻せます。
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	写真{}枚が全員の端末から消えます。管理者は30日以内ならアルバムを元に戻せます。
+Delete “{}” for Everybody?	「{}」を全員分削除しますか？
+More	もっと見る
+Done	完了
+Name of the Album	アルバム名
+Get “{}” Back?	「{}」を取り戻しますか？
+Cancel	キャンセル
+Get It	取り戻す
 %-d %B %Y	%Y年%-m月%-d日
 Still Empty	まだ空です
 Drag pictures or videos here or open them with the plus.	写真や動画をここにドラッグするか、プラスボタンから開いてください。
 No Results Found	結果がありません
 Search for an album, a month or a person.	アルバム、月、人を検索できます。
+Select	選択
+Into Album	アルバムに入れる
+picture	枚の写真
+pictures	枚の写真
 %A, %-d %B %Y	%Y年%-m月%-d日 %A
 Video	動画
 Photo	写真
 Text for the Album	アルバムの文章
 Write Text	文章を書く
-No Comments Yet	コメントはまだありません
-Write a Comment	コメントを書く
-Send	送信
 Cannot Be Shown Here	ここでは表示できません
 The original is here and can be saved.	オリジナルはここにあり、保存できます。
 Previous Picture	前の写真
 Next Picture	次の写真
 Save Original	オリジナルを保存
+Other Album	ほかのアルバム
+Use as Cover	表紙にする
 Comments	コメント
 Original saved	オリジナルを保存しました
 No Albums Yet	アルバムはまだありません
-picture	枚の写真
-pictures	枚の写真
+Being Left	退出処理中
 Add Pictures to This Album	このアルバムに写真を追加
-New Album	新しいアルバム
 Create	作成
 Name	名前
 The bin is empty.	ゴミ箱は空です。
-Gone for good in {} days	{}日後に完全に削除
 Bring Back	元に戻す
-Bin	ゴミ箱
 Your photos, only on your devices.	写真は、あなたの端末だけに。
-Delete for Everybody	全員分削除
 Invite	招待
 Start	作る
 Join	参加
@@ -65,7 +98,6 @@ Later	あとで
 Decline	断る
 Add	追加
 Let In	参加させる
-Cancel	キャンセル
 Delete “{}” from This Device?	この端末から「{}」を削除しますか？
 You are no longer in this family. What is here will be gone for good. The others keep everything.	あなたはもうこの家族のメンバーではありません。ここにあるものは完全に消えます。ほかの人の分はすべて残ります。
 Delete	削除
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	こ
 Leave “{}”?	「{}」を退出しますか？
 Leave	退出
 New Head Admin	新しい代表管理者
-Delete “{}” for Everybody?	「{}」を全員分削除しますか？
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	この家族はすぐにここから消えます。ほかの人の端末では、30日後にすべてのアルバムと写真が削除されます。それまでは取り消せます。
 Your Name	あなたの名前
 Name and Picture	名前と写真
-Done	完了
 Name of the Family or Group	家族またはグループの名前
 No Longer Admin	管理者から外す
 Hand the Head Role to {}?	{}さんに代表管理者を引き継ぎますか？
@@ -114,6 +144,15 @@ Scan with the Camera	カメラで読み取る
 {} invites you to “{}”.	{}さんが「{}」に招待しています。
 There is no code in this picture.	この画像にはコードがありません。
 An admin still has to confirm you.	まだ管理者による承認が必要です。
+No Comments Yet	コメントはまだありません
+Write a Comment	コメントを書く
+Send	送信
+React with {}	{}でリアクション
+edited	編集済み
+Reply to {}	{}さんに返信
+Reply	返信
+Edit	編集
+Delete Comment?	コメントを削除しますか？
 {} changed your text	{}さんがあなたの文章を変更しました
 Edit Text	文章を編集
 Text	文章
@@ -154,7 +193,6 @@ Family	家族
 Album, month or person	アルバム、月、人
 _New Album…	新しいアルバム(_N)…
 Add Pictures	写真を追加
-More	もっと見る
 Main Menu	メインメニュー
 Search	検索
 Families	家族

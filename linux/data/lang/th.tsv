@@ -5,39 +5,72 @@ Scan Code	สแกนโค้ด
 Leporello is running already without a window.	Leporello ทำงานอยู่แล้วโดยไม่มีหน้าต่าง
 The original has not arrived completely yet.	ต้นฉบับยังมาไม่ครบ
 This format cannot be read here.	อ่านรูปแบบนี้ที่นี่ไม่ได้
+Delete {} Picture for Everyone?	ลบ {} รูปสำหรับทุกคนไหม
+Delete {} Pictures for Everyone?	ลบ {} รูปสำหรับทุกคนไหม
+They disappear for everyone in the family.	รูปจะหายไปสำหรับทุกคนในครอบครัว
+Bin	ถังขยะ
+Gone for good in {} days	จะหายถาวรใน {} วัน
+Delete for Everybody	ลบสำหรับทุกคน
+Export	ส่งออก
+{0} of {1} pictures	{0} จาก {1} รูป
+Exported	ส่งออกแล้ว
+Move {} Picture	ย้าย {} รูป
+Move {} Pictures	ย้าย {} รูป
+New Album	อัลบั้มใหม่
+Only Timeline	เฉพาะไทม์ไลน์
+Not in Any Album	ไม่อยู่ในอัลบั้มใด
+Taken	ถ่ายเมื่อ
+Added By	เพิ่มโดย
+Album	อัลบั้ม
+None	ไม่มี
+Size	ขนาด
+Arrived with {0} of {1}	มาถึงแล้ว {0} จาก {1}
+Has It	มีแล้ว
+On Its Way	กำลังส่ง
+Info	ข้อมูล
+Rename	เปลี่ยนชื่อ
+Take Off This Device	เอาออกจากอุปกรณ์นี้
+This frees {0}. The family keeps “{1}”, and you can get it back.	จะได้พื้นที่คืน {0} ครอบครัวยังเก็บ “{1}” ไว้ และคุณดึงกลับมาได้
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} รูปจะหายไปสำหรับทุกคน ผู้ดูแลนำอัลบั้มกลับมาได้ภายใน 30 วัน
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} รูปจะหายไปสำหรับทุกคน ผู้ดูแลนำอัลบั้มกลับมาได้ภายใน 30 วัน
+Delete “{}” for Everybody?	ลบ “{}” สำหรับทุกคนไหม
+More	เพิ่มเติม
+Done	เสร็จ
+Name of the Album	ชื่ออัลบั้ม
+Get “{}” Back?	ดึง “{}” กลับมาไหม
+Cancel	ยกเลิก
+Get It	ดึงมา
 %-d %B %Y	%-d %B %Y
 Still Empty	ยังว่างอยู่
 Drag pictures or videos here or open them with the plus.	ลากรูปหรือวิดีโอมาที่นี่ หรือเปิดด้วยปุ่มบวก
 No Results Found	ไม่พบผลลัพธ์
 Search for an album, a month or a person.	ค้นหาอัลบั้ม เดือน หรือคน
+Select	เลือก
+Into Album	ใส่อัลบั้ม
+picture	รูป
+pictures	รูป
 %A, %-d %B %Y	%Aที่ %-d %B %Y
 Video	วิดีโอ
 Photo	รูปภาพ
 Text for the Album	ข้อความของอัลบั้ม
 Write Text	เขียนข้อความ
-No Comments Yet	ยังไม่มีความคิดเห็น
-Write a Comment	เขียนความคิดเห็น
-Send	ส่ง
 Cannot Be Shown Here	แสดงที่นี่ไม่ได้
 The original is here and can be saved.	ต้นฉบับอยู่ที่นี่และบันทึกได้
 Previous Picture	รูปก่อนหน้า
 Next Picture	รูปถัดไป
 Save Original	บันทึกต้นฉบับ
+Other Album	อัลบั้มอื่น
+Use as Cover	ใช้เป็นปก
 Comments	ความคิดเห็น
 Original saved	บันทึกต้นฉบับแล้ว
 No Albums Yet	ยังไม่มีอัลบั้ม
-picture	รูป
-pictures	รูป
+Being Left	กำลังออก
 Add Pictures to This Album	เพิ่มรูปในอัลบั้มนี้
-New Album	อัลบั้มใหม่
 Create	สร้าง
 Name	ชื่อ
 The bin is empty.	ถังขยะว่างเปล่า
-Gone for good in {} days	จะหายถาวรใน {} วัน
 Bring Back	นำกลับมา
-Bin	ถังขยะ
 Your photos, only on your devices.	รูปของคุณ อยู่บนอุปกรณ์ของคุณเท่านั้น
-Delete for Everybody	ลบสำหรับทุกคน
 Invite	เชิญ
 Start	สร้าง
 Join	เข้าร่วม
@@ -65,7 +98,6 @@ Later	ไว้ทีหลัง
 Decline	ปฏิเสธ
 Add	เพิ่ม
 Let In	ให้เข้า
-Cancel	ยกเลิก
 Delete “{}” from This Device?	ลบ “{}” จากอุปกรณ์นี้ไหม
 You are no longer in this family. What is here will be gone for good. The others keep everything.	คุณไม่ได้อยู่ในครอบครัวนี้แล้ว สิ่งที่อยู่ที่นี่จะหายไปถาวร คนอื่นยังเก็บไว้ครบ
 Delete	ลบ
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ค
 Leave “{}”?	ออกจาก “{}” ไหม
 Leave	ออก
 New Head Admin	ผู้ดูแลหลักคนใหม่
-Delete “{}” for Everybody?	ลบ “{}” สำหรับทุกคนไหม
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	ครอบครัวจะหายไปจากที่นี่ทันที บนอุปกรณ์ของคนอื่น อัลบั้มและรูปทั้งหมดจะถูกลบใน 30 วัน ก่อนถึงตอนนั้นคุณยกเลิกได้
 Your Name	ชื่อของคุณ
 Name and Picture	ชื่อและรูป
-Done	เสร็จ
 Name of the Family or Group	ชื่อครอบครัวหรือกลุ่ม
 No Longer Admin	เลิกเป็นผู้ดูแล
 Hand the Head Role to {}?	ส่งต่อตำแหน่งผู้ดูแลหลักให้ {} ไหม
@@ -114,6 +144,15 @@ Scan with the Camera	สแกนด้วยกล้อง
 {} invites you to “{}”.	{} เชิญคุณเข้า “{}”
 There is no code in this picture.	ไม่มีโค้ดในรูปนี้
 An admin still has to confirm you.	ผู้ดูแลยังต้องยืนยันคุณ
+No Comments Yet	ยังไม่มีความคิดเห็น
+Write a Comment	เขียนความคิดเห็น
+Send	ส่ง
+React with {}	แสดงความรู้สึก {}
+edited	แก้ไขแล้ว
+Reply to {}	ตอบกลับ {}
+Reply	ตอบกลับ
+Edit	แก้ไข
+Delete Comment?	ลบความคิดเห็นไหม
 {} changed your text	{} แก้ข้อความของคุณ
 Edit Text	แก้ไขข้อความ
 Text	ข้อความ
@@ -154,7 +193,6 @@ Family	ครอบครัว
 Album, month or person	อัลบั้ม เดือน หรือคน
 _New Album…	อัลบั้มให_ม่…
 Add Pictures	เพิ่มรูป
-More	เพิ่มเติม
 Main Menu	เมนูหลัก
 Search	ค้นหา
 Families	ครอบครัว

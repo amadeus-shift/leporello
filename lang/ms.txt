@@ -480,3 +480,4 @@ g_6e858c	Ada versi baharu
 g_c1c100	Kemas kini
 g_10814f	Sedang mengemas kini. Selepas itu Leporello dibuka semula.
 g_6982fd	Kemas kini tidak berjaya
+g_a61ab1	Keluarkan daripada peranti ini

@@ -5,39 +5,72 @@ Scan Code	କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ
 Leporello is running already without a window.	Leporello ଆଗରୁ ୱିଣ୍ଡୋ ବିନା ଚାଲୁଛି।
 The original has not arrived completely yet.	ମୂଳ ଫାଇଲ୍ ଏପର୍ଯ୍ୟନ୍ତ ପୂରା ଆସିନାହିଁ।
 This format cannot be read here.	ଏହି ଫର୍ମାଟ୍ ଏଠାରେ ପଢ଼ିହେବ ନାହିଁ।
+Delete {} Picture for Everyone?	ସମସ୍ତଙ୍କ ପାଇଁ {}ଟି ଛବି ଡିଲିଟ୍ କରିବେ?
+Delete {} Pictures for Everyone?	ସମସ୍ତଙ୍କ ପାଇଁ {}ଟି ଛବି ଡିଲିଟ୍ କରିବେ?
+They disappear for everyone in the family.	ପରିବାରର ସମସ୍ତଙ୍କ ପାଇଁ ଏଗୁଡ଼ିକ ଉଭେଇଯିବ।
+Bin	ଟ୍ରାସ୍
+Gone for good in {} days	{} ଦିନରେ ସବୁଦିନ ପାଇଁ ଚାଲିଯିବ
+Delete for Everybody	ସମସ୍ତଙ୍କ ପାଇଁ ଡିଲିଟ୍ କରନ୍ତୁ
+Export	ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ
+{0} of {1} pictures	{1}ରୁ {0}ଟି ଛବି
+Exported	ଏକ୍ସପୋର୍ଟ ହୋଇଗଲା
+Move {} Picture	{}ଟି ଛବି ଘୁଞ୍ଚାନ୍ତୁ
+Move {} Pictures	{}ଟି ଛବି ଘୁଞ୍ଚାନ୍ତୁ
+New Album	ନୂଆ ଆଲବମ୍
+Only Timeline	କେବଳ ଟାଇମଲାଇନ୍
+Not in Any Album	କୌଣସି ଆଲବମରେ ନାହିଁ
+Taken	କେବେ ଉଠାଯାଇଥିଲା
+Added By	କିଏ ଯୋଡ଼ିଲେ
+Album	ଆଲବମ୍
+None	କିଛି ନାହିଁ
+Size	ଆକାର
+Arrived with {0} of {1}	{1}ରୁ {0}ଟି ସହ ପହଞ୍ଚିଲା
+Has It	ପାଇଗଲେ
+On Its Way	ବାଟରେ ଅଛି
+Info	ସୂଚନା
+Rename	ନାମ ବଦଳାନ୍ତୁ
+Take Off This Device	ଏହି ଡିଭାଇସରୁ ହଟାନ୍ତୁ
+This frees {0}. The family keeps “{1}”, and you can get it back.	ଏଥିରେ {0} ଜାଗା ଖାଲି ହେବ। ପରିବାର ପାଖରେ “{1}” ରହିବ ଓ ଆପଣ ତାହା ଫେରାଇ ଆଣିପାରିବେ।
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{}ଟି ଛବି ସମସ୍ତଙ୍କ ପାଇଁ ଉଭେଇଯିବ। ଆଡମିନମାନେ 30 ଦିନ ପର୍ଯ୍ୟନ୍ତ ଆଲବମ୍ ଫେରାଇ ଆଣିପାରିବେ।
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{}ଟି ଛବି ସମସ୍ତଙ୍କ ପାଇଁ ଉଭେଇଯିବ। ଆଡମିନମାନେ 30 ଦିନ ପର୍ଯ୍ୟନ୍ତ ଆଲବମ୍ ଫେରାଇ ଆଣିପାରିବେ।
+Delete “{}” for Everybody?	ସମସ୍ତଙ୍କ ପାଇଁ “{}” ଡିଲିଟ୍ କରିବେ?
+More	ଅଧିକ
+Done	ହୋଇଗଲା
+Name of the Album	ଆଲବମର ନାମ
+Get “{}” Back?	“{}” ଫେରାଇ ଆଣିବେ?
+Cancel	ବାତିଲ କରନ୍ତୁ
+Get It	ଆଣନ୍ତୁ
 %-d %B %Y	%-d %B %Y
 Still Empty	ଏବେ ବି ଖାଲି
 Drag pictures or videos here or open them with the plus.	ଛବି ବା ଭିଡିଓ ଏଠାକୁ ଟାଣି ଆଣନ୍ତୁ କିମ୍ବା ପ୍ଲସରେ ଖୋଲନ୍ତୁ।
 No Results Found	କୌଣସି ଫଳାଫଳ ମିଳିଲା ନାହିଁ
 Search for an album, a month or a person.	ଆଲବମ୍, ମାସ ବା ବ୍ୟକ୍ତି ଖୋଜନ୍ତୁ।
+Select	ବାଛନ୍ତୁ
+Into Album	ଆଲବମ୍ ଭିତରକୁ
+picture	ଛବି
+pictures	ଛବି
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	ଭିଡିଓ
 Photo	ଫଟୋ
 Text for the Album	ଆଲବମ୍ ପାଇଁ ଲେଖା
 Write Text	କିଛି ଲେଖନ୍ତୁ
-No Comments Yet	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମନ୍ତବ୍ୟ ନାହିଁ
-Write a Comment	ମନ୍ତବ୍ୟ ଲେଖନ୍ତୁ
-Send	ପଠାନ୍ତୁ
 Cannot Be Shown Here	ଏଠାରେ ଦେଖାଇହେବ ନାହିଁ
 The original is here and can be saved.	ମୂଳ ଫାଇଲ୍ ଏଠାରେ ଅଛି ଓ ସେଭ୍ କରିହେବ।
 Previous Picture	ପୂର୍ବ ଛବି
 Next Picture	ପରବର୍ତ୍ତୀ ଛବି
 Save Original	ମୂଳ ଫାଇଲ୍ ସେଭ୍ କରନ୍ତୁ
+Other Album	ଅନ୍ୟ ଆଲବମ୍
+Use as Cover	କଭର୍ ଭାବେ ରଖନ୍ତୁ
 Comments	ମନ୍ତବ୍ୟ
 Original saved	ମୂଳ ଫାଇଲ୍ ସେଭ୍ ହେଲା
 No Albums Yet	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଆଲବମ୍ ନାହିଁ
-picture	ଛବି
-pictures	ଛବି
+Being Left	ଛଡ଼ାଯାଉଛି
 Add Pictures to This Album	ଏହି ଆଲବମରେ ଛବି ଯୋଡ଼ନ୍ତୁ
-New Album	ନୂଆ ଆଲବମ୍
 Create	ତିଆରି କରନ୍ତୁ
 Name	ନାମ
 The bin is empty.	ଟ୍ରାସ୍ ଖାଲି ଅଛି।
-Gone for good in {} days	{} ଦିନରେ ସବୁଦିନ ପାଇଁ ଚାଲିଯିବ
 Bring Back	ଫେରାଇ ଆଣନ୍ତୁ
-Bin	ଟ୍ରାସ୍
 Your photos, only on your devices.	ଆପଣଙ୍କ ଫଟୋ, କେବଳ ଆପଣଙ୍କ ଡିଭାଇସରେ।
-Delete for Everybody	ସମସ୍ତଙ୍କ ପାଇଁ ଡିଲିଟ୍ କରନ୍ତୁ
 Invite	ନିମନ୍ତ୍ରଣ କରନ୍ତୁ
 Start	ଆରମ୍ଭ କରନ୍ତୁ
 Join	ଯୋଗ ଦିଅନ୍ତୁ
@@ -65,7 +98,6 @@ Later	ପରେ
 Decline	ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ
 Add	ଯୋଡ଼ନ୍ତୁ
 Let In	ଆସିବାକୁ ଦିଅନ୍ତୁ
-Cancel	ବାତିଲ କରନ୍ତୁ
 Delete “{}” from This Device?	ଏହି ଡିଭାଇସରୁ “{}” ଡିଲିଟ୍ କରିବେ?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	ଆପଣ ଆଉ ଏହି ପରିବାରରେ ନାହାଁନ୍ତି। ଏଠାରେ ଯାହା ଅଛି ତାହା ସବୁଦିନ ପାଇଁ ଚାଲିଯିବ। ଅନ୍ୟମାନଙ୍କ ପାଖରେ ସବୁ ରହିବ।
 Delete	ଡିଲିଟ୍ କରନ୍ତୁ
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ପ
 Leave “{}”?	“{}” ଛାଡ଼ିବେ?
 Leave	ଛାଡ଼ନ୍ତୁ
 New Head Admin	ନୂଆ ମୁଖ୍ୟ ଆଡମିନ୍
-Delete “{}” for Everybody?	ସମସ୍ତଙ୍କ ପାଇଁ “{}” ଡିଲିଟ୍ କରିବେ?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	ପରିବାର ଏଠାରୁ ସଙ୍ଗେ ସଙ୍ଗେ ଉଭେଇଯିବ। ଅନ୍ୟମାନଙ୍କ ଡିଭାଇସରେ ସବୁ ଆଲବମ୍ ଓ ଛବି 30 ଦିନରେ ଡିଲିଟ୍ ହେବ। ସେ ପର୍ଯ୍ୟନ୍ତ ଆପଣ ଏହାକୁ ଫେରାଇ ନେଇପାରିବେ।
 Your Name	ଆପଣଙ୍କ ନାମ
 Name and Picture	ନାମ ଓ ଛବି
-Done	ହୋଇଗଲା
 Name of the Family or Group	ପରିବାର ବା ଗୋଷ୍ଠୀର ନାମ
 No Longer Admin	ଆଉ ଆଡମିନ୍ ନୁହେଁ
 Hand the Head Role to {}?	{}ଙ୍କୁ ମୁଖ୍ୟ ଭୂମିକା ହସ୍ତାନ୍ତର କରିବେ?
@@ -114,6 +144,15 @@ Scan with the Camera	କ୍ୟାମେରାରେ ସ୍କାନ୍ କରନ
 {} invites you to “{}”.	{} ଆପଣଙ୍କୁ “{}”କୁ ନିମନ୍ତ୍ରଣ କରୁଛନ୍ତି।
 There is no code in this picture.	ଏହି ଛବିରେ କୌଣସି କୋଡ୍ ନାହିଁ।
 An admin still has to confirm you.	ଜଣେ ଆଡମିନ୍ ଏବେ ବି ଆପଣଙ୍କୁ ନିଶ୍ଚିତ କରିବାକୁ ବାକି।
+No Comments Yet	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମନ୍ତବ୍ୟ ନାହିଁ
+Write a Comment	ମନ୍ତବ୍ୟ ଲେଖନ୍ତୁ
+Send	ପଠାନ୍ତୁ
+React with {}	{} ସହ ପ୍ରତିକ୍ରିୟା ଦିଅନ୍ତୁ
+edited	ସମ୍ପାଦିତ
+Reply to {}	{}ଙ୍କୁ ଉତ୍ତର ଦିଅନ୍ତୁ
+Reply	ଉତ୍ତର ଦିଅନ୍ତୁ
+Edit	ସମ୍ପାଦନା କରନ୍ତୁ
+Delete Comment?	ମନ୍ତବ୍ୟ ଡିଲିଟ୍ କରିବେ?
 {} changed your text	{} ଆପଣଙ୍କ ଲେଖା ବଦଳାଇଛନ୍ତି
 Edit Text	ଲେଖା ସମ୍ପାଦନା କରନ୍ତୁ
 Text	ଲେଖା
@@ -154,7 +193,6 @@ Family	ପରିବାର
 Album, month or person	ଆଲବମ୍, ମାସ ବା ବ୍ୟକ୍ତି
 _New Album…	ନୂଆ ଆଲବମ୍… (_N)
 Add Pictures	ଛବି ଯୋଡ଼ନ୍ତୁ
-More	ଅଧିକ
 Main Menu	ମୁଖ୍ୟ ମେନୁ
 Search	ଖୋଜନ୍ତୁ
 Families	ପରିବାର

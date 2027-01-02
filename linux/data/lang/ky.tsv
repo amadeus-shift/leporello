@@ -5,39 +5,72 @@ Scan Code	Кодду скандоо
 Leporello is running already without a window.	Leporello терезесиз эле иштеп жатат.
 The original has not arrived completely yet.	Түпнуска али толук келе элек.
 This format cannot be read here.	Бул форматты бул жерде окуу мүмкүн эмес.
+Delete {} Picture for Everyone?	{} сүрөт баарынан өчүрүлсүнбү?
+Delete {} Pictures for Everyone?	{} сүрөт баарынан өчүрүлсүнбү?
+They disappear for everyone in the family.	Алар үй-бүлөдөгү баарынан жоголот.
+Bin	Себет
+Gone for good in {} days	{} күндөн кийин биротоло өчөт
+Delete for Everybody	Баарынан өчүрүү
+Export	Экспорттоо
+{0} of {1} pictures	{1} сүрөттүн {0}
+Exported	Экспорттолду
+Move {} Picture	{} сүрөттү жылдыруу
+Move {} Pictures	{} сүрөттү жылдыруу
+New Album	Жаңы альбом
+Only Timeline	Убакыт тилкесинде гана
+Not in Any Album	Эч бир альбомдо эмес
+Taken	Тартылган
+Added By	Кошкон
+Album	Альбом
+None	Жок
+Size	Өлчөмү
+Arrived with {0} of {1}	Жетти: {0} / {1}
+Has It	Бар
+On Its Way	Жолдо
+Info	Маалымат
+Rename	Атын өзгөртүү
+Take Off This Device	Бул түзмөктөн алып салуу
+This frees {0}. The family keeps “{1}”, and you can get it back.	Бул {0} бошотот. «{1}» үй-бүлөдө калат жана аны кайтара аласыз.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} сүрөт баарынан жоголот. Администраторлор альбомду 30 күн ичинде кайтара алышат.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} сүрөт баарынан жоголот. Администраторлор альбомду 30 күн ичинде кайтара алышат.
+Delete “{}” for Everybody?	«{}» баарынан өчүрүлсүнбү?
+More	Дагы
+Done	Даяр
+Name of the Album	Альбомдун аталышы
+Get “{}” Back?	«{}» кайтарылсынбы?
+Cancel	Жокко чыгаруу
+Get It	Жүктөп алуу
 %-d %B %Y	%Y-ж. %-d-%B
 Still Empty	Азырынча бош
 Drag pictures or videos here or open them with the plus.	Сүрөт же видеолорду бул жерге сүйрөп келиңиз же плюс аркылуу ачыңыз.
 No Results Found	Эч нерсе табылган жок
 Search for an album, a month or a person.	Альбом, ай же адамды издеңиз.
+Select	Тандоо
+Into Album	Альбомго
+picture	сүрөт
+pictures	сүрөт
 %A, %-d %B %Y	%Y-ж. %-d-%B, %A
 Video	Видео
 Photo	Фото
 Text for the Album	Альбомдун тексти
 Write Text	Текст жазуу
-No Comments Yet	Азырынча комментарий жок
-Write a Comment	Комментарий жазуу
-Send	Жөнөтүү
 Cannot Be Shown Here	Бул жерде көрсөтүүгө болбойт
 The original is here and can be saved.	Түпнуска ушул жерде, аны сактап алсаңыз болот.
 Previous Picture	Мурунку сүрөт
 Next Picture	Кийинки сүрөт
 Save Original	Түпнусканы сактоо
+Other Album	Башка альбом
+Use as Cover	Мукаба кылуу
 Comments	Комментарийлер
 Original saved	Түпнуска сакталды
 No Albums Yet	Азырынча альбом жок
-picture	сүрөт
-pictures	сүрөт
+Being Left	Чыгып жатасыз
 Add Pictures to This Album	Бул альбомго сүрөт кошуу
-New Album	Жаңы альбом
 Create	Түзүү
 Name	Аталышы
 The bin is empty.	Себет бош.
-Gone for good in {} days	{} күндөн кийин биротоло өчөт
 Bring Back	Калыбына келтирүү
-Bin	Себет
 Your photos, only on your devices.	Сүрөттөрүңүз өз түзмөктөрүңүздө гана.
-Delete for Everybody	Баарынан өчүрүү
 Invite	Чакыруу
 Start	Түзүү
 Join	Кошулуу
@@ -65,7 +98,6 @@ Later	Кийинчерээк
 Decline	Четке кагуу
 Add	Кошуу
 Let In	Киргизүү
-Cancel	Жокко чыгаруу
 Delete “{}” from This Device?	«{}» бул түзмөктөн өчүрүлсүнбү?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Сиз эми бул үй-бүлөдө эмессиз. Бул жердегинин баары биротоло өчөт. Башкаларда баары калат.
 Delete	Өчүрүү
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Ү�
 Leave “{}”?	«{}» ичинен чыгасызбы?
 Leave	Чыгуу
 New Head Admin	Жаңы башкы администратор
-Delete “{}” for Everybody?	«{}» баарынан өчүрүлсүнбү?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Үй-бүлө бул жерден дароо жоголот. Башкалардын түзмөктөрүндө бардык альбом жана сүрөт 30 күндөн кийин өчөт. Ага чейин жокко чыгара аласыз.
 Your Name	Атыңыз
 Name and Picture	Аты жана сүрөтү
-Done	Даяр
 Name of the Family or Group	Үй-бүлөнүн же топтун аталышы
 No Longer Admin	Эми администратор эмес
 Hand the Head Role to {}?	Башкы администратор ролу {} дегенге өткөрүп берилсинби?
@@ -114,6 +144,15 @@ Scan with the Camera	Камера менен скандоо
 {} invites you to “{}”.	{} сизди «{}» тобуна чакырып жатат.
 There is no code in this picture.	Бул сүрөттө код жок.
 An admin still has to confirm you.	Администратор сизди дагы ырасташы керек.
+No Comments Yet	Азырынча комментарий жок
+Write a Comment	Комментарий жазуу
+Send	Жөнөтүү
+React with {}	{} реакциясын коюу
+edited	түзөтүлгөн
+Reply to {}	{} үчүн жооп
+Reply	Жооп берүү
+Edit	Түзөтүү
+Delete Comment?	Комментарий өчүрүлсүнбү?
 {} changed your text	{} текстиңизди өзгөрттү
 Edit Text	Текстти өзгөртүү
 Text	Текст
@@ -154,7 +193,6 @@ Family	Үй-бүлө
 Album, month or person	Альбом, ай же адам
 _New Album…	_Жаңы альбом…
 Add Pictures	Сүрөт кошуу
-More	Дагы
 Main Menu	Башкы меню
 Search	Издөө
 Families	Үй-бүлөлөр

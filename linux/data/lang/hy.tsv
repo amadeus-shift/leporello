@@ -5,39 +5,72 @@ Scan Code	Սկանավորել կոդը
 Leporello is running already without a window.	Leporello-ն արդեն աշխատում է առանց պատուհանի։
 The original has not arrived completely yet.	Բնօրինակը դեռ ամբողջությամբ չի հասել։
 This format cannot be read here.	Այս ձևաչափը այստեղ հնարավոր չէ կարդալ։
+Delete {} Picture for Everyone?	Ջնջե՞լ {} նկար բոլորի համար։
+Delete {} Pictures for Everyone?	Ջնջե՞լ {} նկար բոլորի համար։
+They disappear for everyone in the family.	Դրանք կանհետանան ընտանիքի բոլոր անդամների մոտ։
+Bin	Աղբաման
+Gone for good in {} days	Վերջնականապես կանհետանա {} օրից
+Delete for Everybody	Ջնջել բոլորի համար
+Export	Արտահանել
+{0} of {1} pictures	{0} / {1} նկար
+Exported	Արտահանվեց
+Move {} Picture	Տեղափոխել {} նկար
+Move {} Pictures	Տեղափոխել {} նկար
+New Album	Նոր ալբոմ
+Only Timeline	Միայն ժամանակագրությունում
+Not in Any Album	Ոչ մի ալբոմում
+Taken	Նկարվել է
+Added By	Ավելացրել է
+Album	Ալբոմ
+None	Չկա
+Size	Չափ
+Arrived with {0} of {1}	Հասել է {0} / {1}
+Has It	Արդեն ունի
+On Its Way	Ճանապարհին է
+Info	Տեղեկություն
+Rename	Վերանվանել
+Take Off This Device	Հանել այս սարքից
+This frees {0}. The family keeps “{1}”, and you can get it back.	Կազատվի {0}։ «{1}»-ը կմնա ընտանիքում, և կարող ես հետ բերել։
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} նկար կանհետանա բոլորի մոտ։ Ադմինները կարող են 30 օրվա ընթացքում վերականգնել ալբոմը։
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} նկար կանհետանա բոլորի մոտ։ Ադմինները կարող են 30 օրվա ընթացքում վերականգնել ալբոմը։
+Delete “{}” for Everybody?	Ջնջե՞լ «{}»-ը բոլորի համար։
+More	Ավելին
+Done	Պատրաստ է
+Name of the Album	Ալբոմի անունը
+Get “{}” Back?	Վերադարձնե՞լ «{}»-ը։
+Cancel	Չեղարկել
+Get It	Ներբեռնել
 %-d %B %Y	%-d %B, %Y թ.
 Still Empty	Դեռ դատարկ է
 Drag pictures or videos here or open them with the plus.	Քաշիր նկարներ կամ տեսանյութեր այստեղ կամ բացիր դրանք գումարած նշանով։
 No Results Found	Արդյունքներ չեն գտնվել
 Search for an album, a month or a person.	Որոնիր ալբոմ, ամիս կամ մարդ։
+Select	Ընտրել
+Into Album	Ալբոմ
+picture	նկար
+pictures	նկար
 %A, %-d %B %Y	%A, %-d %B, %Y թ.
 Video	Տեսանյութ
 Photo	Լուսանկար
 Text for the Album	Ալբոմի տեքստը
 Write Text	Գրել տեքստ
-No Comments Yet	Դեռ մեկնաբանություններ չկան
-Write a Comment	Գրել մեկնաբանություն
-Send	Ուղարկել
 Cannot Be Shown Here	Այստեղ հնարավոր չէ ցուցադրել
 The original is here and can be saved.	Բնօրինակն այստեղ է և կարելի է պահել։
 Previous Picture	Նախորդ նկարը
 Next Picture	Հաջորդ նկարը
 Save Original	Պահել բնօրինակը
+Other Album	Այլ ալբոմ
+Use as Cover	Դարձնել շապիկ
 Comments	Մեկնաբանություններ
 Original saved	Բնօրինակը պահվեց
 No Albums Yet	Դեռ ալբոմներ չկան
-picture	նկար
-pictures	նկար
+Being Left	Դուրս ես գալիս
 Add Pictures to This Album	Ավելացնել նկարներ այս ալբոմում
-New Album	Նոր ալբոմ
 Create	Ստեղծել
 Name	Անուն
 The bin is empty.	Աղբամանը դատարկ է։
-Gone for good in {} days	Վերջնականապես կանհետանա {} օրից
 Bring Back	Վերականգնել
-Bin	Աղբաման
 Your photos, only on your devices.	Քո լուսանկարները՝ միայն ձեր սարքերում։
-Delete for Everybody	Ջնջել բոլորի համար
 Invite	Հրավիրել
 Start	Ստեղծել
 Join	Միանալ
@@ -65,7 +98,6 @@ Later	Ավելի ուշ
 Decline	Մերժել
 Add	Ավելացնել
 Let In	Ընդունել
-Cancel	Չեղարկել
 Delete “{}” from This Device?	Ջնջե՞լ «{}»-ը այս սարքից։
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Դու այլևս այս ընտանիքում չես։ Այստեղ եղածը կանհետանա ընդմիշտ։ Մյուսների մոտ ամեն ինչ կմնա։
 Delete	Ջնջել
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Ը�
 Leave “{}”?	Դուրս գա՞լ «{}»-ից։
 Leave	Դուրս գալ
 New Head Admin	Նոր գլխավոր ադմին
-Delete “{}” for Everybody?	Ջնջե՞լ «{}»-ը բոլորի համար։
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Ընտանիքն անմիջապես կվերանա այստեղից։ Մյուսների սարքերում բոլոր ալբոմներն ու նկարները կջնջվեն 30 օրից։ Մինչ այդ կարող ես հետ վերցնել։
 Your Name	Քո անունը
 Name and Picture	Անուն և նկար
-Done	Պատրաստ է
 Name of the Family or Group	Ընտանիքի կամ խմբի անվանումը
 No Longer Admin	Այլևս ադմին չէ
 Hand the Head Role to {}?	Փոխանցե՞լ գլխավորի դերը {} օգտատիրոջը։
@@ -114,6 +144,15 @@ Scan with the Camera	Սկանավորել տեսախցիկով
 {} invites you to “{}”.	{} հրավիրում է քեզ «{}»։
 There is no code in this picture.	Այս նկարում կոդ չկա։
 An admin still has to confirm you.	Ադմինը դեռ պետք է քեզ հաստատի։
+No Comments Yet	Դեռ մեկնաբանություններ չկան
+Write a Comment	Գրել մեկնաբանություն
+Send	Ուղարկել
+React with {}	Արձագանքել {}
+edited	խմբագրված
+Reply to {}	Պատասխան՝ {}
+Reply	Պատասխանել
+Edit	Խմբագրել
+Delete Comment?	Ջնջե՞լ մեկնաբանությունը։
 {} changed your text	{} փոխել է քո տեքստը
 Edit Text	Խմբագրել տեքստը
 Text	Տեքստ
@@ -154,7 +193,6 @@ Family	Ընտանիք
 Album, month or person	Ալբոմ, ամիս կամ մարդ
 _New Album…	_Նոր ալբոմ…
 Add Pictures	Ավելացնել նկարներ
-More	Ավելին
 Main Menu	Գլխավոր ընտրացանկ
 Search	Որոնել
 Families	Ընտանիքներ

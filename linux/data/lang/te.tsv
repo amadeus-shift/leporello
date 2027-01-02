@@ -5,39 +5,72 @@ Scan Code	కోడ్ స్కాన్ చేయి
 Leporello is running already without a window.	Leporello ఇప్పటికే విండో లేకుండా పనిచేస్తోంది.
 The original has not arrived completely yet.	ఒరిజినల్ ఇంకా పూర్తిగా రాలేదు.
 This format cannot be read here.	ఈ ఫార్మాట్‌ను ఇక్కడ చదవలేము.
+Delete {} Picture for Everyone?	{} ఫోటోను అందరికీ తొలగించాలా?
+Delete {} Pictures for Everyone?	{} ఫోటోలను అందరికీ తొలగించాలా?
+They disappear for everyone in the family.	ఇవి కుటుంబంలో అందరికీ కనిపించకుండా పోతాయి.
+Bin	చెత్తబుట్ట
+Gone for good in {} days	{} రోజుల్లో శాశ్వతంగా పోతుంది
+Delete for Everybody	అందరికీ తొలగించు
+Export	ఎగుమతి చేయి
+{0} of {1} pictures	{1}లో {0} ఫోటోలు
+Exported	ఎగుమతి అయింది
+Move {} Picture	{} ఫోటోను తరలించు
+Move {} Pictures	{} ఫోటోలను తరలించు
+New Album	కొత్త ఆల్బమ్
+Only Timeline	టైమ్‌లైన్ మాత్రమే
+Not in Any Album	ఏ ఆల్బమ్‌లోనూ లేదు
+Taken	తీసినది
+Added By	జోడించినవారు
+Album	ఆల్బమ్
+None	ఏదీ లేదు
+Size	పరిమాణం
+Arrived with {0} of {1}	{1}లో {0} మందికి చేరింది
+Has It	ఉంది
+On Its Way	దారిలో ఉంది
+Info	వివరాలు
+Rename	పేరు మార్చు
+Take Off This Device	ఈ పరికరం నుండి తీసివేయి
+This frees {0}. The family keeps “{1}”, and you can get it back.	దీంతో {0} ఖాళీ అవుతుంది. “{1}” కుటుంబం వద్ద ఉంటుంది, మీరు తిరిగి తెచ్చుకోవచ్చు.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ఫోటో అందరికీ కనిపించకుండా పోతుంది. అడ్మిన్‌లు 30 రోజులలోపు ఆల్బమ్‌ను తిరిగి తేవచ్చు.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ఫోటోలు అందరికీ కనిపించకుండా పోతాయి. అడ్మిన్‌లు 30 రోజులలోపు ఆల్బమ్‌ను తిరిగి తేవచ్చు.
+Delete “{}” for Everybody?	“{}”ను అందరికీ తొలగించాలా?
+More	మరిన్ని
+Done	పూర్తయింది
+Name of the Album	ఆల్బమ్ పేరు
+Get “{}” Back?	“{}”ను తిరిగి తెచ్చుకోవాలా?
+Cancel	రద్దు చేయి
+Get It	తెచ్చుకో
 %-d %B %Y	%-d %B %Y
 Still Empty	ఇంకా ఖాళీగా ఉంది
 Drag pictures or videos here or open them with the plus.	ఫోటోలు లేదా వీడియోలను ఇక్కడికి లాగండి, లేదా ప్లస్‌తో తెరవండి.
 No Results Found	ఫలితాలు లేవు
 Search for an album, a month or a person.	ఆల్బమ్, నెల లేదా వ్యక్తి కోసం వెతకండి.
+Select	ఎంచుకో
+Into Album	ఆల్బమ్‌లోకి
+picture	ఫోటో
+pictures	ఫోటోలు
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	వీడియో
 Photo	ఫోటో
 Text for the Album	ఆల్బమ్ కోసం వ్యాఖ్యానం
 Write Text	వ్యాఖ్యానం రాయి
-No Comments Yet	ఇంకా కామెంట్‌లు లేవు
-Write a Comment	కామెంట్ రాయండి
-Send	పంపు
 Cannot Be Shown Here	ఇక్కడ చూపలేము
 The original is here and can be saved.	ఒరిజినల్ ఇక్కడ ఉంది, సేవ్ చేయవచ్చు.
 Previous Picture	మునుపటి ఫోటో
 Next Picture	తర్వాతి ఫోటో
 Save Original	ఒరిజినల్ సేవ్ చేయి
+Other Album	వేరే ఆల్బమ్
+Use as Cover	కవర్‌గా పెట్టు
 Comments	కామెంట్‌లు
 Original saved	ఒరిజినల్ సేవ్ అయింది
 No Albums Yet	ఇంకా ఆల్బమ్‌లు లేవు
-picture	ఫోటో
-pictures	ఫోటోలు
+Being Left	వెళ్లిపోతున్నారు
 Add Pictures to This Album	ఈ ఆల్బమ్‌కు ఫోటోలు జోడించు
-New Album	కొత్త ఆల్బమ్
 Create	సృష్టించు
 Name	పేరు
 The bin is empty.	చెత్తబుట్ట ఖాళీగా ఉంది.
-Gone for good in {} days	{} రోజుల్లో శాశ్వతంగా పోతుంది
 Bring Back	తిరిగి తెచ్చు
-Bin	చెత్తబుట్ట
 Your photos, only on your devices.	మీ ఫోటోలు, మీ పరికరాలలో మాత్రమే.
-Delete for Everybody	అందరికీ తొలగించు
 Invite	ఆహ్వానించు
 Start	ప్రారంభించు
 Join	చేరు
@@ -65,7 +98,6 @@ Later	తర్వాత
 Decline	తిరస్కరించు
 Add	జోడించు
 Let In	రానివ్వు
-Cancel	రద్దు చేయి
 Delete “{}” from This Device?	“{}”ను ఈ పరికరం నుండి తొలగించాలా?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	మీరు ఇక ఈ కుటుంబంలో లేరు. ఇక్కడ ఉన్నవి శాశ్వతంగా పోతాయి. ఇతరుల వద్ద అన్నీ ఉంటాయి.
 Delete	తొలగించు
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	క
 Leave “{}”?	“{}” నుండి వెళ్లిపోవాలా?
 Leave	వెళ్లిపో
 New Head Admin	కొత్త ప్రధాన అడ్మిన్
-Delete “{}” for Everybody?	“{}”ను అందరికీ తొలగించాలా?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	కుటుంబం ఇక్కడి నుండి వెంటనే మాయమవుతుంది. ఇతరుల పరికరాలలో అన్ని ఆల్బమ్‌లు, ఫోటోలు 30 రోజుల్లో తొలగిపోతాయి. అప్పటివరకు మీరు దీన్ని వెనక్కి తీసుకోవచ్చు.
 Your Name	మీ పేరు
 Name and Picture	పేరు, ఫోటో
-Done	పూర్తయింది
 Name of the Family or Group	కుటుంబం లేదా గ్రూప్ పేరు
 No Longer Admin	ఇక అడ్మిన్ కాదు
 Hand the Head Role to {}?	ప్రధాన బాధ్యతను {}‌కు అప్పగించాలా?
@@ -114,6 +144,15 @@ Scan with the Camera	కెమెరాతో స్కాన్ చేయి
 {} invites you to “{}”.	{} మిమ్మల్ని “{}”కు ఆహ్వానిస్తున్నారు.
 There is no code in this picture.	ఈ చిత్రంలో కోడ్ లేదు.
 An admin still has to confirm you.	ఒక అడ్మిన్ మిమ్మల్ని ఇంకా నిర్ధారించాలి.
+No Comments Yet	ఇంకా కామెంట్‌లు లేవు
+Write a Comment	కామెంట్ రాయండి
+Send	పంపు
+React with {}	{}తో స్పందించు
+edited	సవరించారు
+Reply to {}	{}కు జవాబివ్వు
+Reply	జవాబివ్వు
+Edit	సవరించు
+Delete Comment?	కామెంట్ తొలగించాలా?
 {} changed your text	{} మీ రాతను మార్చారు
 Edit Text	వ్యాఖ్యానం సవరించు
 Text	వ్యాఖ్యానం
@@ -154,7 +193,6 @@ Family	కుటుంబం
 Album, month or person	ఆల్బమ్, నెల లేదా వ్యక్తి
 _New Album…	కొత్త ఆల్బమ్… (_N)
 Add Pictures	ఫోటోలు జోడించు
-More	మరిన్ని
 Main Menu	ప్రధాన మెనూ
 Search	వెతుకు
 Families	కుటుంబాలు

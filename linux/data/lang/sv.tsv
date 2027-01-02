@@ -5,39 +5,72 @@ Scan Code	Skanna kod
 Leporello is running already without a window.	Leporello körs redan utan fönster.
 The original has not arrived completely yet.	Originalet har inte kommit helt än.
 This format cannot be read here.	Det här formatet kan inte läsas här.
+Delete {} Picture for Everyone?	Radera {} bild för alla?
+Delete {} Pictures for Everyone?	Radera {} bilder för alla?
+They disappear for everyone in the family.	De försvinner för alla i familjen.
+Bin	Papperskorgen
+Gone for good in {} days	Borta för gott om {} dagar
+Delete for Everybody	Radera för alla
+Export	Exportera
+{0} of {1} pictures	{0} av {1} bilder
+Exported	Exporterat
+Move {} Picture	Flytta {} bild
+Move {} Pictures	Flytta {} bilder
+New Album	Nytt album
+Only Timeline	Bara tidslinjen
+Not in Any Album	Inte i något album
+Taken	Tagen
+Added By	Tillagd av
+Album	Album
+None	Inget
+Size	Storlek
+Arrived with {0} of {1}	Framme hos {0} av {1}
+Has It	Har den
+On Its Way	På väg
+Info	Info
+Rename	Byt namn
+Take Off This Device	Ta bort från den här enheten
+This frees {0}. The family keeps “{1}”, and you can get it back.	Det frigör {0}. Familjen behåller ”{1}” och du kan hämta tillbaka det.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} bild försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} bilder försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.
+Delete “{}” for Everybody?	Radera ”{}” för alla?
+More	Mer
+Done	Klar
+Name of the Album	Albumets namn
+Get “{}” Back?	Hämta tillbaka ”{}”?
+Cancel	Avbryt
+Get It	Hämta
 %-d %B %Y	%-d %B %Y
 Still Empty	Tomt än
 Drag pictures or videos here or open them with the plus.	Dra bilder eller videor hit eller öppna dem med plusknappen.
 No Results Found	Inga resultat
 Search for an album, a month or a person.	Sök efter ett album, en månad eller en person.
+Select	Markera
+Into Album	Till album
+picture	bild
+pictures	bilder
 %A, %-d %B %Y	%A %-d %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Text till albumet
 Write Text	Skriv text
-No Comments Yet	Inga kommentarer än
-Write a Comment	Skriv en kommentar
-Send	Skicka
 Cannot Be Shown Here	Kan inte visas här
 The original is here and can be saved.	Originalet finns här och kan sparas.
 Previous Picture	Föregående bild
 Next Picture	Nästa bild
 Save Original	Spara original
+Other Album	Annat album
+Use as Cover	Använd som omslag
 Comments	Kommentarer
 Original saved	Originalet sparat
 No Albums Yet	Inga album än
-picture	bild
-pictures	bilder
+Being Left	Lämnas
 Add Pictures to This Album	Lägg till bilder i albumet
-New Album	Nytt album
 Create	Skapa
 Name	Namn
 The bin is empty.	Papperskorgen är tom.
-Gone for good in {} days	Borta för gott om {} dagar
 Bring Back	Hämta tillbaka
-Bin	Papperskorgen
 Your photos, only on your devices.	Dina foton, bara på era enheter.
-Delete for Everybody	Radera för alla
 Invite	Bjud in
 Start	Starta
 Join	Gå med
@@ -65,7 +98,6 @@ Later	Senare
 Decline	Avböj
 Add	Lägg till
 Let In	Släpp in
-Cancel	Avbryt
 Delete “{}” from This Device?	Radera ”{}” från den här enheten?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Du är inte längre med i familjen. Det som finns här försvinner för gott. De andra behåller allt.
 Delete	Radera
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Fam
 Leave “{}”?	Lämna ”{}”?
 Leave	Lämna
 New Head Admin	Ny huvudadministratör
-Delete “{}” for Everybody?	Radera ”{}” för alla?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Familjen försvinner härifrån direkt. På de andras enheter raderas alla album och bilder om 30 dagar. Fram till dess kan du ångra dig.
 Your Name	Ditt namn
 Name and Picture	Namn och bild
-Done	Klar
 Name of the Family or Group	Namn på familjen eller gruppen
 No Longer Admin	Inte längre administratör
 Hand the Head Role to {}?	Lämna över huvudrollen till {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skanna med kameran
 {} invites you to “{}”.	{} bjuder in dig till ”{}”.
 There is no code in this picture.	Det finns ingen kod i den här bilden.
 An admin still has to confirm you.	En administratör måste fortfarande bekräfta dig.
+No Comments Yet	Inga kommentarer än
+Write a Comment	Skriv en kommentar
+Send	Skicka
+React with {}	Reagera med {}
+edited	redigerad
+Reply to {}	Svara {}
+Reply	Svara
+Edit	Redigera
+Delete Comment?	Radera kommentaren?
 {} changed your text	{} har ändrat din text
 Edit Text	Redigera text
 Text	Text
@@ -154,7 +193,6 @@ Family	Familj
 Album, month or person	Album, månad eller person
 _New Album…	_Nytt album…
 Add Pictures	Lägg till bilder
-More	Mer
 Main Menu	Huvudmeny
 Search	Sök
 Families	Familjer

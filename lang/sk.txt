@@ -546,3 +546,4 @@ g_6e858c	Je tu nová verzia
 g_c1c100	Aktualizovať
 g_10814f	Aktualizuje sa. Leporello sa potom znova otvorí.
 g_6982fd	Aktualizácia sa nepodarila
+g_a61ab1	Odstrániť z tohto zariadenia

@@ -5,39 +5,72 @@ Scan Code	Kodê bişopîne
 Leporello is running already without a window.	Leporello jixwe bê pencere dixebite.
 The original has not arrived completely yet.	Dosyaya resen hîn bi temamî nehatiye.
 This format cannot be read here.	Ev format li vir nayê xwendin.
+Delete {} Picture for Everyone?	{} wêne ji bo her kesî were jêbirin?
+Delete {} Pictures for Everyone?	{} wêne ji bo her kesî werin jêbirin?
+They disappear for everyone in the family.	Ji bo her kesî di malbatê de winda dibin.
+Bin	Çopdank
+Gone for good in {} days	Piştî {} rojan bi temamî winda dibe
+Delete for Everybody	Ji bo her kesî jê bibe
+Export	Derxistin
+{0} of {1} pictures	{0} / {1} wêne
+Exported	Hat derxistin
+Move {} Picture	{} wêneyî biguhezîne
+Move {} Pictures	{} wêneyan biguhezîne
+New Album	Albûma nû
+Only Timeline	Tenê xêza demê
+Not in Any Album	Di tu albûmê de nîne
+Taken	Dema kişandinê
+Added By	Yê/a lê zêde kiriye
+Album	Albûm
+None	Tune
+Size	Mezinahî
+Arrived with {0} of {1}	Gihîştin: {0} / {1}
+Has It	Gihîştiyê
+On Its Way	Di rê de ye
+Info	Agahî
+Rename	Nav biguherîne
+Take Off This Device	Ji vê cîhazê rake
+This frees {0}. The family keeps “{1}”, and you can get it back.	Ev {0} cih vala dike. Malbat “{1}” diparêze, û tu dikarî wê vegerînî.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} wêne ji bo her kesî winda dibe. Rêveber dikarin di nav 30 rojan de albûmê vegerînin.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} wêne ji bo her kesî winda dibin. Rêveber dikarin di nav 30 rojan de albûmê vegerînin.
+Delete “{}” for Everybody?	“{}” ji bo her kesî were jêbirin?
+More	Zêdetir
+Done	Temam
+Name of the Album	Navê albûmê
+Get “{}” Back?	“{}” were vegerandin?
+Cancel	Betal bike
+Get It	Bîne
 %-d %B %Y	%-d %B %Y
 Still Empty	Hîn vala ye
 Drag pictures or videos here or open them with the plus.	Wêne an vîdyoyan bikişîne vir an bi nîşana zêdekirinê veke.
 No Results Found	Encam nehat dîtin
 Search for an album, a month or a person.	Li albûm, meh an kesekî bigere.
+Select	Hilbijêre
+Into Album	Bike albûmê
+picture	wêne
+pictures	wêne
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Vîdyo
 Photo	Wêne
 Text for the Album	Nivîsa albûmê
 Write Text	Nivîs binivîse
-No Comments Yet	Hîn şîrove tune
-Write a Comment	Şîroveyek binivîse
-Send	Bişîne
 Cannot Be Shown Here	Li vir nayê nîşandan
 The original is here and can be saved.	Dosyaya resen li vir e û dikare were tomarkirin.
 Previous Picture	Wêneyê berê
 Next Picture	Wêneyê din
 Save Original	Dosyaya resen tomar bike
+Other Album	Albûmeke din
+Use as Cover	Bike berg
 Comments	Şîrove
 Original saved	Dosyaya resen hat tomarkirin
 No Albums Yet	Hîn albûm tune
-picture	wêne
-pictures	wêne
+Being Left	Tê derketin
 Add Pictures to This Album	Wêneyan li vê albûmê zêde bike
-New Album	Albûma nû
 Create	Çêke
 Name	Nav
 The bin is empty.	Çopdank vala ye.
-Gone for good in {} days	Piştî {} rojan bi temamî winda dibe
 Bring Back	Vegerîne
-Bin	Çopdank
 Your photos, only on your devices.	Wêneyên te, tenê li ser cîhazên te.
-Delete for Everybody	Ji bo her kesî jê bibe
 Invite	Vexwîne
 Start	Ava bike
 Join	Tevlî bibe
@@ -65,7 +98,6 @@ Later	Paşê
 Decline	Red bike
 Add	Lê zêde bike
 Let In	Qebûl bike
-Cancel	Betal bike
 Delete “{}” from This Device?	“{}” ji vê cîhazê were jêbirin?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Tu êdî ne di vê malbatê de yî. Tiştên li vir dê bi temamî winda bibin. Yên din her tiştî diparêzin.
 Delete	Jê bibe
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Mal
 Leave “{}”?	Ji “{}” derkevî?
 Leave	Derkeve
 New Head Admin	Serrêveberê nû
-Delete “{}” for Everybody?	“{}” ji bo her kesî were jêbirin?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Malbat tavilê ji vir winda dibe. Li ser cîhazên yên din hemû albûm û wêne piştî 30 rojan têne jêbirin. Heta wê demê tu dikarî vegerînî.
 Your Name	Navê te
 Name and Picture	Nav û wêne
-Done	Temam
 Name of the Family or Group	Navê malbatê an komê
 No Longer Admin	Ji rêveberiyê derxe
 Hand the Head Role to {}?	Rola serrêveber ji {} re were radestkirin?
@@ -114,6 +144,15 @@ Scan with the Camera	Bi kamerayê bişopîne
 {} invites you to “{}”.	{} te vedixwîne “{}”.
 There is no code in this picture.	Di vî wêneyî de kod tune.
 An admin still has to confirm you.	Divê hîn rêveberek te piştrast bike.
+No Comments Yet	Hîn şîrove tune
+Write a Comment	Şîroveyek binivîse
+Send	Bişîne
+React with {}	Bi {} bertek nîşan bide
+edited	hat guherandin
+Reply to {}	Bersiva {} bide
+Reply	Bersiv bide
+Edit	Biguherîne
+Delete Comment?	Şîrove were jêbirin?
 {} changed your text	{} nivîsa te guherand
 Edit Text	Nivîsê biguherîne
 Text	Nivîs
@@ -154,7 +193,6 @@ Family	Malbat
 Album, month or person	Albûm, meh an kes
 _New Album…	_Albûma nû…
 Add Pictures	Wêne lê zêde bike
-More	Zêdetir
 Main Menu	Menuya sereke
 Search	Bigere
 Families	Malbat

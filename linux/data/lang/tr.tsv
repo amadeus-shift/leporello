@@ -5,39 +5,72 @@ Scan Code	Kodu tara
 Leporello is running already without a window.	Leporello zaten penceresiz çalışıyor.
 The original has not arrived completely yet.	Orijinal henüz tamamen gelmedi.
 This format cannot be read here.	Bu biçim burada okunamıyor.
+Delete {} Picture for Everyone?	{} resim herkes için silinsin mi?
+Delete {} Pictures for Everyone?	{} resim herkes için silinsin mi?
+They disappear for everyone in the family.	Ailedeki herkes için kaybolur.
+Bin	Çöp kutusu
+Gone for good in {} days	{} gün sonra kalıcı olarak silinir
+Delete for Everybody	Herkes için sil
+Export	Dışa aktar
+{0} of {1} pictures	{0} / {1} resim
+Exported	Dışa aktarıldı
+Move {} Picture	{} resmi taşı
+Move {} Pictures	{} resmi taşı
+New Album	Yeni albüm
+Only Timeline	Yalnızca zaman çizelgesi
+Not in Any Album	Hiçbir albümde değil
+Taken	Çekilme
+Added By	Ekleyen
+Album	Albüm
+None	Yok
+Size	Boyut
+Arrived with {0} of {1}	Ulaşan: {0} / {1}
+Has It	Onda var
+On Its Way	Yolda
+Info	Bilgi
+Rename	Yeniden adlandır
+Take Off This Device	Bu cihazdan kaldır
+This frees {0}. The family keeps “{1}”, and you can get it back.	{0} yer açılır. Aile “{1}” albümünü saklar, geri getirebilirsiniz.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.
+Delete “{}” for Everybody?	“{}” herkes için silinsin mi?
+More	Diğer
+Done	Bitti
+Name of the Album	Albüm adı
+Get “{}” Back?	“{}” geri getirilsin mi?
+Cancel	İptal
+Get It	Geri getir
 %-d %B %Y	%-d %B %Y
 Still Empty	Henüz boş
 Drag pictures or videos here or open them with the plus.	Resim veya videoları buraya sürükleyin ya da artı düğmesiyle açın.
 No Results Found	Sonuç bulunamadı
 Search for an album, a month or a person.	Bir albüm, ay veya kişi arayın.
+Select	Seç
+Into Album	Albüme
+picture	resim
+pictures	resim
 %A, %-d %B %Y	%-d %B %Y %A
 Video	Video
 Photo	Fotoğraf
 Text for the Album	Albüm için metin
 Write Text	Metin yaz
-No Comments Yet	Henüz yorum yok
-Write a Comment	Yorum yaz
-Send	Gönder
 Cannot Be Shown Here	Burada gösterilemiyor
 The original is here and can be saved.	Orijinal burada ve kaydedilebilir.
 Previous Picture	Önceki resim
 Next Picture	Sonraki resim
 Save Original	Orijinali kaydet
+Other Album	Başka albüm
+Use as Cover	Kapak yap
 Comments	Yorumlar
 Original saved	Orijinal kaydedildi
 No Albums Yet	Henüz albüm yok
-picture	resim
-pictures	resim
+Being Left	Ayrılınıyor
 Add Pictures to This Album	Bu albüme resim ekle
-New Album	Yeni albüm
 Create	Oluştur
 Name	Ad
 The bin is empty.	Çöp kutusu boş.
-Gone for good in {} days	{} gün sonra kalıcı olarak silinir
 Bring Back	Geri getir
-Bin	Çöp kutusu
 Your photos, only on your devices.	Fotoğraflarınız yalnızca cihazlarınızda.
-Delete for Everybody	Herkes için sil
 Invite	Davet et
 Start	Kur
 Join	Katıl
@@ -65,7 +98,6 @@ Later	Sonra
 Decline	Reddet
 Add	Ekle
 Let In	İçeri al
-Cancel	İptal
 Delete “{}” from This Device?	“{}” bu cihazdan silinsin mi?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Artık bu ailede değilsiniz. Buradakiler kalıcı olarak silinecek. Diğerleri her şeyi saklar.
 Delete	Sil
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Ail
 Leave “{}”?	“{}” grubundan ayrılınsın mı?
 Leave	Ayrıl
 New Head Admin	Yeni baş yönetici
-Delete “{}” for Everybody?	“{}” herkes için silinsin mi?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Aile buradan hemen kaybolur. Diğerlerinin cihazlarında tüm albüm ve resimler 30 gün içinde silinir. O zamana kadar geri alabilirsiniz.
 Your Name	Adınız
 Name and Picture	Ad ve resim
-Done	Bitti
 Name of the Family or Group	Aile veya grup adı
 No Longer Admin	Yöneticiliği kaldır
 Hand the Head Role to {}?	Baş yöneticilik {} kişisine devredilsin mi?
@@ -114,6 +144,15 @@ Scan with the Camera	Kamerayla tara
 {} invites you to “{}”.	{} sizi “{}” grubuna davet ediyor.
 There is no code in this picture.	Bu resimde kod yok.
 An admin still has to confirm you.	Bir yöneticinin sizi onaylaması gerekiyor.
+No Comments Yet	Henüz yorum yok
+Write a Comment	Yorum yaz
+Send	Gönder
+React with {}	{} ile tepki ver
+edited	düzenlendi
+Reply to {}	{} kişisine yanıt
+Reply	Yanıtla
+Edit	Düzenle
+Delete Comment?	Yorum silinsin mi?
 {} changed your text	{} metninizi değiştirdi
 Edit Text	Metni düzenle
 Text	Metin
@@ -154,7 +193,6 @@ Family	Aile
 Album, month or person	Albüm, ay veya kişi
 _New Album…	_Yeni albüm…
 Add Pictures	Resim ekle
-More	Diğer
 Main Menu	Ana menü
 Search	Ara
 Families	Aileler

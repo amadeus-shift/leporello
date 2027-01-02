@@ -18,8 +18,8 @@ android {
         // Holochain runs on 64 bits only.
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
         targetSdk = 37
-        versionCode = 4
-        versionName = "0.1.3"
+        versionCode = 5
+        versionName = "0.1.4"
     }
     // Lies outside of the project, never in the repository. Without it a release stays unsigned.
     val signing = File(System.getProperty("user.home"), ".config/leporello-signing")

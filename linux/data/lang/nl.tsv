@@ -5,39 +5,72 @@ Scan Code	Code scannen
 Leporello is running already without a window.	Leporello draait al zonder venster.
 The original has not arrived completely yet.	Het origineel is nog niet helemaal aangekomen.
 This format cannot be read here.	Dit formaat kan hier niet worden gelezen.
+Delete {} Picture for Everyone?	{} foto voor iedereen verwijderen?
+Delete {} Pictures for Everyone?	{} foto’s voor iedereen verwijderen?
+They disappear for everyone in the family.	Ze verdwijnen voor iedereen in de familie.
+Bin	Prullenbak
+Gone for good in {} days	Over {} dagen definitief weg
+Delete for Everybody	Voor iedereen verwijderen
+Export	Exporteren
+{0} of {1} pictures	{0} van {1} foto’s
+Exported	Geëxporteerd
+Move {} Picture	{} foto verplaatsen
+Move {} Pictures	{} foto’s verplaatsen
+New Album	Nieuw album
+Only Timeline	Alleen tijdlijn
+Not in Any Album	In geen enkel album
+Taken	Gemaakt
+Added By	Toegevoegd door
+Album	Album
+None	Geen
+Size	Grootte
+Arrived with {0} of {1}	Aangekomen bij {0} van {1}
+Has It	Heeft hem
+On Its Way	Onderweg
+Info	Info
+Rename	Naam wijzigen
+Take Off This Device	Van dit apparaat halen
+This frees {0}. The family keeps “{1}”, and you can get it back.	Dit maakt {0} vrij. De familie houdt ‘{1}’ en je kunt het weer terughalen.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} foto verdwijnt voor iedereen. Beheerders kunnen het album nog 30 dagen terughalen.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} foto’s verdwijnen voor iedereen. Beheerders kunnen het album nog 30 dagen terughalen.
+Delete “{}” for Everybody?	‘{}’ voor iedereen verwijderen?
+More	Meer
+Done	Klaar
+Name of the Album	Naam van het album
+Get “{}” Back?	‘{}’ terughalen?
+Cancel	Annuleren
+Get It	Terughalen
 %-d %B %Y	%-d %B %Y
 Still Empty	Nog leeg
 Drag pictures or videos here or open them with the plus.	Sleep foto’s of video’s hierheen of open ze met de plusknop.
 No Results Found	Geen resultaten
 Search for an album, a month or a person.	Zoek naar een album, een maand of een persoon.
+Select	Selecteren
+Into Album	In album
+picture	foto
+pictures	foto’s
 %A, %-d %B %Y	%A %-d %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Tekst bij het album
 Write Text	Tekst schrijven
-No Comments Yet	Nog geen reacties
-Write a Comment	Schrijf een reactie
-Send	Versturen
 Cannot Be Shown Here	Kan hier niet worden getoond
 The original is here and can be saved.	Het origineel is hier en kan worden opgeslagen.
 Previous Picture	Vorige foto
 Next Picture	Volgende foto
 Save Original	Origineel opslaan
+Other Album	Ander album
+Use as Cover	Als omslag gebruiken
 Comments	Reacties
 Original saved	Origineel opgeslagen
 No Albums Yet	Nog geen albums
-picture	foto
-pictures	foto’s
+Being Left	Wordt verlaten
 Add Pictures to This Album	Foto’s aan dit album toevoegen
-New Album	Nieuw album
 Create	Maken
 Name	Naam
 The bin is empty.	De prullenbak is leeg.
-Gone for good in {} days	Over {} dagen definitief weg
 Bring Back	Terughalen
-Bin	Prullenbak
 Your photos, only on your devices.	Jouw foto’s, alleen op jullie apparaten.
-Delete for Everybody	Voor iedereen verwijderen
 Invite	Uitnodigen
 Start	Beginnen
 Join	Meedoen
@@ -65,7 +98,6 @@ Later	Later
 Decline	Weigeren
 Add	Toevoegen
 Let In	Binnenlaten
-Cancel	Annuleren
 Delete “{}” from This Device?	‘{}’ van dit apparaat verwijderen?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Je zit niet meer in deze familie. Wat hier staat, is dan voorgoed weg. De anderen houden alles.
 Delete	Verwijderen
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	De 
 Leave “{}”?	‘{}’ verlaten?
 Leave	Verlaten
 New Head Admin	Nieuwe hoofdbeheerder
-Delete “{}” for Everybody?	‘{}’ voor iedereen verwijderen?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	De familie verdwijnt hier meteen. Op de apparaten van de anderen worden alle albums en foto’s over 30 dagen verwijderd. Tot die tijd kun je het terugdraaien.
 Your Name	Je naam
 Name and Picture	Naam en foto
-Done	Klaar
 Name of the Family or Group	Naam van de familie of groep
 No Longer Admin	Geen beheerder meer
 Hand the Head Role to {}?	Hoofdrol aan {} overdragen?
@@ -114,6 +144,15 @@ Scan with the Camera	Scannen met de camera
 {} invites you to “{}”.	{} nodigt je uit voor ‘{}’.
 There is no code in this picture.	Er staat geen code op deze afbeelding.
 An admin still has to confirm you.	Een beheerder moet je nog bevestigen.
+No Comments Yet	Nog geen reacties
+Write a Comment	Schrijf een reactie
+Send	Versturen
+React with {}	Reageren met {}
+edited	bewerkt
+Reply to {}	{} antwoorden
+Reply	Beantwoorden
+Edit	Bewerken
+Delete Comment?	Reactie verwijderen?
 {} changed your text	{} heeft je tekst gewijzigd
 Edit Text	Tekst bewerken
 Text	Tekst
@@ -154,7 +193,6 @@ Family	Familie
 Album, month or person	Album, maand of persoon
 _New Album…	_Nieuw album…
 Add Pictures	Foto’s toevoegen
-More	Meer
 Main Menu	Hoofdmenu
 Search	Zoeken
 Families	Families

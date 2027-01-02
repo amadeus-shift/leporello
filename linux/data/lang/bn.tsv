@@ -5,39 +5,72 @@ Scan Code	কোড স্ক্যান করুন
 Leporello is running already without a window.	Leporello আগে থেকেই উইন্ডো ছাড়া চলছে।
 The original has not arrived completely yet.	আসল ফাইলটি এখনও পুরোপুরি আসেনি।
 This format cannot be read here.	এই ফরম্যাট এখানে পড়া যায় না।
+Delete {} Picture for Everyone?	সবার জন্য {}টি ছবি মুছবেন?
+Delete {} Pictures for Everyone?	সবার জন্য {}টি ছবি মুছবেন?
+They disappear for everyone in the family.	পরিবারের সবার কাছ থেকে এগুলো মুছে যাবে।
+Bin	ট্র্যাশ
+Gone for good in {} days	{} দিন পরে চিরতরে মুছে যাবে
+Delete for Everybody	সবার জন্য মুছুন
+Export	এক্সপোর্ট করুন
+{0} of {1} pictures	{1}টির মধ্যে {0}টি ছবি
+Exported	এক্সপোর্ট হয়েছে
+Move {} Picture	{}টি ছবি সরান
+Move {} Pictures	{}টি ছবি সরান
+New Album	নতুন অ্যালবাম
+Only Timeline	শুধু টাইমলাইন
+Not in Any Album	কোনো অ্যালবামে নেই
+Taken	তোলা হয়েছে
+Added By	যোগ করেছেন
+Album	অ্যালবাম
+None	কোনোটিই নয়
+Size	সাইজ
+Arrived with {0} of {1}	{1}টির মধ্যে {0}টি নিয়ে পৌঁছেছে
+Has It	পেয়েছেন
+On Its Way	পথে আছে
+Info	তথ্য
+Rename	নাম বদলান
+Take Off This Device	এই ডিভাইস থেকে সরান
+This frees {0}. The family keeps “{1}”, and you can get it back.	এতে {0} জায়গা খালি হবে। পরিবারের কাছে “{1}” থাকবে, আপনি আবার ফিরিয়ে আনতে পারবেন।
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{}টি ছবি সবার কাছ থেকে মুছে যাবে। অ্যাডমিনরা ৩০ দিন পর্যন্ত অ্যালবামটি ফিরিয়ে আনতে পারবেন।
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{}টি ছবি সবার কাছ থেকে মুছে যাবে। অ্যাডমিনরা ৩০ দিন পর্যন্ত অ্যালবামটি ফিরিয়ে আনতে পারবেন।
+Delete “{}” for Everybody?	সবার জন্য “{}” মুছবেন?
+More	আরও
+Done	হয়ে গেছে
+Name of the Album	অ্যালবামের নাম
+Get “{}” Back?	“{}” ফিরিয়ে আনবেন?
+Cancel	বাতিল করুন
+Get It	নিয়ে আসুন
 %-d %B %Y	%-d %B %Y
 Still Empty	এখনও খালি
 Drag pictures or videos here or open them with the plus.	ছবি বা ভিডিও এখানে টেনে আনুন, অথবা প্লাস দিয়ে খুলুন।
 No Results Found	কোনো ফলাফল নেই
 Search for an album, a month or a person.	অ্যালবাম, মাস বা মানুষ খুঁজুন।
+Select	বেছে নিন
+Into Album	অ্যালবামে রাখুন
+picture	ছবি
+pictures	ছবি
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	ভিডিও
 Photo	ফটো
 Text for the Album	অ্যালবামের লেখা
 Write Text	কিছু লিখুন
-No Comments Yet	এখনও কোনো কমেন্ট নেই
-Write a Comment	কমেন্ট লিখুন
-Send	পাঠান
 Cannot Be Shown Here	এখানে দেখানো যাচ্ছে না
 The original is here and can be saved.	আসল ফাইলটি এখানে আছে, সেভ করা যাবে।
 Previous Picture	আগের ছবি
 Next Picture	পরের ছবি
 Save Original	আসল ফাইল সেভ করুন
+Other Album	অন্য অ্যালবাম
+Use as Cover	কভার হিসেবে রাখুন
 Comments	কমেন্ট
 Original saved	আসল ফাইল সেভ হয়েছে
 No Albums Yet	এখনও কোনো অ্যালবাম নেই
-picture	ছবি
-pictures	ছবি
+Being Left	ছেড়ে যাওয়া হচ্ছে
 Add Pictures to This Album	এই অ্যালবামে ছবি যোগ করুন
-New Album	নতুন অ্যালবাম
 Create	তৈরি করুন
 Name	নাম
 The bin is empty.	ট্র্যাশ খালি।
-Gone for good in {} days	{} দিন পরে চিরতরে মুছে যাবে
 Bring Back	ফিরিয়ে আনুন
-Bin	ট্র্যাশ
 Your photos, only on your devices.	আপনার ফটো, শুধু আপনাদের ডিভাইসে।
-Delete for Everybody	সবার জন্য মুছুন
 Invite	আমন্ত্রণ করুন
 Start	শুরু করুন
 Join	যোগ দিন
@@ -65,7 +98,6 @@ Later	পরে
 Decline	প্রত্যাখ্যান করুন
 Add	যোগ করুন
 Let In	আসতে দিন
-Cancel	বাতিল করুন
 Delete “{}” from This Device?	এই ডিভাইস থেকে “{}” মুছবেন?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	আপনি আর এই পরিবারে নেই। এখানে যা আছে তা চিরতরে মুছে যাবে। অন্যদের কাছে সব থাকবে।
 Delete	মুছুন
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	প
 Leave “{}”?	“{}” ছেড়ে যাবেন?
 Leave	ছেড়ে যান
 New Head Admin	নতুন প্রধান অ্যাডমিন
-Delete “{}” for Everybody?	সবার জন্য “{}” মুছবেন?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	পরিবারটি এখান থেকে সঙ্গে সঙ্গে চলে যাবে। অন্যদের ডিভাইসে সব অ্যালবাম ও ছবি ৩০ দিন পরে মুছে যাবে। ততদিন আপনি এটি ফিরিয়ে নিতে পারবেন।
 Your Name	আপনার নাম
 Name and Picture	নাম ও ছবি
-Done	হয়ে গেছে
 Name of the Family or Group	পরিবার বা দলের নাম
 No Longer Admin	আর অ্যাডমিন নয়
 Hand the Head Role to {}?	{}-কে প্রধানের দায়িত্ব দেবেন?
@@ -114,6 +144,15 @@ Scan with the Camera	ক্যামেরা দিয়ে স্ক্যা
 {} invites you to “{}”.	{} আপনাকে “{}”-এ আমন্ত্রণ করেছেন।
 There is no code in this picture.	এই ছবিতে কোনো কোড নেই।
 An admin still has to confirm you.	একজন অ্যাডমিনকে এখনও আপনাকে নিশ্চিত করতে হবে।
+No Comments Yet	এখনও কোনো কমেন্ট নেই
+Write a Comment	কমেন্ট লিখুন
+Send	পাঠান
+React with {}	{} দিয়ে প্রতিক্রিয়া দিন
+edited	এডিট করা হয়েছে
+Reply to {}	{}-কে উত্তর দিন
+Reply	উত্তর দিন
+Edit	এডিট করুন
+Delete Comment?	কমেন্ট মুছবেন?
 {} changed your text	{} আপনার লেখা বদলেছেন
 Edit Text	লেখা এডিট করুন
 Text	লেখা
@@ -154,7 +193,6 @@ Family	পরিবার
 Album, month or person	অ্যালবাম, মাস বা মানুষ
 _New Album…	নতুন অ্যালবাম… (_N)
 Add Pictures	ছবি যোগ করুন
-More	আরও
 Main Menu	প্রধান মেনু
 Search	খুঁজুন
 Families	পরিবার

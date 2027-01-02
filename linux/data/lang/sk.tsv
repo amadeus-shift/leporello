@@ -5,39 +5,72 @@ Scan Code	Naskenovať kód
 Leporello is running already without a window.	Leporello už beží bez okna.
 The original has not arrived completely yet.	Originál ešte nedorazil celý.
 This format cannot be read here.	Tento formát tu nemožno prečítať.
+Delete {} Picture for Everyone?	Odstrániť {} fotku všetkým?
+Delete {} Pictures for Everyone?	Odstrániť {} fotiek všetkým?
+They disappear for everyone in the family.	Zmiznú všetkým v rodine.
+Bin	Kôš
+Gone for good in {} days	Navždy zmizne o {} dní
+Delete for Everybody	Odstrániť pre všetkých
+Export	Exportovať
+{0} of {1} pictures	{0} z {1} fotiek
+Exported	Exportované
+Move {} Picture	Presunúť {} fotku
+Move {} Pictures	Presunúť {} fotiek
+New Album	Nový album
+Only Timeline	Len časová os
+Not in Any Album	Bez albumu
+Taken	Odfotené
+Added By	Pridané od
+Album	Album
+None	Žiadny
+Size	Veľkosť
+Arrived with {0} of {1}	Dorazilo: {0} z {1}
+Has It	Už má
+On Its Way	Na ceste
+Info	Informácie
+Rename	Premenovať
+Take Off This Device	Odstrániť z tohto zariadenia
+This frees {0}. The family keeps “{1}”, and you can get it back.	Uvoľní sa {0}. Rodina si „{1}“ nechá a môžeš ho získať späť.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} fotka zmizne všetkým. Správcovia môžu album 30 dní obnoviť.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} fotiek zmizne všetkým. Správcovia môžu album 30 dní obnoviť.
+Delete “{}” for Everybody?	Odstrániť „{}“ pre všetkých?
+More	Viac
+Done	Hotovo
+Name of the Album	Názov albumu
+Get “{}” Back?	Získať „{}“ späť?
+Cancel	Zrušiť
+Get It	Získať
 %-d %B %Y	%-d. %B %Y
 Still Empty	Zatiaľ prázdne
 Drag pictures or videos here or open them with the plus.	Pretiahni sem fotky alebo videá, alebo ich otvor tlačidlom plus.
 No Results Found	Žiadne výsledky
 Search for an album, a month or a person.	Hľadaj album, mesiac alebo osobu.
+Select	Vybrať
+Into Album	Do albumu
+picture	fotka
+pictures	fotky
 %A, %-d %B %Y	%A %-d. %B %Y
 Video	Video
 Photo	Fotka
 Text for the Album	Text k albumu
 Write Text	Napísať text
-No Comments Yet	Zatiaľ žiadne komentáre
-Write a Comment	Napísať komentár
-Send	Odoslať
 Cannot Be Shown Here	Tu sa nedá zobraziť
 The original is here and can be saved.	Originál je tu a dá sa uložiť.
 Previous Picture	Predchádzajúca fotka
 Next Picture	Nasledujúca fotka
 Save Original	Uložiť originál
+Other Album	Iný album
+Use as Cover	Použiť ako obálku
 Comments	Komentáre
 Original saved	Originál uložený
 No Albums Yet	Zatiaľ žiadne albumy
-picture	fotka
-pictures	fotky
+Being Left	Prebieha odchod
 Add Pictures to This Album	Pridať fotky do tohto albumu
-New Album	Nový album
 Create	Vytvoriť
 Name	Názov
 The bin is empty.	Kôš je prázdny.
-Gone for good in {} days	Navždy zmizne o {} dní
 Bring Back	Obnoviť
-Bin	Kôš
 Your photos, only on your devices.	Tvoje fotky len na tvojich zariadeniach.
-Delete for Everybody	Odstrániť pre všetkých
 Invite	Pozvať
 Start	Založiť
 Join	Pridať sa
@@ -65,7 +98,6 @@ Later	Neskôr
 Decline	Odmietnuť
 Add	Pridať
 Let In	Pustiť dnu
-Cancel	Zrušiť
 Delete “{}” from This Device?	Odstrániť „{}“ z tohto zariadenia?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	V tejto rodine už nie si. Čo tu je, navždy zmizne. Ostatní si nechajú všetko.
 Delete	Odstrániť
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Rod
 Leave “{}”?	Opustiť „{}“?
 Leave	Opustiť
 New Head Admin	Nový hlavný správca
-Delete “{}” for Everybody?	Odstrániť „{}“ pre všetkých?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Rodina odtiaľto hneď zmizne. V zariadeniach ostatných sa všetky albumy a fotky odstránia o 30 dní. Dovtedy to môžeš vziať späť.
 Your Name	Tvoje meno
 Name and Picture	Meno a fotka
-Done	Hotovo
 Name of the Family or Group	Názov rodiny alebo skupiny
 No Longer Admin	Odobrať rolu správcu
 Hand the Head Role to {}?	Odovzdať hlavnú rolu: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skenovať fotoaparátom
 {} invites you to “{}”.	{} ťa pozýva do „{}“.
 There is no code in this picture.	Na tomto obrázku nie je žiadny kód.
 An admin still has to confirm you.	Správca ťa ešte musí potvrdiť.
+No Comments Yet	Zatiaľ žiadne komentáre
+Write a Comment	Napísať komentár
+Send	Odoslať
+React with {}	Reagovať: {}
+edited	upravené
+Reply to {}	Odpovedať: {}
+Reply	Odpovedať
+Edit	Upraviť
+Delete Comment?	Odstrániť komentár?
 {} changed your text	{} – zmena v tvojom texte
 Edit Text	Upraviť text
 Text	Text
@@ -154,7 +193,6 @@ Family	Rodina
 Album, month or person	Album, mesiac alebo osoba
 _New Album…	_Nový album…
 Add Pictures	Pridať fotky
-More	Viac
 Main Menu	Hlavná ponuka
 Search	Hľadať
 Families	Rodiny

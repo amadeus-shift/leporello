@@ -5,39 +5,72 @@ Scan Code	კოდის დასკანერება
 Leporello is running already without a window.	Leporello უკვე გაშვებულია ფანჯრის გარეშე.
 The original has not arrived completely yet.	ორიგინალი ჯერ სრულად არ მოსულა.
 This format cannot be read here.	ამ ფორმატის წაკითხვა აქ შეუძლებელია.
+Delete {} Picture for Everyone?	წავშალოთ {} სურათი ყველასთვის?
+Delete {} Pictures for Everyone?	წავშალოთ {} სურათი ყველასთვის?
+They disappear for everyone in the family.	ისინი ოჯახის ყველა წევრისთვის გაქრება.
+Bin	ურნა
+Gone for good in {} days	სამუდამოდ წაიშლება {} დღეში
+Delete for Everybody	ყველასთვის წაშლა
+Export	ექსპორტი
+{0} of {1} pictures	{0} / {1} სურათი
+Exported	ექსპორტი დასრულდა
+Move {} Picture	{} სურათის გადატანა
+Move {} Pictures	{} სურათის გადატანა
+New Album	ახალი ალბომი
+Only Timeline	მხოლოდ ქრონოლოგიაში
+Not in Any Album	არცერთ ალბომში
+Taken	გადაღებულია
+Added By	დაამატა
+Album	ალბომი
+None	არცერთი
+Size	ზომა
+Arrived with {0} of {1}	მივიდა: {0} / {1}
+Has It	უკვე აქვს
+On Its Way	გზაშია
+Info	ინფორმაცია
+Rename	სახელის შეცვლა
+Take Off This Device	ამ მოწყობილობიდან მოხსნა
+This frees {0}. The family keeps “{1}”, and you can get it back.	გათავისუფლდება {0}. „{1}“ ოჯახში დარჩება და შეგიძლია დაიბრუნო.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} სურათი ყველასთვის გაქრება. ადმინებს 30 დღის განმავლობაში შეუძლიათ ალბომის დაბრუნება.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} სურათი ყველასთვის გაქრება. ადმინებს 30 დღის განმავლობაში შეუძლიათ ალბომის დაბრუნება.
+Delete “{}” for Everybody?	წავშალოთ „{}“ ყველასთვის?
+More	მეტი
+Done	მზადაა
+Name of the Album	ალბომის სახელი
+Get “{}” Back?	დავაბრუნოთ „{}“?
+Cancel	გაუქმება
+Get It	ჩამოტვირთვა
 %-d %B %Y	%-d %B, %Y
 Still Empty	ჯერ ცარიელია
 Drag pictures or videos here or open them with the plus.	ჩააგდე სურათები ან ვიდეოები აქ, ან გახსენი პლუსით.
 No Results Found	შედეგები ვერ მოიძებნა
 Search for an album, a month or a person.	მოძებნე ალბომი, თვე ან ადამიანი.
+Select	არჩევა
+Into Album	ალბომში
+picture	სურათი
+pictures	სურათი
 %A, %-d %B %Y	%A, %-d %B, %Y
 Video	ვიდეო
 Photo	ფოტო
 Text for the Album	ალბომის ტექსტი
 Write Text	ტექსტის დაწერა
-No Comments Yet	კომენტარები ჯერ არ არის
-Write a Comment	კომენტარის დაწერა
-Send	გაგზავნა
 Cannot Be Shown Here	აქ ვერ ჩანს
 The original is here and can be saved.	ორიგინალი აქ არის და შეგიძლია შეინახო.
 Previous Picture	წინა სურათი
 Next Picture	შემდეგი სურათი
 Save Original	ორიგინალის შენახვა
+Other Album	სხვა ალბომი
+Use as Cover	ყდად დაყენება
 Comments	კომენტარები
 Original saved	ორიგინალი შენახულია
 No Albums Yet	ალბომები ჯერ არ არის
-picture	სურათი
-pictures	სურათი
+Being Left	მიდიხარ
 Add Pictures to This Album	ამ ალბომში სურათების დამატება
-New Album	ახალი ალბომი
 Create	შექმნა
 Name	სახელი
 The bin is empty.	ურნა ცარიელია.
-Gone for good in {} days	სამუდამოდ წაიშლება {} დღეში
 Bring Back	დაბრუნება
-Bin	ურნა
 Your photos, only on your devices.	შენი ფოტოები — მხოლოდ თქვენს მოწყობილობებზე.
-Delete for Everybody	ყველასთვის წაშლა
 Invite	მოწვევა
 Start	შექმნა
 Join	შემოერთება
@@ -65,7 +98,6 @@ Later	მოგვიანებით
 Decline	უარყოფა
 Add	დამატება
 Let In	შემოშვება
-Cancel	გაუქმება
 Delete “{}” from This Device?	წავშალოთ „{}“ ამ მოწყობილობიდან?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	შენ აღარ ხარ ამ ოჯახში. რაც აქ არის, სამუდამოდ წაიშლება. სხვებს ყველაფერი რჩებათ.
 Delete	წაშლა
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ო
 Leave “{}”?	გახვალ „{}“-დან?
 Leave	გასვლა
 New Head Admin	ახალი მთავარი ადმინი
-Delete “{}” for Everybody?	წავშალოთ „{}“ ყველასთვის?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	ოჯახი აქედან მაშინვე გაქრება. სხვების მოწყობილობებზე ყველა ალბომი და სურათი 30 დღეში წაიშლება. მანამდე შეგიძლია გააუქმო.
 Your Name	შენი სახელი
 Name and Picture	სახელი და სურათი
-Done	მზადაა
 Name of the Family or Group	ოჯახის ან ჯგუფის სახელი
 No Longer Admin	აღარ არის ადმინი
 Hand the Head Role to {}?	გადავცეთ მთავარის როლი {}-ს?
@@ -114,6 +144,15 @@ Scan with the Camera	კამერით დასკანერება
 {} invites you to “{}”.	{} გიწვევს „{}“-ში.
 There is no code in this picture.	ამ სურათში კოდი არ არის.
 An admin still has to confirm you.	ადმინმა ჯერ კიდევ უნდა დაგადასტუროს.
+No Comments Yet	კომენტარები ჯერ არ არის
+Write a Comment	კომენტარის დაწერა
+Send	გაგზავნა
+React with {}	რეაქცია {}
+edited	შეცვლილია
+Reply to {}	პასუხი: {}
+Reply	პასუხი
+Edit	რედაქტირება
+Delete Comment?	წავშალოთ კომენტარი?
 {} changed your text	{}-მა შენი ტექსტი შეცვალა
 Edit Text	ტექსტის რედაქტირება
 Text	ტექსტი
@@ -154,7 +193,6 @@ Family	ოჯახი
 Album, month or person	ალბომი, თვე ან ადამიანი
 _New Album…	_ახალი ალბომი…
 Add Pictures	სურათების დამატება
-More	მეტი
 Main Menu	მთავარი მენიუ
 Search	ძიება
 Families	ოჯახები

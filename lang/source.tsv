@@ -347,39 +347,72 @@ g_308e60	Scan Code
 g_4dacae	Leporello is running already without a window.
 g_fdf8a1	The original has not arrived completely yet.
 g_a3eae5	This format cannot be read here.
+g_1d4ab5	Delete {} Picture for Everyone?
+g_e9b83b	Delete {} Pictures for Everyone?
+g_0fa786	They disappear for everyone in the family.
+g_be177b	Bin
+g_4ea33d	Gone for good in {} days
+g_1c2686	Delete for Everybody
+g_366489	Export
+g_506f4e	{0} of {1} pictures
+g_391065	Exported
+g_9a8813	Move {} Picture
+g_60c18f	Move {} Pictures
+g_243092	New Album
+g_38ab63	Only Timeline
+g_df5ccd	Not in Any Album
+g_c76e67	Taken
+g_446cc1	Added By
+g_f05e84	Album
+g_dc937b	None
+g_1af851	Size
+g_df8a81	Arrived with {0} of {1}
+g_f8afa3	Has It
+g_a4ea50	On Its Way
+g_170322	Info
+g_3064d7	Rename
+g_a61ab1	Take Off This Device
+g_71b2be	This frees {0}. The family keeps “{1}”, and you can get it back.
+g_3df452	{} picture disappears for everyone. Admins can bring the album back for 30 days.
+g_e86377	{} pictures disappear for everyone. Admins can bring the album back for 30 days.
+g_708fae	Delete “{}” for Everybody?
+g_d47d7c	More
+g_11a676	Done
+g_57c06e	Name of the Album
+g_c84bc3	Get “{}” Back?
+g_19766e	Cancel
+g_b80652	Get It
 g_71e27a	%-d %B %Y
 g_df99e8	Still Empty
 g_fcb48f	Drag pictures or videos here or open them with the plus.
 g_4cadb0	No Results Found
 g_c4b86f	Search for an album, a month or a person.
+g_2a7802	Select
+g_711a71	Into Album
+g_2cea27	picture
+g_752f50	pictures
 g_3a54aa	%A, %-d %B %Y
 g_d534be	Video
 g_d84eeb	Photo
 g_c550bf	Text for the Album
 g_13e71f	Write Text
-g_ce27a4	No Comments Yet
-g_b9509b	Write a Comment
-g_f6f468	Send
 g_ee0eaa	Cannot Be Shown Here
 g_4b5cfc	The original is here and can be saved.
 g_ad260c	Previous Picture
 g_d885cc	Next Picture
 g_61a1e4	Save Original
+g_7c4b7f	Other Album
+g_883c9c	Use as Cover
 g_355f79	Comments
 g_7fd909	Original saved
 g_efb503	No Albums Yet
-g_2cea27	picture
-g_752f50	pictures
+g_30bc41	Being Left
 g_9cb87b	Add Pictures to This Album
-g_243092	New Album
 g_475949	Create
 g_dcd1d5	Name
 g_2e9b70	The bin is empty.
-g_4ea33d	Gone for good in {} days
 g_7cc73d	Bring Back
-g_be177b	Bin
 g_94c70a	Your photos, only on your devices.
-g_1c2686	Delete for Everybody
 g_1fd9ae	Invite
 g_e4bb9f	Start
 g_fd30fe	Join
@@ -407,7 +440,6 @@ g_73b6e4	Later
 g_a2d285	Decline
 g_9fd728	Add
 g_967e07	Let In
-g_19766e	Cancel
 g_a3ec52	Delete “{}” from This Device?
 g_0f78dc	You are no longer in this family. What is here will be gone for good. The others keep everything.
 g_e2d0a5	Delete
@@ -419,11 +451,9 @@ g_3c1c72	 {} pictures are only on this device so far. They still go to the other
 g_3cfda5	Leave “{}”?
 g_fc6e4a	Leave
 g_18623d	New Head Admin
-g_708fae	Delete “{}” for Everybody?
 g_0232a7	The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.
 g_9cd26b	Your Name
 g_52d0db	Name and Picture
-g_11a676	Done
 g_19f6e7	Name of the Family or Group
 g_cc036a	No Longer Admin
 g_0da0b3	Hand the Head Role to {}?
@@ -456,6 +486,15 @@ g_10969f	Scan with the Camera
 g_8b561c	{} invites you to “{}”.
 g_bd1b93	There is no code in this picture.
 g_1227db	An admin still has to confirm you.
+g_ce27a4	No Comments Yet
+g_b9509b	Write a Comment
+g_f6f468	Send
+g_32dcda	React with {}
+g_1fb9f4	edited
+g_c4bbc8	Reply to {}
+g_c253f4	Reply
+g_464c4f	Edit
+g_fb83c5	Delete Comment?
 g_a9b719	{} changed your text
 g_eb25bd	Edit Text
 g_71988c	Text
@@ -496,7 +535,6 @@ g_bd2d67	Family
 g_65f172	Album, month or person
 g_e5f307	_New Album…
 g_424810	Add Pictures
-g_d47d7c	More
 g_35f989	Main Menu
 g_49c266	Search
 g_e23e04	Families

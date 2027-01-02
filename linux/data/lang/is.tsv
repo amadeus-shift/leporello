@@ -5,39 +5,72 @@ Scan Code	Skanna kóða
 Leporello is running already without a window.	Leporello er þegar í gangi án glugga.
 The original has not arrived completely yet.	Frumritið hefur ekki borist að fullu enn.
 This format cannot be read here.	Ekki er hægt að lesa þetta snið hér.
+Delete {} Picture for Everyone?	Eyða {} mynd hjá öllum?
+Delete {} Pictures for Everyone?	Eyða {} myndum hjá öllum?
+They disappear for everyone in the family.	Þær hverfa hjá öllum í fjölskyldunni.
+Bin	Rusl
+Gone for good in {} days	Eyðist endanlega eftir {} daga
+Delete for Everybody	Eyða hjá öllum
+Export	Flytja út
+{0} of {1} pictures	{0} af {1} myndum
+Exported	Flutt út
+Move {} Picture	Færa {} mynd
+Move {} Pictures	Færa {} myndir
+New Album	Nýtt albúm
+Only Timeline	Aðeins tímalínan
+Not in Any Album	Ekki í neinu albúmi
+Taken	Tekin
+Added By	Bætt við af
+Album	Albúm
+None	Ekkert
+Size	Stærð
+Arrived with {0} of {1}	Komin til {0} af {1}
+Has It	Er með hana
+On Its Way	Á leiðinni
+Info	Upplýsingar
+Rename	Endurnefna
+Take Off This Device	Fjarlægja úr þessu tæki
+This frees {0}. The family keeps “{1}”, and you can get it back.	Þetta losar {0}. Fjölskyldan heldur „{1}“ og þú getur sótt það aftur.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} mynd hverfur hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} myndir hverfa hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.
+Delete “{}” for Everybody?	Eyða „{}“ hjá öllum?
+More	Meira
+Done	Lokið
+Name of the Album	Heiti albúmsins
+Get “{}” Back?	Sækja „{}“ aftur?
+Cancel	Hætta við
+Get It	Sækja
 %-d %B %Y	%-d. %B %Y
 Still Empty	Enn tómt
 Drag pictures or videos here or open them with the plus.	Dragðu myndir eða myndbönd hingað eða opnaðu þau með plúsnum.
 No Results Found	Engar niðurstöður
 Search for an album, a month or a person.	Leitaðu að albúmi, mánuði eða manneskju.
+Select	Velja
+Into Album	Í albúm
+picture	mynd
+pictures	myndir
 %A, %-d %B %Y	%A, %-d. %B %Y
 Video	Myndband
 Photo	Mynd
 Text for the Album	Texti albúmsins
 Write Text	Skrifa texta
-No Comments Yet	Engar athugasemdir enn
-Write a Comment	Skrifa athugasemd
-Send	Senda
 Cannot Be Shown Here	Ekki hægt að sýna hér
 The original is here and can be saved.	Frumritið er hér og hægt er að vista það.
 Previous Picture	Fyrri mynd
 Next Picture	Næsta mynd
 Save Original	Vista frumrit
+Other Album	Annað albúm
+Use as Cover	Nota sem forsíðu
 Comments	Athugasemdir
 Original saved	Frumrit vistað
 No Albums Yet	Engin albúm enn
-picture	mynd
-pictures	myndir
+Being Left	Verið að yfirgefa
 Add Pictures to This Album	Bæta myndum í þetta albúm
-New Album	Nýtt albúm
 Create	Búa til
 Name	Nafn
 The bin is empty.	Ruslið er tómt.
-Gone for good in {} days	Eyðist endanlega eftir {} daga
 Bring Back	Endurheimta
-Bin	Rusl
 Your photos, only on your devices.	Myndirnar þínar, aðeins í tækjunum ykkar.
-Delete for Everybody	Eyða hjá öllum
 Invite	Bjóða
 Start	Stofna
 Join	Vera með
@@ -65,7 +98,6 @@ Later	Seinna
 Decline	Hafna
 Add	Bæta við
 Let In	Hleypa inn
-Cancel	Hætta við
 Delete “{}” from This Device?	Eyða „{}“ úr þessu tæki?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Þú ert ekki lengur í þessari fjölskyldu. Það sem er hér hverfur fyrir fullt og allt. Hin halda öllu.
 Delete	Eyða
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Fj�
 Leave “{}”?	Hætta í „{}“?
 Leave	Hætta
 New Head Admin	Nýr yfirstjórnandi
-Delete “{}” for Everybody?	Eyða „{}“ hjá öllum?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Fjölskyldan hverfur héðan strax. Í tækjum hinna er öllum albúmum og myndum eytt eftir 30 daga. Þangað til getur þú hætt við.
 Your Name	Nafnið þitt
 Name and Picture	Nafn og mynd
-Done	Lokið
 Name of the Family or Group	Nafn fjölskyldunnar eða hópsins
 No Longer Admin	Ekki lengur stjórnandi
 Hand the Head Role to {}?	Afhenda {} yfirhlutverkið?
@@ -114,6 +144,15 @@ Scan with the Camera	Skanna með myndavélinni
 {} invites you to “{}”.	{} býður þér í „{}“.
 There is no code in this picture.	Enginn kóði er á þessari mynd.
 An admin still has to confirm you.	Stjórnandi á enn eftir að staðfesta þig.
+No Comments Yet	Engar athugasemdir enn
+Write a Comment	Skrifa athugasemd
+Send	Senda
+React with {}	Bregðast við með {}
+edited	breytt
+Reply to {}	Svara {}
+Reply	Svara
+Edit	Breyta
+Delete Comment?	Eyða athugasemd?
 {} changed your text	{} breytti textanum þínum
 Edit Text	Breyta texta
 Text	Texti
@@ -154,7 +193,6 @@ Family	Fjölskylda
 Album, month or person	Albúm, mánuður eða manneskja
 _New Album…	_Nýtt albúm…
 Add Pictures	Bæta við myndum
-More	Meira
 Main Menu	Aðalvalmynd
 Search	Leita
 Families	Fjölskyldur

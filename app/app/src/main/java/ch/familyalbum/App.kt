@@ -71,6 +71,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import java.time.Instant
 import java.time.LocalDate
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.coroutines.launch
@@ -328,17 +329,17 @@ private fun Home(
                         if (blocks.isEmpty() && adding == null) Column {
                             Title(stringResource(R.string.photos), TopAppBarDefaults.exitUntilCollapsedScrollBehavior(rememberTopAppBarState()))
                             Cards(blocks, albums, family, node, previews, open)
-                            // An album is known before its first picture has arrived.
-                            if (albums.any { it.deleted == null && it.away == null }) Empty(stringResource(R.string.soon), stringResource(R.string.coming)) {}
+                            // An album is known before its first picture has arrived. But it may as well be empty.
+                            if (albums.any { it.deleted == null && it.away == null } && family.expects(Instant.now())) Empty(stringResource(R.string.soon), stringResource(R.string.coming)) {
+                                if (setup !is Setup.Removed) BigButton(stringResource(R.string.add_pictures), onClick = add)
+                            }
                             else if (setup !is Setup.Removed) Empty(stringResource(R.string.empty_title), stringResource(R.string.empty_why)) {
                                 BigButton(stringResource(R.string.add_pictures), onClick = add)
                                 BigButton(stringResource(R.string.invite), quiet = true) { open(Screen.Invite(false)) }
                             }
                         } else {
                             Timeline(blocks, previews, seen, selection, { open(Screen.Search) }, onPhoto) { Cards(blocks, albums, family, node, previews, open) }
-                            if (!selection.active && setup !is Setup.Removed) LargeFloatingActionButton(add, Modifier.align(Alignment.BottomEnd).padding(20.dp), shape = MaterialShapes.Cookie9Sided.toShape(), containerColor = MaterialTheme.colorScheme.primary) {
-                                Icon(Icons.plus, stringResource(R.string.add_pictures), Modifier.size(32.dp))
-                            }
+                            if (!selection.active && setup !is Setup.Removed) AddButton(Modifier.align(Alignment.BottomEnd).padding(20.dp), add)
                             SelectionBar(selection, remember(blocks) { blocks.photos() }, node, previews, Modifier.align(Alignment.BottomCenter).padding(bottom = 16.dp))
                         }
                         if (!selection.active) {
@@ -379,3 +380,9 @@ private fun Home(
         }
     } }
 }
+
+@Composable
+fun AddButton(modifier: Modifier, add: () -> Unit) =
+    LargeFloatingActionButton(add, modifier, shape = MaterialShapes.Cookie9Sided.toShape(), containerColor = MaterialTheme.colorScheme.primary) {
+        Icon(Icons.plus, stringResource(R.string.add_pictures), Modifier.size(32.dp))
+    }

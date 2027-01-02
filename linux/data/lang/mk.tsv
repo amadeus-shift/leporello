@@ -5,39 +5,72 @@ Scan Code	Скенирај код
 Leporello is running already without a window.	Leporello веќе работи без прозорец.
 The original has not arrived completely yet.	Оригиналот сè уште не е целосно пристигнат.
 This format cannot be read here.	Овој формат не може да се прочита тука.
+Delete {} Picture for Everyone?	Да се избрише {} слика за сите?
+Delete {} Pictures for Everyone?	Да се избришат {} слики за сите?
+They disappear for everyone in the family.	Исчезнуваат за сите во семејството.
+Bin	Корпа
+Gone for good in {} days	Исчезнува засекогаш за {} дена
+Delete for Everybody	Избриши за сите
+Export	Извези
+{0} of {1} pictures	{0} од {1} слики
+Exported	Извезено
+Move {} Picture	Премести {} слика
+Move {} Pictures	Премести {} слики
+New Album	Нов албум
+Only Timeline	Само временска линија
+Not in Any Album	Во ниеден албум
+Taken	Снимено
+Added By	Додадено од
+Album	Албум
+None	Нема
+Size	Големина
+Arrived with {0} of {1}	Пристигнати: {0} од {1}
+Has It	Ја има
+On Its Way	На пат е
+Info	Информации
+Rename	Преименувај
+Take Off This Device	Тргни од овој уред
+This frees {0}. The family keeps “{1}”, and you can get it back.	Ова ослободува {0}. Семејството го чува „{1}“ и можете да го вратите.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} слика исчезнува за сите. Администраторите можат да го вратат албумот во рок од 30 дена.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} слики исчезнуваат за сите. Администраторите можат да го вратат албумот во рок од 30 дена.
+Delete “{}” for Everybody?	Да се избрише „{}“ за сите?
+More	Повеќе
+Done	Готово
+Name of the Album	Име на албумот
+Get “{}” Back?	Да се врати „{}“?
+Cancel	Откажи
+Get It	Врати
 %-d %B %Y	%-d %B %Y
 Still Empty	Сè уште празно
 Drag pictures or videos here or open them with the plus.	Довлечете слики или видеа тука или отворете ги со плусот.
 No Results Found	Нема резултати
 Search for an album, a month or a person.	Пребарајте албум, месец или лице.
+Select	Избери
+Into Album	Во албум
+picture	слика
+pictures	слики
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Видео
 Photo	Фотографија
 Text for the Album	Текст за албумот
 Write Text	Напиши текст
-No Comments Yet	Сè уште нема коментари
-Write a Comment	Напишете коментар
-Send	Испрати
 Cannot Be Shown Here	Не може да се прикаже тука
 The original is here and can be saved.	Оригиналот е тука и може да се зачува.
 Previous Picture	Претходна слика
 Next Picture	Следна слика
 Save Original	Зачувај оригинал
+Other Album	Друг албум
+Use as Cover	Постави како корица
 Comments	Коментари
 Original saved	Оригиналот е зачуван
 No Albums Yet	Сè уште нема албуми
-picture	слика
-pictures	слики
+Being Left	Се напушта
 Add Pictures to This Album	Додај слики во овој албум
-New Album	Нов албум
 Create	Создај
 Name	Име
 The bin is empty.	Корпата е празна.
-Gone for good in {} days	Исчезнува засекогаш за {} дена
 Bring Back	Врати
-Bin	Корпа
 Your photos, only on your devices.	Вашите фотографии, само на вашите уреди.
-Delete for Everybody	Избриши за сите
 Invite	Покани
 Start	Создај
 Join	Приклучи се
@@ -65,7 +98,6 @@ Later	Подоцна
 Decline	Одбиј
 Add	Додај
 Let In	Пушти
-Cancel	Откажи
 Delete “{}” from This Device?	Да се избрише „{}“ од овој уред?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Повеќе не сте во ова семејство. Тоа што е тука ќе исчезне засекогаш. Другите задржуваат сè.
 Delete	Избриши
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	С�
 Leave “{}”?	Да го напуштите „{}“?
 Leave	Напушти
 New Head Admin	Нов главен администратор
-Delete “{}” for Everybody?	Да се избрише „{}“ за сите?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Семејството веднаш исчезнува одовде. На уредите на другите сите албуми и слики се бришат за 30 дена. Дотогаш можете да го откажете.
 Your Name	Вашето име
 Name and Picture	Име и слика
-Done	Готово
 Name of the Family or Group	Име на семејството или групата
 No Longer Admin	Повеќе не е администратор
 Hand the Head Role to {}?	Да се предаде главната улога на {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Скенирај со камерата
 {} invites you to “{}”.	{} ве кани во „{}“.
 There is no code in this picture.	Во оваа слика нема код.
 An admin still has to confirm you.	Администратор сè уште треба да ве потврди.
+No Comments Yet	Сè уште нема коментари
+Write a Comment	Напишете коментар
+Send	Испрати
+React with {}	Реагирај со {}
+edited	уредено
+Reply to {}	Одговор на {}
+Reply	Одговори
+Edit	Уреди
+Delete Comment?	Да се избрише коментарот?
 {} changed your text	{} го измени вашиот текст
 Edit Text	Уреди текст
 Text	Текст
@@ -154,7 +193,6 @@ Family	Семејство
 Album, month or person	Албум, месец или лице
 _New Album…	_Нов албум…
 Add Pictures	Додај слики
-More	Повеќе
 Main Menu	Главно мени
 Search	Пребарај
 Families	Семејства

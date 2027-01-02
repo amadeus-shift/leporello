@@ -5,39 +5,72 @@ Scan Code	ສະແກນລະຫັດ
 Leporello is running already without a window.	Leporello ກຳລັງເຮັດວຽກຢູ່ແລ້ວໂດຍບໍ່ມີໜ້າຕ່າງ.
 The original has not arrived completely yet.	ຕົ້ນສະບັບຍັງມາບໍ່ຄົບ.
 This format cannot be read here.	ອ່ານຮູບແບບນີ້ທີ່ນີ້ບໍ່ໄດ້.
+Delete {} Picture for Everyone?	ລຶບ {} ຮູບໃຫ້ທຸກຄົນບໍ?
+Delete {} Pictures for Everyone?	ລຶບ {} ຮູບໃຫ້ທຸກຄົນບໍ?
+They disappear for everyone in the family.	ມັນຈະຫາຍໄປຈາກທຸກຄົນໃນຄອບຄົວ.
+Bin	ຖັງຂີ້ເຫຍື້ອ
+Gone for good in {} days	ຈະຫາຍຖາວອນໃນ {} ມື້
+Delete for Everybody	ລຶບໃຫ້ທຸກຄົນ
+Export	ສົ່ງອອກ
+{0} of {1} pictures	{0} ໃນ {1} ຮູບ
+Exported	ສົ່ງອອກແລ້ວ
+Move {} Picture	ຍ້າຍ {} ຮູບ
+Move {} Pictures	ຍ້າຍ {} ຮູບ
+New Album	ອະລະບໍ້າໃໝ່
+Only Timeline	ໄທມ໌ລາຍເທົ່ານັ້ນ
+Not in Any Album	ບໍ່ຢູ່ໃນອະລະບໍ້າໃດ
+Taken	ຖ່າຍເມື່ອ
+Added By	ເພີ່ມໂດຍ
+Album	ອະລະບໍ້າ
+None	ບໍ່ມີ
+Size	ຂະໜາດ
+Arrived with {0} of {1}	ຮອດແລ້ວ {0} ໃນ {1} ຄົນ
+Has It	ມີແລ້ວ
+On Its Way	ກຳລັງສົ່ງ
+Info	ຂໍ້ມູນ
+Rename	ປ່ຽນຊື່
+Take Off This Device	ເອົາອອກຈາກອຸປະກອນນີ້
+This frees {0}. The family keeps “{1}”, and you can get it back.	ຈະໄດ້ພື້ນທີ່ຄືນ {0}. ຄອບຄົວຍັງເກັບ “{1}” ໄວ້ ແລະ ເຈົ້າເອົາກັບມາໄດ້.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ຮູບຈະຫາຍໄປຈາກທຸກຄົນ. ແອດມິນເອົາອະລະບໍ້າກັບມາໄດ້ພາຍໃນ 30 ມື້.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ຮູບຈະຫາຍໄປຈາກທຸກຄົນ. ແອດມິນເອົາອະລະບໍ້າກັບມາໄດ້ພາຍໃນ 30 ມື້.
+Delete “{}” for Everybody?	ລຶບ “{}” ໃຫ້ທຸກຄົນບໍ?
+More	ເພີ່ມເຕີມ
+Done	ແລ້ວໆ
+Name of the Album	ຊື່ອະລະບໍ້າ
+Get “{}” Back?	ເອົາ “{}” ກັບມາບໍ?
+Cancel	ຍົກເລີກ
+Get It	ເອົາມາ
 %-d %B %Y	%-d %B %Y
 Still Empty	ຍັງວ່າງເປົ່າ
 Drag pictures or videos here or open them with the plus.	ລາກຮູບ ຫຼື ວິດີໂອມາທີ່ນີ້ ຫຼື ເປີດດ້ວຍປຸ່ມບວກ.
 No Results Found	ບໍ່ພົບຜົນລັບ
 Search for an album, a month or a person.	ຊອກຫາອະລະບໍ້າ, ເດືອນ ຫຼື ຄົນ.
+Select	ເລືອກ
+Into Album	ໃສ່ອະລະບໍ້າ
+picture	ຮູບ
+pictures	ຮູບ
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	ວິດີໂອ
 Photo	ຮູບຖ່າຍ
 Text for the Album	ຂໍ້ຄວາມສຳລັບອະລະບໍ້າ
 Write Text	ຂຽນຂໍ້ຄວາມ
-No Comments Yet	ຍັງບໍ່ມີຄຳເຫັນ
-Write a Comment	ຂຽນຄຳເຫັນ
-Send	ສົ່ງ
 Cannot Be Shown Here	ສະແດງທີ່ນີ້ບໍ່ໄດ້
 The original is here and can be saved.	ຕົ້ນສະບັບຢູ່ທີ່ນີ້ ແລະ ບັນທຶກໄດ້.
 Previous Picture	ຮູບກ່ອນໜ້າ
 Next Picture	ຮູບຕໍ່ໄປ
 Save Original	ບັນທຶກຕົ້ນສະບັບ
+Other Album	ອະລະບໍ້າອື່ນ
+Use as Cover	ໃຊ້ເປັນໜ້າປົກ
 Comments	ຄຳເຫັນ
 Original saved	ບັນທຶກຕົ້ນສະບັບແລ້ວ
 No Albums Yet	ຍັງບໍ່ມີອະລະບໍ້າ
-picture	ຮູບ
-pictures	ຮູບ
+Being Left	ກຳລັງອອກ
 Add Pictures to This Album	ເພີ່ມຮູບໃສ່ອະລະບໍ້ານີ້
-New Album	ອະລະບໍ້າໃໝ່
 Create	ສ້າງ
 Name	ຊື່
 The bin is empty.	ຖັງຂີ້ເຫຍື້ອວ່າງເປົ່າ.
-Gone for good in {} days	ຈະຫາຍຖາວອນໃນ {} ມື້
 Bring Back	ເອົາກັບມາ
-Bin	ຖັງຂີ້ເຫຍື້ອ
 Your photos, only on your devices.	ຮູບຂອງເຈົ້າ ຢູ່ໃນອຸປະກອນຂອງເຈົ້າເທົ່ານັ້ນ.
-Delete for Everybody	ລຶບໃຫ້ທຸກຄົນ
 Invite	ເຊີນ
 Start	ສ້າງ
 Join	ເຂົ້າຮ່ວມ
@@ -65,7 +98,6 @@ Later	ພາຍຫຼັງ
 Decline	ປະຕິເສດ
 Add	ເພີ່ມ
 Let In	ໃຫ້ເຂົ້າ
-Cancel	ຍົກເລີກ
 Delete “{}” from This Device?	ລຶບ “{}” ອອກຈາກອຸປະກອນນີ້ບໍ?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	ເຈົ້າບໍ່ໄດ້ຢູ່ໃນຄອບຄົວນີ້ແລ້ວ. ສິ່ງທີ່ຢູ່ນີ້ຈະຫາຍຖາວອນ. ຄົນອື່ນຍັງມີທຸກຢ່າງ.
 Delete	ລຶບ
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ຄ
 Leave “{}”?	ອອກຈາກ “{}” ບໍ?
 Leave	ອອກ
 New Head Admin	ຫົວໜ້າແອດມິນໃໝ່
-Delete “{}” for Everybody?	ລຶບ “{}” ໃຫ້ທຸກຄົນບໍ?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	ຄອບຄົວຈະຫາຍໄປຈາກທີ່ນີ້ທັນທີ. ໃນອຸປະກອນຂອງຄົນອື່ນ ອະລະບໍ້າ ແລະ ຮູບທັງໝົດຈະຖືກລຶບໃນ 30 ມື້. ເຈົ້າຖອນຄືນໄດ້ຈົນຮອດຕອນນັ້ນ.
 Your Name	ຊື່ຂອງເຈົ້າ
 Name and Picture	ຊື່ ແລະ ຮູບ
-Done	ແລ້ວໆ
 Name of the Family or Group	ຊື່ຄອບຄົວ ຫຼື ກຸ່ມ
 No Longer Admin	ຖອດຈາກແອດມິນ
 Hand the Head Role to {}?	ມອບຕຳແໜ່ງຫົວໜ້າໃຫ້ {} ບໍ?
@@ -114,6 +144,15 @@ Scan with the Camera	ສະແກນດ້ວຍກ້ອງ
 {} invites you to “{}”.	{} ເຊີນເຈົ້າເຂົ້າ “{}”.
 There is no code in this picture.	ບໍ່ມີລະຫັດໃນຮູບນີ້.
 An admin still has to confirm you.	ແອດມິນຍັງຕ້ອງຢືນຢັນເຈົ້າ.
+No Comments Yet	ຍັງບໍ່ມີຄຳເຫັນ
+Write a Comment	ຂຽນຄຳເຫັນ
+Send	ສົ່ງ
+React with {}	ສະແດງຄວາມຮູ້ສຶກດ້ວຍ {}
+edited	ແກ້ໄຂແລ້ວ
+Reply to {}	ຕອບ {}
+Reply	ຕອບ
+Edit	ແກ້ໄຂ
+Delete Comment?	ລຶບຄຳເຫັນບໍ?
 {} changed your text	{} ໄດ້ປ່ຽນຂໍ້ຄວາມຂອງເຈົ້າ
 Edit Text	ແກ້ໄຂຂໍ້ຄວາມ
 Text	ຂໍ້ຄວາມ
@@ -154,7 +193,6 @@ Family	ຄອບຄົວ
 Album, month or person	ອະລະບໍ້າ, ເດືອນ ຫຼື ຄົນ
 _New Album…	ອະລະບໍ້າໃໝ່… (_N)
 Add Pictures	ເພີ່ມຮູບ
-More	ເພີ່ມເຕີມ
 Main Menu	ເມນູຫຼັກ
 Search	ຊອກຫາ
 Families	ຄອບຄົວ

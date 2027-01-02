@@ -502,3 +502,4 @@ g_6e858c	'n Nuwe weergawe is hier
 g_c1c100	Werk by
 g_10814f	Werk tans by. Leporello maak daarna weer oop.
 g_6982fd	Die bywerking het nie gewerk nie
+g_a61ab1	Haal van hierdie toestel af

@@ -5,39 +5,72 @@ Scan Code	Scanează codul
 Leporello is running already without a window.	Leporello rulează deja fără fereastră.
 The original has not arrived completely yet.	Originalul nu a sosit încă în întregime.
 This format cannot be read here.	Acest format nu poate fi citit aici.
+Delete {} Picture for Everyone?	Ștergi {} poză pentru toți?
+Delete {} Pictures for Everyone?	Ștergi {} de poze pentru toți?
+They disappear for everyone in the family.	Dispar pentru toți din familie.
+Bin	Coș de gunoi
+Gone for good in {} days	Dispare definitiv peste {} de zile
+Delete for Everybody	Șterge pentru toți
+Export	Exportă
+{0} of {1} pictures	{0} din {1} poze
+Exported	Exportat
+Move {} Picture	Mută {} poză
+Move {} Pictures	Mută {} de poze
+New Album	Album nou
+Only Timeline	Doar cronologie
+Not in Any Album	În niciun album
+Taken	Făcută
+Added By	Adăugată de
+Album	Album
+None	Niciunul
+Size	Mărime
+Arrived with {0} of {1}	Ajunse: {0} din {1}
+Has It	O are
+On Its Way	Pe drum
+Info	Informații
+Rename	Redenumește
+Take Off This Device	Scoate de pe acest dispozitiv
+This frees {0}. The family keeps “{1}”, and you can get it back.	Se eliberează {0}. Familia păstrează „{1}” și îl poți aduce înapoi.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} poză dispare pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} de poze dispar pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.
+Delete “{}” for Everybody?	Ștergi „{}” pentru toți?
+More	Mai multe
+Done	Gata
+Name of the Album	Numele albumului
+Get “{}” Back?	Aduci înapoi „{}”?
+Cancel	Anulează
+Get It	Adu înapoi
 %-d %B %Y	%-d %B %Y
 Still Empty	Încă gol
 Drag pictures or videos here or open them with the plus.	Trage aici poze sau videoclipuri ori deschide-le cu butonul plus.
 No Results Found	Niciun rezultat
 Search for an album, a month or a person.	Caută un album, o lună sau o persoană.
+Select	Selectează
+Into Album	În album
+picture	poză
+pictures	poze
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Videoclip
 Photo	Fotografie
 Text for the Album	Text pentru album
 Write Text	Scrie text
-No Comments Yet	Niciun comentariu încă
-Write a Comment	Scrie un comentariu
-Send	Trimite
 Cannot Be Shown Here	Nu poate fi afișat aici
 The original is here and can be saved.	Originalul este aici și poate fi salvat.
 Previous Picture	Poza anterioară
 Next Picture	Poza următoare
 Save Original	Salvează originalul
+Other Album	Alt album
+Use as Cover	Folosește drept copertă
 Comments	Comentarii
 Original saved	Original salvat
 No Albums Yet	Niciun album încă
-picture	poză
-pictures	poze
+Being Left	Se iese
 Add Pictures to This Album	Adaugă poze în acest album
-New Album	Album nou
 Create	Creează
 Name	Nume
 The bin is empty.	Coșul de gunoi este gol.
-Gone for good in {} days	Dispare definitiv peste {} de zile
 Bring Back	Adu înapoi
-Bin	Coș de gunoi
 Your photos, only on your devices.	Fotografiile tale, doar pe dispozitivele tale.
-Delete for Everybody	Șterge pentru toți
 Invite	Invită
 Start	Creează
 Join	Alătură-te
@@ -65,7 +98,6 @@ Later	Mai târziu
 Decline	Refuză
 Add	Adaugă
 Let In	Primește
-Cancel	Anulează
 Delete “{}” from This Device?	Ștergi „{}” de pe acest dispozitiv?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Nu mai faci parte din această familie. Ce e aici dispare definitiv. Ceilalți păstrează tot.
 Delete	Șterge
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Fam
 Leave “{}”?	Ieși din „{}”?
 Leave	Ieși
 New Head Admin	Administrator principal nou
-Delete “{}” for Everybody?	Ștergi „{}” pentru toți?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Familia dispare imediat de aici. Pe dispozitivele celorlalți, toate albumele și pozele se șterg în 30 de zile. Poți anula până atunci.
 Your Name	Numele tău
 Name and Picture	Nume și poză
-Done	Gata
 Name of the Family or Group	Numele familiei sau grupului
 No Longer Admin	Nu mai e administrator
 Hand the Head Role to {}?	Predai rolul principal către {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Scanează cu camera
 {} invites you to “{}”.	{} te invită în „{}”.
 There is no code in this picture.	Nu există niciun cod în această imagine.
 An admin still has to confirm you.	Un administrator mai trebuie să te confirme.
+No Comments Yet	Niciun comentariu încă
+Write a Comment	Scrie un comentariu
+Send	Trimite
+React with {}	Reacționează cu {}
+edited	editat
+Reply to {}	Răspuns pentru {}
+Reply	Răspunde
+Edit	Editează
+Delete Comment?	Ștergi comentariul?
 {} changed your text	{} ți-a modificat textul
 Edit Text	Editează textul
 Text	Text
@@ -154,7 +193,6 @@ Family	Familie
 Album, month or person	Album, lună sau persoană
 _New Album…	Album _nou…
 Add Pictures	Adaugă poze
-More	Mai multe
 Main Menu	Meniu principal
 Search	Caută
 Families	Familii

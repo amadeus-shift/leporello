@@ -5,39 +5,72 @@ Scan Code	Quét mã
 Leporello is running already without a window.	Leporello đang chạy sẵn mà không có cửa sổ.
 The original has not arrived completely yet.	Bản gốc chưa về đầy đủ.
 This format cannot be read here.	Không đọc được định dạng này ở đây.
+Delete {} Picture for Everyone?	Xóa {} ảnh cho mọi người?
+Delete {} Pictures for Everyone?	Xóa {} ảnh cho mọi người?
+They disappear for everyone in the family.	Chúng sẽ biến mất với cả gia đình.
+Bin	Thùng rác
+Gone for good in {} days	Xóa vĩnh viễn sau {} ngày
+Delete for Everybody	Xóa cho mọi người
+Export	Xuất
+{0} of {1} pictures	{0} trên {1} ảnh
+Exported	Đã xuất
+Move {} Picture	Chuyển {} ảnh
+Move {} Pictures	Chuyển {} ảnh
+New Album	Album mới
+Only Timeline	Chỉ dòng thời gian
+Not in Any Album	Không thuộc album nào
+Taken	Ngày chụp
+Added By	Người thêm
+Album	Album
+None	Không có
+Size	Kích thước
+Arrived with {0} of {1}	Đã đến {0} trên {1}
+Has It	Đã có
+On Its Way	Đang đến
+Info	Thông tin
+Rename	Đổi tên
+Take Off This Device	Gỡ khỏi thiết bị này
+This frees {0}. The family keeps “{1}”, and you can get it back.	Việc này giải phóng {0}. Gia đình vẫn giữ “{1}” và bạn có thể tải lại.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ảnh sẽ biến mất với mọi người. Quản trị viên có thể khôi phục album trong 30 ngày.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ảnh sẽ biến mất với mọi người. Quản trị viên có thể khôi phục album trong 30 ngày.
+Delete “{}” for Everybody?	Xóa “{}” cho mọi người?
+More	Thêm
+Done	Xong
+Name of the Album	Tên album
+Get “{}” Back?	Tải lại “{}”?
+Cancel	Hủy
+Get It	Tải về
 %-d %B %Y	%-d %B, %Y
 Still Empty	Còn trống
 Drag pictures or videos here or open them with the plus.	Kéo ảnh hoặc video vào đây, hoặc mở bằng nút dấu cộng.
 No Results Found	Không có kết quả
 Search for an album, a month or a person.	Tìm album, tháng hoặc người.
+Select	Chọn
+Into Album	Cho vào album
+picture	ảnh
+pictures	ảnh
 %A, %-d %B %Y	%A, %-d %B, %Y
 Video	Video
 Photo	Ảnh
 Text for the Album	Lời cho album
 Write Text	Viết lời
-No Comments Yet	Chưa có bình luận
-Write a Comment	Viết bình luận
-Send	Gửi
 Cannot Be Shown Here	Không hiển thị được ở đây
 The original is here and can be saved.	Bản gốc đã có ở đây và có thể lưu.
 Previous Picture	Ảnh trước
 Next Picture	Ảnh sau
 Save Original	Lưu bản gốc
+Other Album	Album khác
+Use as Cover	Đặt làm ảnh bìa
 Comments	Bình luận
 Original saved	Đã lưu bản gốc
 No Albums Yet	Chưa có album
-picture	ảnh
-pictures	ảnh
+Being Left	Đang rời đi
 Add Pictures to This Album	Thêm ảnh vào album này
-New Album	Album mới
 Create	Tạo
 Name	Tên
 The bin is empty.	Thùng rác trống.
-Gone for good in {} days	Xóa vĩnh viễn sau {} ngày
 Bring Back	Khôi phục
-Bin	Thùng rác
 Your photos, only on your devices.	Ảnh của bạn, chỉ trên thiết bị của bạn.
-Delete for Everybody	Xóa cho mọi người
 Invite	Mời
 Start	Lập
 Join	Tham gia
@@ -65,7 +98,6 @@ Later	Để sau
 Decline	Từ chối
 Add	Thêm
 Let In	Cho vào
-Cancel	Hủy
 Delete “{}” from This Device?	Xóa “{}” khỏi thiết bị này?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Bạn không còn ở trong gia đình này. Những gì ở đây sẽ mất vĩnh viễn. Những người khác vẫn giữ tất cả.
 Delete	Xóa
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Gia
 Leave “{}”?	Rời “{}”?
 Leave	Rời đi
 New Head Admin	Quản trị viên chính mới
-Delete “{}” for Everybody?	Xóa “{}” cho mọi người?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Gia đình biến mất khỏi đây ngay. Trên thiết bị của những người khác, mọi album và ảnh sẽ bị xóa sau 30 ngày. Trước đó bạn có thể rút lại.
 Your Name	Tên của bạn
 Name and Picture	Tên và ảnh
-Done	Xong
 Name of the Family or Group	Tên gia đình hoặc nhóm
 No Longer Admin	Bỏ quyền quản trị
 Hand the Head Role to {}?	Trao vai trò chính cho {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Quét bằng máy ảnh
 {} invites you to “{}”.	{} mời bạn vào “{}”.
 There is no code in this picture.	Không có mã trong ảnh này.
 An admin still has to confirm you.	Vẫn cần một quản trị viên xác nhận bạn.
+No Comments Yet	Chưa có bình luận
+Write a Comment	Viết bình luận
+Send	Gửi
+React with {}	Bày tỏ cảm xúc {}
+edited	đã sửa
+Reply to {}	Trả lời {}
+Reply	Trả lời
+Edit	Sửa
+Delete Comment?	Xóa bình luận?
 {} changed your text	{} đã sửa lời của bạn
 Edit Text	Sửa lời
 Text	Lời
@@ -154,7 +193,6 @@ Family	Gia đình
 Album, month or person	Album, tháng hoặc người
 _New Album…	Album _mới…
 Add Pictures	Thêm ảnh
-More	Thêm
 Main Menu	Trình đơn chính
 Search	Tìm kiếm
 Families	Gia đình

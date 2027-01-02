@@ -524,3 +524,4 @@ g_6e858c	Stigla je nova verzija
 g_c1c100	Ažuriraj
 g_10814f	Ažuriranje u tijeku. Leporello se zatim ponovno otvara.
 g_6982fd	Ažuriranje nije uspjelo
+g_a61ab1	Ukloni s ovog uređaja

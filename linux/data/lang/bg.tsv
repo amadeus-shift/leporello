@@ -5,39 +5,72 @@ Scan Code	Сканиране на код
 Leporello is running already without a window.	Leporello вече работи без прозорец.
 The original has not arrived completely yet.	Оригиналът още не е пристигнал изцяло.
 This format cannot be read here.	Този формат не може да се прочете тук.
+Delete {} Picture for Everyone?	Да се изтрие ли {} снимка за всички?
+Delete {} Pictures for Everyone?	Да се изтрият ли {} снимки за всички?
+They disappear for everyone in the family.	Изчезват за всички в семейството.
+Bin	Кошче
+Gone for good in {} days	Изчезва завинаги след {} дни
+Delete for Everybody	Изтриване за всички
+Export	Изнасяне
+{0} of {1} pictures	{0} от {1} снимки
+Exported	Изнесено
+Move {} Picture	Преместване на {} снимка
+Move {} Pictures	Преместване на {} снимки
+New Album	Нов албум
+Only Timeline	Само хронология
+Not in Any Album	В нито един албум
+Taken	Заснето
+Added By	Добавено от
+Album	Албум
+None	Няма
+Size	Размер
+Arrived with {0} of {1}	Пристигнали: {0} от {1}
+Has It	Има я
+On Its Way	На път
+Info	Информация
+Rename	Преименуване
+Take Off This Device	Махане от това устройство
+This frees {0}. The family keeps “{1}”, and you can get it back.	Освобождават се {0}. Семейството пази „{1}“ и можете да го върнете.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} снимка изчезва за всички. Администраторите могат да върнат албума до 30 дни.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} снимки изчезват за всички. Администраторите могат да върнат албума до 30 дни.
+Delete “{}” for Everybody?	Да се изтрие ли „{}“ за всички?
+More	Още
+Done	Готово
+Name of the Album	Име на албума
+Get “{}” Back?	Да се върне ли „{}“?
+Cancel	Отказ
+Get It	Връщане
 %-d %B %Y	%-d %B %Y
 Still Empty	Все още празно
 Drag pictures or videos here or open them with the plus.	Плъзнете тук снимки или видеа или ги отворете с плюса.
 No Results Found	Няма резултати
 Search for an album, a month or a person.	Търсете албум, месец или човек.
+Select	Избиране
+Into Album	В албум
+picture	снимка
+pictures	снимки
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Видео
 Photo	Снимка
 Text for the Album	Текст за албума
 Write Text	Написване на текст
-No Comments Yet	Още няма коментари
-Write a Comment	Напишете коментар
-Send	Изпращане
 Cannot Be Shown Here	Не може да се покаже тук
 The original is here and can be saved.	Оригиналът е тук и може да се запази.
 Previous Picture	Предишна снимка
 Next Picture	Следваща снимка
 Save Original	Запазване на оригинала
+Other Album	Друг албум
+Use as Cover	Задаване като корица
 Comments	Коментари
 Original saved	Оригиналът е запазен
 No Albums Yet	Още няма албуми
-picture	снимка
-pictures	снимки
+Being Left	Напускане
 Add Pictures to This Album	Добавяне на снимки в този албум
-New Album	Нов албум
 Create	Създаване
 Name	Име
 The bin is empty.	Кошчето е празно.
-Gone for good in {} days	Изчезва завинаги след {} дни
 Bring Back	Връщане
-Bin	Кошче
 Your photos, only on your devices.	Вашите снимки, само на вашите устройства.
-Delete for Everybody	Изтриване за всички
 Invite	Поканване
 Start	Създаване
 Join	Присъединяване
@@ -65,7 +98,6 @@ Later	По-късно
 Decline	Отхвърляне
 Add	Добавяне
 Let In	Пускане
-Cancel	Отказ
 Delete “{}” from This Device?	Да се изтрие ли „{}“ от това устройство?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Вече не сте в това семейство. Каквото е тук, ще изчезне завинаги. Другите запазват всичко.
 Delete	Изтриване
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	С�
 Leave “{}”?	Да напуснете ли „{}“?
 Leave	Напускане
 New Head Admin	Нов главен администратор
-Delete “{}” for Everybody?	Да се изтрие ли „{}“ за всички?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Семейството веднага изчезва оттук. На устройствата на другите всички албуми и снимки се изтриват след 30 дни. Дотогава можете да го отмените.
 Your Name	Вашето име
 Name and Picture	Име и снимка
-Done	Готово
 Name of the Family or Group	Име на семейството или групата
 No Longer Admin	Без администраторски права
 Hand the Head Role to {}?	Да предадете ли главната роля на {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Сканиране с камерата
 {} invites you to “{}”.	{} ви кани в „{}“.
 There is no code in this picture.	В това изображение няма код.
 An admin still has to confirm you.	Администратор трябва още да ви потвърди.
+No Comments Yet	Още няма коментари
+Write a Comment	Напишете коментар
+Send	Изпращане
+React with {}	Реакция с {}
+edited	редактирано
+Reply to {}	Отговор до {}
+Reply	Отговор
+Edit	Редактиране
+Delete Comment?	Да се изтрие ли коментарът?
 {} changed your text	{} промени вашия текст
 Edit Text	Редактиране на текста
 Text	Текст
@@ -154,7 +193,6 @@ Family	Семейство
 Album, month or person	Албум, месец или човек
 _New Album…	_Нов албум…
 Add Pictures	Добавяне на снимки
-More	Още
 Main Menu	Главно меню
 Search	Търсене
 Families	Семейства

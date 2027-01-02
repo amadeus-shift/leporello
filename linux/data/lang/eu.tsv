@@ -5,39 +5,72 @@ Scan Code	Eskaneatu kodea
 Leporello is running already without a window.	Leporello martxan dago jada leihorik gabe.
 The original has not arrived completely yet.	Jatorrizkoa ez da oraindik osorik iritsi.
 This format cannot be read here.	Formatu hau ezin da hemen irakurri.
+Delete {} Picture for Everyone?	Irudi {} guztientzat ezabatu?
+Delete {} Pictures for Everyone?	{} irudi guztientzat ezabatu?
+They disappear for everyone in the family.	Familiako guztientzat desagertuko dira.
+Bin	Zakarrontzia
+Gone for good in {} days	Betiko desagertuko da {} egunean
+Delete for Everybody	Ezabatu guztientzat
+Export	Esportatu
+{0} of {1} pictures	{0}/{1} irudi
+Exported	Esportatuta
+Move {} Picture	Mugitu irudi {}
+Move {} Pictures	Mugitu {} irudi
+New Album	Album berria
+Only Timeline	Denbora-lerroan soilik
+Not in Any Album	Albumik gabe
+Taken	Noiz aterata
+Added By	Nork gehitua
+Album	Albuma
+None	Bat ere ez
+Size	Tamaina
+Arrived with {0} of {1}	Iritsita: {0}/{1}
+Has It	Badauka
+On Its Way	Bidean
+Info	Informazioa
+Rename	Aldatu izena
+Take Off This Device	Kendu gailu honetatik
+This frees {0}. The family keeps “{1}”, and you can get it back.	Horrek {0} askatuko ditu. Familiak “{1}” gordeko du, eta berreskuratu ahal izango duzu.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	Irudi {} desagertuko da guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} irudi desagertuko dira guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.
+Delete “{}” for Everybody?	“{}” guztientzat ezabatu?
+More	Gehiago
+Done	Eginda
+Name of the Album	Albumaren izena
+Get “{}” Back?	“{}” berreskuratu?
+Cancel	Utzi
+Get It	Berreskuratu
 %-d %B %Y	%Y(e)ko %B %-d
 Still Empty	Hutsik oraindik
 Drag pictures or videos here or open them with the plus.	Arrastatu irudiak edo bideoak hona, edo ireki gehi botoiarekin.
 No Results Found	Emaitzarik ez
 Search for an album, a month or a person.	Bilatu album, hilabete edo pertsona bat.
+Select	Hautatu
+Into Album	Albumera
+picture	irudi
+pictures	irudi
 %A, %-d %B %Y	%A, %Y(e)ko %B %-d
 Video	Bideoa
 Photo	Argazkia
 Text for the Album	Albumerako testua
 Write Text	Idatzi testua
-No Comments Yet	Iruzkinik ez oraindik
-Write a Comment	Idatzi iruzkin bat
-Send	Bidali
 Cannot Be Shown Here	Ezin da hemen erakutsi
 The original is here and can be saved.	Jatorrizkoa hemen dago eta gorde daiteke.
 Previous Picture	Aurreko irudia
 Next Picture	Hurrengo irudia
 Save Original	Gorde jatorrizkoa
+Other Album	Beste album bat
+Use as Cover	Erabili azal gisa
 Comments	Iruzkinak
 Original saved	Jatorrizkoa gordeta
 No Albums Yet	Albumik ez oraindik
-picture	irudi
-pictures	irudi
+Being Left	Irteten
 Add Pictures to This Album	Gehitu irudiak album honetara
-New Album	Album berria
 Create	Sortu
 Name	Izena
 The bin is empty.	Zakarrontzia hutsik dago.
-Gone for good in {} days	Betiko desagertuko da {} egunean
 Bring Back	Leheneratu
-Bin	Zakarrontzia
 Your photos, only on your devices.	Zure argazkiak, zuen gailuetan soilik.
-Delete for Everybody	Ezabatu guztientzat
 Invite	Gonbidatu
 Start	Sortu
 Join	Sartu
@@ -65,7 +98,6 @@ Later	Geroago
 Decline	Ukatu
 Add	Gehitu
 Let In	Utzi sartzen
-Cancel	Utzi
 Delete “{}” from This Device?	“{}” gailu honetatik ezabatu?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Ez zaude jada familia honetan. Hemen dagoena betiko galduko da. Besteek dena gordeko dute.
 Delete	Ezabatu
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Fam
 Leave “{}”?	“{}” familiatik irten?
 Leave	Irten
 New Head Admin	Administratzaile nagusi berria
-Delete “{}” for Everybody?	“{}” guztientzat ezabatu?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Familia berehala desagertuko da hemendik. Besteen gailuetan, album eta irudi guztiak 30 egunean ezabatuko dira. Ordura arte atzera egin dezakezu.
 Your Name	Zure izena
 Name and Picture	Izena eta irudia
-Done	Eginda
 Name of the Family or Group	Familiaren edo taldearen izena
 No Longer Admin	Ez da gehiago administratzaile
 Hand the Head Role to {}?	Kargu nagusia {} erabiltzaileari utzi?
@@ -114,6 +144,15 @@ Scan with the Camera	Eskaneatu kamerarekin
 {} invites you to “{}”.	{} erabiltzaileak “{}” familiara gonbidatu zaitu.
 There is no code in this picture.	Irudi honetan ez dago koderik.
 An admin still has to confirm you.	Administratzaile batek berretsi behar zaitu oraindik.
+No Comments Yet	Iruzkinik ez oraindik
+Write a Comment	Idatzi iruzkin bat
+Send	Bidali
+React with {}	Erreakzionatu: {}
+edited	editatuta
+Reply to {}	Erantzun: {}
+Reply	Erantzun
+Edit	Editatu
+Delete Comment?	Iruzkina ezabatu?
 {} changed your text	{} erabiltzaileak zure testua aldatu du
 Edit Text	Editatu testua
 Text	Testua
@@ -154,7 +193,6 @@ Family	Familia
 Album, month or person	Albuma, hilabetea edo pertsona
 _New Album…	Album _berria…
 Add Pictures	Gehitu irudiak
-More	Gehiago
 Main Menu	Menu nagusia
 Search	Bilatu
 Families	Familiak

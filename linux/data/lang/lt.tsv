@@ -5,39 +5,72 @@ Scan Code	Nuskaityti kodą
 Leporello is running already without a window.	Leporello jau veikia be lango.
 The original has not arrived completely yet.	Originalas dar ne visas atkeliavo.
 This format cannot be read here.	Šio formato čia nuskaityti negalima.
+Delete {} Picture for Everyone?	Ištrinti {} nuotrauką visiems?
+Delete {} Pictures for Everyone?	Ištrinti {} nuotraukų visiems?
+They disappear for everyone in the family.	Jos dings visiems šeimos nariams.
+Bin	Šiukšlinė
+Gone for good in {} days	Dings visam laikui po {} dienų
+Delete for Everybody	Ištrinti visiems
+Export	Eksportuoti
+{0} of {1} pictures	{0} iš {1} nuotr.
+Exported	Eksportuota
+Move {} Picture	Perkelti {} nuotrauką
+Move {} Pictures	Perkelti {} nuotraukų
+New Album	Naujas albumas
+Only Timeline	Tik laiko juostoje
+Not in Any Album	Jokiame albume
+Taken	Nufotografuota
+Added By	Pridėjo
+Album	Albumas
+None	Nėra
+Size	Dydis
+Arrived with {0} of {1}	Pasiekė {0} iš {1}
+Has It	Jau turi
+On Its Way	Pakeliui
+Info	Informacija
+Rename	Pervadinti
+Take Off This Device	Pašalinti iš šio įrenginio
+This frees {0}. The family keeps “{1}”, and you can get it back.	Taip atsilaisvins {0}. Šeima išsaugos „{1}“, ir galėsi jį susigrąžinti.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} nuotrauka dings visiems. Administratoriai gali atkurti albumą 30 dienų.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} nuotraukų dings visiems. Administratoriai gali atkurti albumą 30 dienų.
+Delete “{}” for Everybody?	Ištrinti „{}“ visiems?
+More	Daugiau
+Done	Atlikta
+Name of the Album	Albumo pavadinimas
+Get “{}” Back?	Susigrąžinti „{}“?
+Cancel	Atšaukti
+Get It	Parsisiųsti
 %-d %B %Y	%Y m. %B %-d d.
 Still Empty	Dar tuščia
 Drag pictures or videos here or open them with the plus.	Nutempk čia nuotraukas ar vaizdo įrašus arba atverk juos pliuso mygtuku.
 No Results Found	Nieko nerasta
 Search for an album, a month or a person.	Ieškok albumo, mėnesio ar žmogaus.
+Select	Pasirinkti
+Into Album	Į albumą
+picture	nuotrauka
+pictures	nuotraukos
 %A, %-d %B %Y	%Y m. %B %-d d., %A
 Video	Vaizdo įrašas
 Photo	Nuotrauka
 Text for the Album	Albumo tekstas
 Write Text	Rašyti tekstą
-No Comments Yet	Komentarų dar nėra
-Write a Comment	Rašyti komentarą
-Send	Siųsti
 Cannot Be Shown Here	Čia parodyti negalima
 The original is here and can be saved.	Originalas yra čia, jį galima įrašyti.
 Previous Picture	Ankstesnė nuotrauka
 Next Picture	Kita nuotrauka
 Save Original	Įrašyti originalą
+Other Album	Kitas albumas
+Use as Cover	Naudoti kaip viršelį
 Comments	Komentarai
 Original saved	Originalas įrašytas
 No Albums Yet	Albumų dar nėra
-picture	nuotrauka
-pictures	nuotraukos
+Being Left	Išeinama
 Add Pictures to This Album	Pridėti nuotraukų į šį albumą
-New Album	Naujas albumas
 Create	Sukurti
 Name	Pavadinimas
 The bin is empty.	Šiukšlinė tuščia.
-Gone for good in {} days	Dings visam laikui po {} dienų
 Bring Back	Atkurti
-Bin	Šiukšlinė
 Your photos, only on your devices.	Tavo nuotraukos – tik tavo įrenginiuose.
-Delete for Everybody	Ištrinti visiems
 Invite	Pakviesti
 Start	Sukurti
 Join	Prisijungti
@@ -65,7 +98,6 @@ Later	Vėliau
 Decline	Atmesti
 Add	Pridėti
 Let In	Įleisti
-Cancel	Atšaukti
 Delete “{}” from This Device?	Ištrinti „{}“ iš šio įrenginio?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Tavęs šioje šeimoje nebėra. Kas čia yra, dings visam laikui. Kiti viską išsaugos.
 Delete	Ištrinti
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Še
 Leave “{}”?	Išeiti iš „{}“?
 Leave	Išeiti
 New Head Admin	Naujas vyriausiasis administratorius
-Delete “{}” for Everybody?	Ištrinti „{}“ visiems?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Šeima iškart dings iš čia. Kitų įrenginiuose visi albumai ir nuotraukos bus ištrinti po 30 dienų. Iki tol gali tai atšaukti.
 Your Name	Tavo vardas
 Name and Picture	Vardas ir nuotrauka
-Done	Atlikta
 Name of the Family or Group	Šeimos ar grupės pavadinimas
 No Longer Admin	Nebe administratorius
 Hand the Head Role to {}?	Perduoti vyriausiojo pareigas: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Nuskaityti kamera
 {} invites you to “{}”.	{} kviečia tave į „{}“.
 There is no code in this picture.	Šiame paveiksle kodo nėra.
 An admin still has to confirm you.	Dar turi tave patvirtinti administratorius.
+No Comments Yet	Komentarų dar nėra
+Write a Comment	Rašyti komentarą
+Send	Siųsti
+React with {}	Reaguoti: {}
+edited	pataisyta
+Reply to {}	Atsakymas: {}
+Reply	Atsakyti
+Edit	Taisyti
+Delete Comment?	Ištrinti komentarą?
 {} changed your text	{} pakeitė tavo tekstą
 Edit Text	Taisyti tekstą
 Text	Tekstas
@@ -154,7 +193,6 @@ Family	Šeima
 Album, month or person	Albumas, mėnuo ar žmogus
 _New Album…	_Naujas albumas…
 Add Pictures	Pridėti nuotraukų
-More	Daugiau
 Main Menu	Pagrindinis meniu
 Search	Ieškoti
 Families	Šeimos

@@ -5,39 +5,72 @@ Scan Code	Escaneja el codi
 Leporello is running already without a window.	El Leporello ja s’està executant sense finestra.
 The original has not arrived completely yet.	L’original encara no ha arribat del tot.
 This format cannot be read here.	Aquest format no es pot llegir aquí.
+Delete {} Picture for Everyone?	Vols suprimir {} foto per a tothom?
+Delete {} Pictures for Everyone?	Vols suprimir {} fotos per a tothom?
+They disappear for everyone in the family.	Desapareixen per a tota la família.
+Bin	Paperera
+Gone for good in {} days	Desapareix del tot d’aquí a {} dies
+Delete for Everybody	Suprimeix per a tothom
+Export	Exporta
+{0} of {1} pictures	{0} de {1} fotos
+Exported	Exportat
+Move {} Picture	Mou {} foto
+Move {} Pictures	Mou {} fotos
+New Album	Àlbum nou
+Only Timeline	Només a la cronologia
+Not in Any Album	En cap àlbum
+Taken	Feta
+Added By	Afegida per
+Album	Àlbum
+None	Cap
+Size	Mida
+Arrived with {0} of {1}	Ha arribat a {0} de {1}
+Has It	Ja ho té
+On Its Way	En camí
+Info	Informació
+Rename	Canvia el nom
+Take Off This Device	Treu d’aquest dispositiu
+This frees {0}. The family keeps “{1}”, and you can get it back.	Això allibera {0}. La família conserva «{1}» i el pots recuperar.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} foto desapareix per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} fotos desapareixen per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.
+Delete “{}” for Everybody?	Vols suprimir «{}» per a tothom?
+More	Més
+Done	Fet
+Name of the Album	Nom de l’àlbum
+Get “{}” Back?	Vols recuperar «{}»?
+Cancel	Cancel·la
+Get It	Recupera
 %-d %B %Y	%-d %B de %Y
 Still Empty	Encara buit
 Drag pictures or videos here or open them with the plus.	Arrossega fotos o vídeos aquí o obre’ls amb el botó més.
 No Results Found	No s’ha trobat cap resultat
 Search for an album, a month or a person.	Cerca un àlbum, un mes o una persona.
+Select	Selecciona
+Into Album	A l’àlbum
+picture	foto
+pictures	fotos
 %A, %-d %B %Y	%A, %-d %B de %Y
 Video	Vídeo
 Photo	Foto
 Text for the Album	Text per a l’àlbum
 Write Text	Escriu un text
-No Comments Yet	Encara no hi ha comentaris
-Write a Comment	Escriu un comentari
-Send	Envia
 Cannot Be Shown Here	No es pot mostrar aquí
 The original is here and can be saved.	L’original és aquí i es pot desar.
 Previous Picture	Foto anterior
 Next Picture	Foto següent
 Save Original	Desa l’original
+Other Album	Un altre àlbum
+Use as Cover	Fes-la portada
 Comments	Comentaris
 Original saved	Original desat
 No Albums Yet	Encara no hi ha àlbums
-picture	foto
-pictures	fotos
+Being Left	S’està sortint
 Add Pictures to This Album	Afegeix fotos a aquest àlbum
-New Album	Àlbum nou
 Create	Crea
 Name	Nom
 The bin is empty.	La paperera és buida.
-Gone for good in {} days	Desapareix del tot d’aquí a {} dies
 Bring Back	Recupera
-Bin	Paperera
 Your photos, only on your devices.	Les teves fotos, només als teus dispositius.
-Delete for Everybody	Suprimeix per a tothom
 Invite	Convida
 Start	Crea
 Join	Uneix-t’hi
@@ -65,7 +98,6 @@ Later	Més tard
 Decline	Rebutja
 Add	Afegeix
 Let In	Deixa entrar
-Cancel	Cancel·la
 Delete “{}” from This Device?	Vols suprimir «{}» d’aquest dispositiu?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Ja no ets en aquesta família. El que hi ha aquí es perdrà per sempre. Els altres ho conserven tot.
 Delete	Suprimeix
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	La 
 Leave “{}”?	Vols sortir de «{}»?
 Leave	Surt
 New Head Admin	Nou administrador principal
-Delete “{}” for Everybody?	Vols suprimir «{}» per a tothom?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	La família desapareix d’aquí de seguida. Als dispositius dels altres, tots els àlbums i fotos se suprimiran d’aquí a 30 dies. Fins aleshores ho pots desfer.
 Your Name	El teu nom
 Name and Picture	Nom i foto
-Done	Fet
 Name of the Family or Group	Nom de la família o del grup
 No Longer Admin	Ja no és administrador
 Hand the Head Role to {}?	Vols traspassar el càrrec principal a {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Escaneja amb la càmera
 {} invites you to “{}”.	{} et convida a «{}».
 There is no code in this picture.	No hi ha cap codi en aquesta imatge.
 An admin still has to confirm you.	Un administrador encara t’ha de confirmar.
+No Comments Yet	Encara no hi ha comentaris
+Write a Comment	Escriu un comentari
+Send	Envia
+React with {}	Reacciona amb {}
+edited	editat
+Reply to {}	Respon a {}
+Reply	Respon
+Edit	Edita
+Delete Comment?	Vols suprimir el comentari?
 {} changed your text	{} ha canviat el teu text
 Edit Text	Edita el text
 Text	Text
@@ -154,7 +193,6 @@ Family	Família
 Album, month or person	Àlbum, mes o persona
 _New Album…	Àlbum _nou…
 Add Pictures	Afegeix fotos
-More	Més
 Main Menu	Menú principal
 Search	Cerca
 Families	Famílies

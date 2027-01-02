@@ -5,39 +5,72 @@ Scan Code	Scan kode
 Leporello is running already without a window.	Leporello kører allerede uden vindue.
 The original has not arrived completely yet.	Originalen er ikke kommet helt frem endnu.
 This format cannot be read here.	Formatet kan ikke læses her.
+Delete {} Picture for Everyone?	Slet {} billede for alle?
+Delete {} Pictures for Everyone?	Slet {} billeder for alle?
+They disappear for everyone in the family.	De forsvinder for alle i familien.
+Bin	Papirkurv
+Gone for good in {} days	Væk for altid om {} dage
+Delete for Everybody	Slet for alle
+Export	Eksportér
+{0} of {1} pictures	{0} af {1} billeder
+Exported	Eksporteret
+Move {} Picture	Flyt {} billede
+Move {} Pictures	Flyt {} billeder
+New Album	Nyt album
+Only Timeline	Kun tidslinjen
+Not in Any Album	Ikke i noget album
+Taken	Taget
+Added By	Tilføjet af
+Album	Album
+None	Intet
+Size	Størrelse
+Arrived with {0} of {1}	Fremme hos {0} af {1}
+Has It	Har den
+On Its Way	På vej
+Info	Info
+Rename	Omdøb
+Take Off This Device	Fjern fra denne enhed
+This frees {0}. The family keeps “{1}”, and you can get it back.	Det frigør {0}. Familien beholder “{1}”, og du kan hente det igen.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} billede forsvinder for alle. Administratorer kan hente albummet tilbage i 30 dage.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} billeder forsvinder for alle. Administratorer kan hente albummet tilbage i 30 dage.
+Delete “{}” for Everybody?	Slet “{}” for alle?
+More	Mere
+Done	Færdig
+Name of the Album	Albummets navn
+Get “{}” Back?	Hent “{}” tilbage?
+Cancel	Annuller
+Get It	Hent
 %-d %B %Y	%-d. %B %Y
 Still Empty	Stadig tomt
 Drag pictures or videos here or open them with the plus.	Træk billeder eller videoer herhen, eller åbn dem med plusknappen.
 No Results Found	Ingen resultater
 Search for an album, a month or a person.	Søg efter et album, en måned eller en person.
+Select	Vælg
+Into Album	Til album
+picture	billede
+pictures	billeder
 %A, %-d %B %Y	%A den %-d. %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Tekst til albummet
 Write Text	Skriv tekst
-No Comments Yet	Ingen kommentarer endnu
-Write a Comment	Skriv en kommentar
-Send	Send
 Cannot Be Shown Here	Kan ikke vises her
 The original is here and can be saved.	Originalen er her og kan gemmes.
 Previous Picture	Forrige billede
 Next Picture	Næste billede
 Save Original	Gem original
+Other Album	Andet album
+Use as Cover	Brug som forside
 Comments	Kommentarer
 Original saved	Original gemt
 No Albums Yet	Ingen album endnu
-picture	billede
-pictures	billeder
+Being Left	Forlades
 Add Pictures to This Album	Føj billeder til albummet
-New Album	Nyt album
 Create	Opret
 Name	Navn
 The bin is empty.	Papirkurven er tom.
-Gone for good in {} days	Væk for altid om {} dage
 Bring Back	Gendan
-Bin	Papirkurv
 Your photos, only on your devices.	Dine billeder, kun på jeres enheder.
-Delete for Everybody	Slet for alle
 Invite	Inviter
 Start	Start
 Join	Vær med
@@ -65,7 +98,6 @@ Later	Senere
 Decline	Afvis
 Add	Tilføj
 Let In	Luk ind
-Cancel	Annuller
 Delete “{}” from This Device?	Slet “{}” fra denne enhed?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Du er ikke længere med i familien. Det, der er her, forsvinder for altid. De andre beholder det hele.
 Delete	Slet
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Fam
 Leave “{}”?	Forlad “{}”?
 Leave	Forlad
 New Head Admin	Ny hovedadministrator
-Delete “{}” for Everybody?	Slet “{}” for alle?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Familien forsvinder herfra med det samme. På de andres enheder slettes alle album og billeder om 30 dage. Indtil da kan du fortryde.
 Your Name	Dit navn
 Name and Picture	Navn og billede
-Done	Færdig
 Name of the Family or Group	Navn på familien eller gruppen
 No Longer Admin	Ikke længere administrator
 Hand the Head Role to {}?	Giv hovedrollen til {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Scan med kameraet
 {} invites you to “{}”.	{} inviterer dig til “{}”.
 There is no code in this picture.	Der er ingen kode på dette billede.
 An admin still has to confirm you.	En administrator skal stadig bekræfte dig.
+No Comments Yet	Ingen kommentarer endnu
+Write a Comment	Skriv en kommentar
+Send	Send
+React with {}	Reager med {}
+edited	redigeret
+Reply to {}	Svar {}
+Reply	Svar
+Edit	Rediger
+Delete Comment?	Slet kommentaren?
 {} changed your text	{} har ændret din tekst
 Edit Text	Rediger tekst
 Text	Tekst
@@ -154,7 +193,6 @@ Family	Familie
 Album, month or person	Album, måned eller person
 _New Album…	_Nyt album…
 Add Pictures	Tilføj billeder
-More	Mere
 Main Menu	Hovedmenu
 Search	Søg
 Families	Familier

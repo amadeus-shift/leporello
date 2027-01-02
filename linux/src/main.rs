@@ -2,10 +2,12 @@
 
 mod code;
 mod core;
+mod deeds;
 mod gallery;
 mod people;
 mod quiet;
 mod start;
+mod talk;
 mod texts;
 mod languages;
 mod update;

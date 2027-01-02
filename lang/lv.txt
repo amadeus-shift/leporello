@@ -524,3 +524,4 @@ g_6e858c	Ir jauna versija
 g_c1c100	Atjaunināt
 g_10814f	Notiek atjaunināšana. Pēc tam Leporello atvērsies no jauna.
 g_6982fd	Atjaunināt neizdevās
+g_a61ab1	Noņemt no šīs ierīces

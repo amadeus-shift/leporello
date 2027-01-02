@@ -502,3 +502,4 @@ g_6e858c	Uus versioon on saadaval
 g_c1c100	Uuenda
 g_10814f	Uuendamine. Seejärel avaneb Leporello uuesti.
 g_6982fd	Uuendamine ei õnnestunud
+g_a61ab1	Eemalda sellest seadmest

@@ -5,39 +5,72 @@ Scan Code	Escanear o código
 Leporello is running already without a window.	Leporello xa está en marcha sen xanela.
 The original has not arrived completely yet.	O orixinal aínda non chegou enteiro.
 This format cannot be read here.	Este formato non se pode ler aquí.
+Delete {} Picture for Everyone?	Eliminar {} imaxe para todos?
+Delete {} Pictures for Everyone?	Eliminar {} imaxes para todos?
+They disappear for everyone in the family.	Desaparecerán para todos na familia.
+Bin	Papeleira
+Gone for good in {} days	Desaparece para sempre en {} días
+Delete for Everybody	Eliminar para todos
+Export	Exportar
+{0} of {1} pictures	{0} de {1} imaxes
+Exported	Exportado
+Move {} Picture	Mover {} imaxe
+Move {} Pictures	Mover {} imaxes
+New Album	Novo álbum
+Only Timeline	Só na cronoloxía
+Not in Any Album	En ningún álbum
+Taken	Feita
+Added By	Engadida por
+Album	Álbum
+None	Ningún
+Size	Tamaño
+Arrived with {0} of {1}	Chegou a {0} de {1}
+Has It	Xa o ten
+On Its Way	En camiño
+Info	Información
+Rename	Cambiar o nome
+Take Off This Device	Quitar deste dispositivo
+This frees {0}. The family keeps “{1}”, and you can get it back.	Isto libera {0}. A familia conserva «{1}» e podes recuperalo.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} imaxe desaparece para todos. Os administradores poden recuperar o álbum durante 30 días.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} imaxes desaparecen para todos. Os administradores poden recuperar o álbum durante 30 días.
+Delete “{}” for Everybody?	Eliminar «{}» para todos?
+More	Máis
+Done	Feito
+Name of the Album	Nome do álbum
+Get “{}” Back?	Recuperar «{}»?
+Cancel	Cancelar
+Get It	Recuperar
 %-d %B %Y	%-d de %B de %Y
 Still Empty	Aínda baleiro
 Drag pictures or videos here or open them with the plus.	Arrastra aquí imaxes ou vídeos ou ábreos co botón de máis.
 No Results Found	Non hai resultados
 Search for an album, a month or a person.	Busca un álbum, un mes ou unha persoa.
+Select	Seleccionar
+Into Album	Ao álbum
+picture	imaxe
+pictures	imaxes
 %A, %-d %B %Y	%A, %-d de %B de %Y
 Video	Vídeo
 Photo	Foto
 Text for the Album	Texto para o álbum
 Write Text	Escribir texto
-No Comments Yet	Aínda non hai comentarios
-Write a Comment	Escribe un comentario
-Send	Enviar
 Cannot Be Shown Here	Non se pode amosar aquí
 The original is here and can be saved.	O orixinal está aquí e pódese gardar.
 Previous Picture	Imaxe anterior
 Next Picture	Imaxe seguinte
 Save Original	Gardar o orixinal
+Other Album	Outro álbum
+Use as Cover	Usar como portada
 Comments	Comentarios
 Original saved	Orixinal gardado
 No Albums Yet	Aínda non hai álbums
-picture	imaxe
-pictures	imaxes
+Being Left	Saíndo
 Add Pictures to This Album	Engadir imaxes a este álbum
-New Album	Novo álbum
 Create	Crear
 Name	Nome
 The bin is empty.	A papeleira está baleira.
-Gone for good in {} days	Desaparece para sempre en {} días
 Bring Back	Restaurar
-Bin	Papeleira
 Your photos, only on your devices.	As túas fotos, só nos vosos dispositivos.
-Delete for Everybody	Eliminar para todos
 Invite	Convidar
 Start	Crear
 Join	Unirse
@@ -65,7 +98,6 @@ Later	Máis tarde
 Decline	Rexeitar
 Add	Engadir
 Let In	Deixar entrar
-Cancel	Cancelar
 Delete “{}” from This Device?	Eliminar «{}» deste dispositivo?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Xa non estás nesta familia. O que hai aquí perderase para sempre. Os demais consérvano todo.
 Delete	Eliminar
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	A f
 Leave “{}”?	Saír de «{}»?
 Leave	Saír
 New Head Admin	Novo administrador principal
-Delete “{}” for Everybody?	Eliminar «{}» para todos?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	A familia desaparece de aquí ao momento. Nos dispositivos dos demais, todos os álbums e imaxes eliminaranse en 30 días. Ata entón podes desfacelo.
 Your Name	O teu nome
 Name and Picture	Nome e imaxe
-Done	Feito
 Name of the Family or Group	Nome da familia ou grupo
 No Longer Admin	Xa non é administrador
 Hand the Head Role to {}?	Ceder o cargo principal a {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Escanear coa cámara
 {} invites you to “{}”.	{} convídate a «{}».
 There is no code in this picture.	Nesta imaxe non hai ningún código.
 An admin still has to confirm you.	Un administrador aínda ten que confirmarte.
+No Comments Yet	Aínda non hai comentarios
+Write a Comment	Escribe un comentario
+Send	Enviar
+React with {}	Reaccionar con {}
+edited	editado
+Reply to {}	Responder a {}
+Reply	Responder
+Edit	Editar
+Delete Comment?	Eliminar o comentario?
 {} changed your text	{} cambiou o teu texto
 Edit Text	Editar o texto
 Text	Texto
@@ -154,7 +193,6 @@ Family	Familia
 Album, month or person	Álbum, mes ou persoa
 _New Album…	_Novo álbum…
 Add Pictures	Engadir imaxes
-More	Máis
 Main Menu	Menú principal
 Search	Buscar
 Families	Familias

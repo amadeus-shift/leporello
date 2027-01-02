@@ -5,39 +5,72 @@ Scan Code	Changanua msimbo
 Leporello is running already without a window.	Leporello tayari inaendeshwa bila dirisha.
 The original has not arrived completely yet.	Faili halisi bado haijafika kikamilifu.
 This format cannot be read here.	Muundo huu hauwezi kusomwa hapa.
+Delete {} Picture for Everyone?	Ufute picha {} kwa wote?
+Delete {} Pictures for Everyone?	Ufute picha {} kwa wote?
+They disappear for everyone in the family.	Zitatoweka kwa kila mtu katika familia.
+Bin	Pipa
+Gone for good in {} days	Itatoweka kabisa baada ya siku {}
+Delete for Everybody	Futa kwa kila mtu
+Export	Hamisha
+{0} of {1} pictures	Picha {0} kati ya {1}
+Exported	Imehamishwa
+Move {} Picture	Hamisha picha {}
+Move {} Pictures	Hamisha picha {}
+New Album	Albamu mpya
+Only Timeline	Mfuatano wa muda tu
+Not in Any Album	Haimo kwenye albamu yoyote
+Taken	Ilipigwa
+Added By	Iliongezwa na
+Album	Albamu
+None	Hakuna
+Size	Ukubwa
+Arrived with {0} of {1}	Imefika kwa {0} kati ya {1}
+Has It	Anayo
+On Its Way	Iko njiani
+Info	Maelezo
+Rename	Badilisha jina
+Take Off This Device	Ondoa kwenye kifaa hiki
+This frees {0}. The family keeps “{1}”, and you can get it back.	Hii inaweka wazi {0}. Familia inabaki na “{1}”, na unaweza kuirudisha.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	Picha {} itatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	Picha {} zitatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.
+Delete “{}” for Everybody?	Ufute “{}” kwa kila mtu?
+More	Zaidi
+Done	Imekamilika
+Name of the Album	Jina la albamu
+Get “{}” Back?	Urudishe “{}”?
+Cancel	Ghairi
+Get It	Rudisha
 %-d %B %Y	%-d %B %Y
 Still Empty	Bado tupu
 Drag pictures or videos here or open them with the plus.	Buruta picha au video hapa au zifungue kwa alama ya kujumlisha.
 No Results Found	Hakuna matokeo
 Search for an album, a month or a person.	Tafuta albamu, mwezi au mtu.
+Select	Chagua
+Into Album	Kwenye albamu
+picture	picha
+pictures	picha
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Video
 Photo	Picha
 Text for the Album	Maandishi ya albamu
 Write Text	Andika maandishi
-No Comments Yet	Bado hakuna maoni
-Write a Comment	Andika maoni
-Send	Tuma
 Cannot Be Shown Here	Haiwezi kuonyeshwa hapa
 The original is here and can be saved.	Faili halisi iko hapa na inaweza kuhifadhiwa.
 Previous Picture	Picha iliyotangulia
 Next Picture	Picha inayofuata
 Save Original	Hifadhi faili halisi
+Other Album	Albamu nyingine
+Use as Cover	Tumia kama jalada
 Comments	Maoni
 Original saved	Faili halisi imehifadhiwa
 No Albums Yet	Bado hakuna albamu
-picture	picha
-pictures	picha
+Being Left	Unaondoka
 Add Pictures to This Album	Ongeza picha kwenye albamu hii
-New Album	Albamu mpya
 Create	Unda
 Name	Jina
 The bin is empty.	Pipa ni tupu.
-Gone for good in {} days	Itatoweka kabisa baada ya siku {}
 Bring Back	Rudisha
-Bin	Pipa
 Your photos, only on your devices.	Picha zako, kwenye vifaa vyenu tu.
-Delete for Everybody	Futa kwa kila mtu
 Invite	Alika
 Start	Anzisha
 Join	Jiunge
@@ -65,7 +98,6 @@ Later	Baadaye
 Decline	Kataa
 Add	Ongeza
 Let In	Ruhusu
-Cancel	Ghairi
 Delete “{}” from This Device?	Ufute “{}” kwenye kifaa hiki?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Haumo tena katika familia hii. Kilichopo hapa kitatoweka kabisa. Wengine wanabaki na kila kitu.
 Delete	Futa
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Fam
 Leave “{}”?	Uondoke “{}”?
 Leave	Ondoka
 New Head Admin	Msimamizi mkuu mpya
-Delete “{}” for Everybody?	Ufute “{}” kwa kila mtu?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Familia inatoweka hapa mara moja. Kwenye vifaa vya wengine, albamu na picha zote zitafutwa baada ya siku 30. Unaweza kubatilisha hadi wakati huo.
 Your Name	Jina lako
 Name and Picture	Jina na picha
-Done	Imekamilika
 Name of the Family or Group	Jina la familia au kikundi
 No Longer Admin	Si msimamizi tena
 Hand the Head Role to {}?	Ukabidhi nafasi ya mkuu kwa {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Changanua kwa kamera
 {} invites you to “{}”.	{} anakualika kwenye “{}”.
 There is no code in this picture.	Hakuna msimbo katika picha hii.
 An admin still has to confirm you.	Bado msimamizi anahitaji kukuthibitisha.
+No Comments Yet	Bado hakuna maoni
+Write a Comment	Andika maoni
+Send	Tuma
+React with {}	Itikia kwa {}
+edited	imehaririwa
+Reply to {}	Mjibu {}
+Reply	Jibu
+Edit	Hariri
+Delete Comment?	Ufute maoni?
 {} changed your text	{} amebadilisha maandishi yako
 Edit Text	Hariri maandishi
 Text	Maandishi
@@ -154,7 +193,6 @@ Family	Familia
 Album, month or person	Albamu, mwezi au mtu
 _New Album…	_Albamu mpya…
 Add Pictures	Ongeza picha
-More	Zaidi
 Main Menu	Menyu kuu
 Search	Tafuta
 Families	Familia
