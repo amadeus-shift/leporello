@@ -23,4 +23,4 @@ Fehlt ein Text, sagt es `build.py`.
 
 **Google:** `google….html` bestätigt der Search Console, wem die Seite gehört. Nicht löschen, sonst verfällt die Bestätigung. Sie misst nichts.
 
-**Sitemap:** `build.py` schreibt `sitemap.xml` mit allen Sprachen von selbst, auch für neue.
+**Suchmaschinen:** `build.py` schreibt `sitemap.xml` und in jede Seite ihre Adresse und alle anderen Sprachen von selbst, auch für neue. `vorschau.png` erscheint, wenn jemand den Link teilt.
