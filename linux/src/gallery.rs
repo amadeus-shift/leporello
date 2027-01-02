@@ -951,7 +951,7 @@ pub fn bin(shown: &Rc<Shown>) {
     let page = adw::PreferencesPage::new();
     page.add(&group);
     let empty = adw::StatusPage::builder().icon_name("user-trash-symbolic").title(tr("Der Papierkorb ist leer.", "The bin is empty.")).build();
-    let faces = gtk::Stack::new();
+    let faces = gtk::Stack::builder().focusable(true).build();
     faces.add_child(&page);
     faces.add_child(&empty);
     let admin = view.people.iter().any(|p| p.id == view.me && !matches!(p.role, RoleView::Member));
@@ -966,6 +966,8 @@ pub fn bin(shown: &Rc<Shown>) {
         row.add_suffix(&back);
         let id = album.id;
         back.connect_clicked(glib::clone!(#[strong] shown, #[strong] left, #[weak] row, #[weak] group, #[weak] faces, #[weak] empty, move |back| {
+            // The button is about to go; without this, Esc and typing would reach the window behind.
+            faces.grab_focus();
             back.set_sensitive(false);
             let back = back.clone();
             glib::spawn_future_local(glib::clone!(#[strong] shown, #[strong] left, async move {
@@ -996,6 +998,8 @@ pub fn bin(shown: &Rc<Shown>) {
         row.add_suffix(&back);
         let all: Vec<i64> = binned.pictures.iter().map(|p| p.id).collect();
         back.connect_clicked(glib::clone!(#[strong] shown, #[strong] left, #[weak] row, #[weak] group, #[weak] faces, #[weak] empty, move |back| {
+            // The button is about to go; without this, Esc and typing would reach the window behind.
+            faces.grab_focus();
             back.set_sensitive(false);
             let (back, all) = (back.clone(), all.clone());
             glib::spawn_future_local(glib::clone!(#[strong] shown, #[strong] left, async move {
