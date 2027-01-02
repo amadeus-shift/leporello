@@ -498,3 +498,7 @@ g_b3eb37	Irten
 guard	Blokeatu aplikazioa
 guard_what	Ireki hatz-markarekin edo pantailaren blokeoarekin
 unlock	Desblokeatu
+g_6e858c	Bertsio berri bat dago
+g_c1c100	Eguneratu
+g_10814f	Eguneratzen. Gero Leporello berriro irekiko da.
+g_6982fd	Eguneratzeak huts egin du

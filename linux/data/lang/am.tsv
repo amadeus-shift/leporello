@@ -120,6 +120,10 @@ Text	ጽሑፍ
 Changes by {}	በ{} የተደረጉ ለውጦች
 Restore My Text	ጽሑፌን መልስ
 Fine	እሺ
+A new version is here	አዲስ ስሪት መጥቷል
+Update	አዘምን
+The update did not work	ማዘመኑ አልተሳካም
+Updating. Leporello then opens again.	በማዘመን ላይ። ከዚያ Leporello እንደገና ይከፈታል።
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	“{0}” በ{1} ቀናት ውስጥ ለሁሉም ይሰረዛል። ማቆየት የሚፈልጉትን ያስቀምጡ።
 invitation no longer valid	ግብዣው ከአሁን በኋላ አይሠራም
 waits for confirmation	ማረጋገጫ በመጠበቅ ላይ

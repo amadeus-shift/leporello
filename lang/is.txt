@@ -498,3 +498,7 @@ g_b3eb37	Hætta
 guard	Læsa forritinu
 guard_what	Opna með fingrafari eða skjálás
 unlock	Opna lás
+g_6e858c	Ný útgáfa er komin
+g_c1c100	Uppfæra
+g_10814f	Uppfæri. Leporello opnast svo aftur.
+g_6982fd	Uppfærslan tókst ekki

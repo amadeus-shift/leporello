@@ -498,3 +498,7 @@ g_b3eb37	Ondoka
 guard	Funga programu
 guard_what	Fungua kwa alama ya kidole au kufuli la skrini
 unlock	Fungua
+g_6e858c	Kuna toleo jipya
+g_c1c100	Sasisha
+g_10814f	Inasasisha. Kisha Leporello itafunguka tena.
+g_6982fd	Usasishaji haukufaulu

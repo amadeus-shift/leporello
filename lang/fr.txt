@@ -159,3 +159,7 @@ g_b3eb37	Quitter
 guard	Verrouiller l’appli
 guard_what	Ouvrir avec l’empreinte ou le verrouillage de l’écran
 unlock	Déverrouiller
+g_6e858c	Une nouvelle version est là
+g_c1c100	Mettre à jour
+g_10814f	Mise à jour en cours. Leporello s’ouvrira ensuite à nouveau.
+g_6982fd	La mise à jour a échoué

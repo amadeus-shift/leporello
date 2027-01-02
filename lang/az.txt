@@ -498,3 +498,7 @@ g_b3eb37	Çıx
 guard	Tətbiqi kilidlə
 guard_what	Barmaq izi və ya ekran kilidi ilə aç
 unlock	Kilidi aç
+g_6e858c	Yeni versiya var
+g_c1c100	Yenilə
+g_10814f	Yenilənir. Sonra Leporello yenidən açılacaq.
+g_6982fd	Yeniləmə alınmadı

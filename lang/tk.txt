@@ -498,3 +498,7 @@ g_b3eb37	Çyk
 guard	Programmany gulpla
 guard_what	Barmak yzy ýa-da ekran gulpy bilen aç
 unlock	Gulpuny aç
+g_6e858c	Täze wersiýa bar
+g_c1c100	Täzele
+g_10814f	Täzelenýär. Soňra Leporello gaýtadan açylar.
+g_6982fd	Täzelemek başartmady

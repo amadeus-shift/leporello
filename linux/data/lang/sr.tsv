@@ -120,6 +120,10 @@ Text	Текст
 Changes by {}	Измене од: {}
 Restore My Text	Врати мој текст
 Fine	У реду
+A new version is here	Стигла је нова верзија
+Update	Ажурирај
+The update did not work	Ажурирање није успело
+Updating. Leporello then opens again.	Ажурирање је у току. Leporello се затим поново отвара.
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	„{0}“ ће се за {1} дана избрисати за све. Сачувај оно што желиш да задржиш.
 invitation no longer valid	позивница више не важи
 waits for confirmation	чека потврду

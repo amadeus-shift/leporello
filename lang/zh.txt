@@ -476,3 +476,7 @@ g_b3eb37	退出
 guard	锁定应用
 guard_what	用指纹或屏幕锁打开
 unlock	解锁
+g_6e858c	有新版本
+g_c1c100	更新
+g_10814f	正在更新。之后 Leporello 会重新打开。
+g_6982fd	更新失败

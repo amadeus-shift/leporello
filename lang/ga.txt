@@ -564,3 +564,7 @@ g_b3eb37	Scoir
 guard	Cuir glas ar an aip
 guard_what	Oscail le méarlorg nó glas scáileáin
 unlock	Díghlasáil
+g_6e858c	Tá leagan nua ann
+g_c1c100	Nuashonraigh
+g_10814f	Á nuashonrú. Osclóidh Leporello arís ina dhiaidh sin.
+g_6982fd	Níor éirigh leis an nuashonrú

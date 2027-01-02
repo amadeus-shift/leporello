@@ -498,3 +498,7 @@ g_b3eb37	Afsluiten
 guard	App vergrendelen
 guard_what	Openen met vingerafdruk of schermvergrendeling
 unlock	Ontgrendelen
+g_6e858c	Er is een nieuwe versie
+g_c1c100	Bijwerken
+g_10814f	Wordt bijgewerkt. Daarna opent Leporello opnieuw.
+g_6982fd	Bijwerken is niet gelukt

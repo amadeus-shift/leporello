@@ -520,3 +520,7 @@ g_b3eb37	Izađi
 guard	Zaključaj aplikaciju
 guard_what	Otvaranje otiskom prsta ili zaključavanjem ekrana
 unlock	Otključaj
+g_6e858c	Nova verzija je tu
+g_c1c100	Ažuriraj
+g_10814f	Ažuriranje u toku. Leporello se zatim ponovo otvara.
+g_6982fd	Ažuriranje nije uspjelo

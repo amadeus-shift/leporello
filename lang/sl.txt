@@ -542,3 +542,7 @@ g_b3eb37	Končaj
 guard	Zakleni aplikacijo
 guard_what	Odpri s prstnim odtisom ali zaklepanjem zaslona
 unlock	Odkleni
+g_6e858c	Na voljo je nova različica
+g_c1c100	Posodobi
+g_10814f	Posodabljanje. Leporello se nato znova odpre.
+g_6982fd	Posodobitev ni uspela

@@ -120,6 +120,10 @@ Text	ข้อความ
 Changes by {}	การเปลี่ยนแปลงโดย {}
 Restore My Text	กู้คืนข้อความของฉัน
 Fine	โอเค
+A new version is here	มีเวอร์ชันใหม่แล้ว
+Update	อัปเดต
+The update did not work	อัปเดตไม่สำเร็จ
+Updating. Leporello then opens again.	กำลังอัปเดต จากนั้น Leporello จะเปิดใหม่อีกครั้ง
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	“{0}” จะถูกลบสำหรับทุกคนใน {1} วัน บันทึกสิ่งที่คุณอยากเก็บไว้
 invitation no longer valid	คำเชิญใช้ไม่ได้แล้ว
 waits for confirmation	รอการยืนยัน

@@ -120,6 +120,10 @@ Text	Текст
 Changes by {}	Өзгөртүүлөрдүн автору: {}
 Restore My Text	Текстимди калыбына келтирүү
 Fine	Макул
+A new version is here	Жаңы версия чыкты
+Update	Жаңыртуу
+The update did not work	Жаңыртуу ишке ашкан жок
+Updating. Leporello then opens again.	Жаңыртылууда. Андан кийин Leporello кайра ачылат.
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	«{0}» {1} күндөн кийин баарынан өчүрүлөт. Калтыргыңыз келгенин сактап алыңыз.
 invitation no longer valid	чакыруу эми жараксыз
 waits for confirmation	ырастоону күтүүдө

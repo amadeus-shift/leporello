@@ -159,3 +159,7 @@ g_b3eb37	Terminar
 guard	Bloccar l’app
 guard_what	Avrir cun l’impronta dal det u la bloccada dal visur
 unlock	Debloccar
+g_6e858c	Ina nova versiun è qua
+g_c1c100	Actualisar
+g_10814f	Vegn actualisà. Suenter s'avra Leporello da nov.
+g_6982fd	L’actualisaziun n’è betg reussida

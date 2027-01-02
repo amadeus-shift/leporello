@@ -8,6 +8,7 @@ mod quiet;
 mod start;
 mod texts;
 mod languages;
+mod update;
 mod video;
 mod window;
 
@@ -71,7 +72,11 @@ fn main() -> glib::ExitCode {
         None => window::open(app),
     });
     app.add_main_option("background", glib::Char::from(0), glib::OptionFlags::NONE, glib::OptionArg::None, "Start without a window", None);
+    app.add_main_option("again", glib::Char::from(0), glib::OptionFlags::HIDDEN, glib::OptionArg::None, "Start after an update", None);
     app.connect_handle_local_options(|_, options| {
+        if options.contains("again") {
+            core::wait();
+        }
         quiet::QUIET.store(options.contains("background"), std::sync::atomic::Ordering::Relaxed);
         std::ops::ControlFlow::Continue(())
     });

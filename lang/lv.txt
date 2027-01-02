@@ -520,3 +520,7 @@ g_b3eb37	Iziet
 guard	Bloķēt lietotni
 guard_what	Atvērt ar pirksta nospiedumu vai ekrāna bloķēšanu
 unlock	Atbloķēt
+g_6e858c	Ir jauna versija
+g_c1c100	Atjaunināt
+g_10814f	Notiek atjaunināšana. Pēc tam Leporello atvērsies no jauna.
+g_6982fd	Atjaunināt neizdevās

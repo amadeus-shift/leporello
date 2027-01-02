@@ -498,3 +498,7 @@ g_b3eb37	Lopeta
 guard	Lukitse sovellus
 guard_what	Avaa sormenjäljellä tai näytön lukituksella
 unlock	Avaa lukitus
+g_6e858c	Uusi versio on saatavilla
+g_c1c100	Päivitä
+g_10814f	Päivitetään. Leporello avautuu sitten uudelleen.
+g_6982fd	Päivitys ei onnistunut

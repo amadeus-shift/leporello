@@ -476,3 +476,7 @@ g_b3eb37	Keluar
 guard	Kunci aplikasi
 guard_what	Buka dengan sidik jari atau kunci layar
 unlock	Buka kunci
+g_6e858c	Ada versi baru
+g_c1c100	Perbarui
+g_10814f	Sedang memperbarui. Setelah itu Leporello terbuka lagi.
+g_6982fd	Pembaruan tidak berhasil

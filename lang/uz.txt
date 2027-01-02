@@ -498,3 +498,7 @@ g_b3eb37	Chiqish
 guard	Ilovani qulflash
 guard_what	Barmoq izi yoki ekran qulfi bilan ochish
 unlock	Qulfni ochish
+g_6e858c	Yangi versiya bor
+g_c1c100	Yangilash
+g_10814f	Yangilanmoqda. Keyin Leporello qayta ochiladi.
+g_6982fd	Yangilab boʻlmadi

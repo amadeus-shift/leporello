@@ -476,3 +476,7 @@ g_b3eb37	Thoát
 guard	Khóa ứng dụng
 guard_what	Mở bằng vân tay hoặc khóa màn hình
 unlock	Mở khóa
+g_6e858c	Đã có phiên bản mới
+g_c1c100	Cập nhật
+g_10814f	Đang cập nhật. Sau đó Leporello sẽ mở lại.
+g_6982fd	Cập nhật không thành công

@@ -498,3 +498,7 @@ g_b3eb37	Sluit af
 guard	Sluit die app
 guard_what	Maak oop met vingerafdruk of skermslot
 unlock	Ontsluit
+g_6e858c	'n Nuwe weergawe is hier
+g_c1c100	Werk by
+g_10814f	Werk tans by. Leporello maak daarna weer oop.
+g_6982fd	Die bywerking het nie gewerk nie

@@ -498,3 +498,7 @@ g_b3eb37	Afslut
 guard	Lås appen
 guard_what	Åbn med fingeraftryk eller skærmlås
 unlock	Lås op
+g_6e858c	Der er en ny version
+g_c1c100	Opdater
+g_10814f	Opdaterer. Leporello åbner igen bagefter.
+g_6982fd	Opdateringen lykkedes ikke
