@@ -4,14 +4,17 @@ use crate::core::Core;
 use crate::tr;
 use adw::prelude::*;
 use family_album_node::{CommentView, ReactionView};
-use gtk::{gio, glib};
+use gtk::{gdk, gio, glib};
 use std::cell::{Cell, RefCell};
 use std::rc::Rc;
 
 /// The same as on the phone.
 const EMOJIS: [&str; 6] = ["❤️", "😂", "😮", "😢", "👍", "🎉"];
 
-/// What the line at the bottom is for.
+/// As on the phone.
+const LONGEST: i32 = 2000;
+
+/// What the field at the bottom is for.
 #[derive(Clone, Copy, PartialEq, Default)]
 enum Purpose {
     #[default]
@@ -22,7 +25,7 @@ enum Purpose {
 
 pub struct Talk {
     pub whole: adw::ToolbarView,
-    pub entry: gtk::Entry,
+    pub entry: gtk::TextView,
     core: Core,
     window: adw::ApplicationWindow,
     toasts: adw::ToastOverlay,
@@ -41,6 +44,10 @@ fn names(reactions: &[ReactionView]) -> String {
     reactions.iter().map(|r| format!("{}{}{}", r.emoji, r.by.join(","), r.mine)).collect()
 }
 
+fn written(b: &gtk::TextBuffer) -> String {
+    b.text(&b.start_iter(), &b.end_iter(), false).trim().to_string()
+}
+
 impl Talk {
     pub fn new(core: &Core, window: &adw::ApplicationWindow, toasts: &adw::ToastOverlay) -> Rc<Self> {
         let list = gtk::ListBox::builder().selection_mode(gtk::SelectionMode::None).build();
@@ -52,13 +59,26 @@ impl Talk {
         faces.add_named(&empty, Some("empty"));
         faces.add_named(&gtk::ScrolledWindow::builder().hscrollbar_policy(gtk::PolicyType::Never).child(&list).build(), Some("all"));
         let feelings = gtk::Box::builder().homogeneous(true).margin_start(12).margin_end(12).margin_top(6).margin_bottom(6).build();
-        let entry = gtk::Entry::builder().placeholder_text(tr("Kommentar schreiben", "Write a Comment")).max_length(2000).hexpand(true).build();
-        let send = gtk::Button::builder().icon_name("go-up-symbolic").tooltip_text(tr("Senden", "Send")).sensitive(false).valign(gtk::Align::Center).build();
+        // Room for a few lines from the start; it grows with the words.
+        let entry = gtk::TextView::builder().wrap_mode(gtk::WrapMode::WordChar).top_margin(10).bottom_margin(10).left_margin(12).right_margin(12).accepts_tab(false).build();
+        let words = tr("Kommentar schreiben", "Write a Comment");
+        entry.update_property(&[gtk::accessible::Property::Label(&words)]);
+        let scroll = gtk::ScrolledWindow::builder().child(&entry).min_content_height(84).max_content_height(260).propagate_natural_height(true).hscrollbar_policy(gtk::PolicyType::Never).overflow(gtk::Overflow::Hidden).build();
+        scroll.add_css_class("card");
+        scroll.add_css_class("write");
+        let hint = gtk::Label::builder().label(&words).margin_top(10).margin_start(12).margin_end(12).halign(gtk::Align::Start).valign(gtk::Align::Start).ellipsize(gtk::pango::EllipsizeMode::End).can_target(false).build();
+        hint.add_css_class("dimmed");
+        let field = gtk::Overlay::builder().child(&scroll).hexpand(true).build();
+        field.add_overlay(&hint);
+        let send = gtk::Button::builder().icon_name("go-up-symbolic").tooltip_text(tr("Senden", "Send")).sensitive(false).valign(gtk::Align::End).build();
         send.add_css_class("circular");
         send.add_css_class("suggested-action");
-        entry.connect_changed(glib::clone!(#[weak] send, move |e| send.set_sensitive(!e.text().trim().is_empty())));
+        entry.buffer().connect_changed(glib::clone!(#[weak] send, #[weak] hint, move |b| {
+            send.set_sensitive(!written(b).is_empty() && b.char_count() <= LONGEST);
+            hint.set_visible(b.char_count() == 0);
+        }));
         let line = gtk::Box::new(gtk::Orientation::Horizontal, 6);
-        line.append(&entry);
+        line.append(&field);
         line.append(&send);
         let what = gtk::Label::builder().xalign(0.).hexpand(true).ellipsize(gtk::pango::EllipsizeMode::End).build();
         what.add_css_class("caption");
@@ -77,11 +97,23 @@ impl Talk {
         let talk = Rc::new(Self {
             whole, entry, core: core.clone(), window: window.clone(), toasts: toasts.clone(), faces, list, feelings, send, about, what, purpose: Cell::default(), picture: Cell::default(), now: RefCell::default(),
         });
-        talk.entry.connect_activate(glib::clone!(#[weak] talk, move |_| talk.say()));
+        // Enter sends, Shift+Enter begins a new line.
+        let keys = gtk::EventControllerKey::new();
+        keys.connect_key_pressed(glib::clone!(#[weak] talk, #[upgrade_or] glib::Propagation::Proceed, move |keys, key, _, held| {
+            if !matches!(key, gdk::Key::Return | gdk::Key::KP_Enter) || held.contains(gdk::ModifierType::SHIFT_MASK) {
+                return glib::Propagation::Proceed;
+            }
+            // Enter may also finish a word of an input method, as in Japanese.
+            if !keys.current_event().is_some_and(|e| talk.entry.im_context_filter_keypress(&e)) {
+                talk.say();
+            }
+            glib::Propagation::Stop
+        }));
+        talk.entry.add_controller(keys);
         talk.send.connect_clicked(glib::clone!(#[weak] talk, move |_| talk.say()));
         cancel.connect_clicked(glib::clone!(#[weak] talk, move |_| {
             if matches!(talk.purpose.get(), Purpose::Edit(_)) {
-                talk.entry.set_text("");
+                talk.entry.buffer().set_text("");
             }
             talk.write(Purpose::New, "");
         }));
@@ -93,8 +125,9 @@ impl Talk {
         self.what.set_label(what);
         self.about.set_visible(purpose != Purpose::New);
         if purpose != Purpose::New {
-            self.entry.grab_focus_without_selecting();
-            self.entry.set_position(-1);
+            self.entry.grab_focus();
+            let text = self.entry.buffer();
+            text.place_cursor(&text.end_iter());
         }
     }
 
@@ -102,7 +135,7 @@ impl Talk {
     pub async fn look(self: &Rc<Self>, picture: i64) {
         if self.picture.replace(picture) != picture && self.purpose.get() != Purpose::New {
             // An answer belongs to the picture it was begun at.
-            self.entry.set_text("");
+            self.entry.buffer().set_text("");
             self.write(Purpose::New, "");
         }
         let Ok((comments, reactions)) = self.core.run(move |a| Ok((a.comments(picture), a.reactions(picture)))).await else { return };
@@ -206,14 +239,14 @@ impl Talk {
         add(tr("Antworten", "Reply"), "reply", Box::new(move |talk| {
             // Words begun for something else are not lost by answering.
             if matches!(talk.purpose.get(), Purpose::Edit(_)) {
-                talk.entry.set_text("");
+                talk.entry.buffer().set_text("");
             }
             talk.write(Purpose::Answer(id), &to);
         }));
         if c.may_edit {
             let text = text.clone();
             add(tr("Bearbeiten", "Edit"), "edit", Box::new(move |talk| {
-                talk.entry.set_text(&text);
+                talk.entry.buffer().set_text(&text);
                 talk.write(Purpose::Edit(id), &tr("Bearbeiten", "Edit"));
             }));
         }
@@ -244,12 +277,12 @@ impl Talk {
     }
 
     fn say(self: &Rc<Self>) {
-        let (picture, purpose, text) = (self.picture.get(), self.purpose.get(), self.entry.text().trim().to_string());
-        if text.is_empty() {
+        let (picture, purpose, text) = (self.picture.get(), self.purpose.get(), written(&self.entry.buffer()));
+        if text.is_empty() || self.entry.buffer().char_count() > LONGEST {
             return;
         }
         let what = self.what.text();
-        self.entry.set_text("");
+        self.entry.buffer().set_text("");
         self.write(Purpose::New, "");
         glib::spawn_future_local(glib::clone!(#[strong(rename_to = talk)] self, async move {
             let said = text.clone();
@@ -261,8 +294,8 @@ impl Talk {
             if let Err(why) = done {
                 talk.toasts.add_toast(adw::Toast::new(&why));
                 // Nothing that was written is lost, unless there is something new already.
-                if talk.picture.get() == picture && talk.entry.text().is_empty() {
-                    talk.entry.set_text(&text);
+                if talk.picture.get() == picture && talk.entry.buffer().char_count() == 0 {
+                    talk.entry.buffer().set_text(&text);
                     talk.write(purpose, &what);
                 }
             }

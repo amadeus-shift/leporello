@@ -5,6 +5,8 @@ button.tile { padding: 0; border-radius: 12px; }
 .sign { min-width: 24px; min-height: 24px; border-radius: 99px; background: rgb(0 0 0 / 45%); box-shadow: inset 0 0 0 2px white; color: white; }
 .sign.chosen { background: var(--accent-bg-color); color: var(--accent-fg-color); }
 .away { filter: grayscale(1); opacity: 0.55; }
+.write textview, .write text { background: none; }
+.write:focus-within { outline: 2px solid var(--accent-color); outline-offset: -2px; }
 button.emoji { padding: 2px 6px; min-height: 28px; min-width: 24px; }
 
 /* Each family has a colour of its own, as soon as there are several. */

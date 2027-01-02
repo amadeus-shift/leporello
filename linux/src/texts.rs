@@ -52,8 +52,10 @@ pub fn write(shown: &Rc<Shown>, album: i64, day: Option<i32>, title: &str, befor
     view.update_property(&[gtk::accessible::Property::Label(&tr("Text", "Text"))]);
     let text = view.buffer();
     text.set_text(&before);
-    let scroll = gtk::ScrolledWindow::builder().child(&view).height_request(180).hscrollbar_policy(gtk::PolicyType::Never).overflow(gtk::Overflow::Hidden).build();
+    let scroll = gtk::ScrolledWindow::builder().child(&view).height_request(340).hscrollbar_policy(gtk::PolicyType::Never).overflow(gtk::Overflow::Hidden).build();
     scroll.add_css_class("card");
+    scroll.add_css_class("write");
+    dialog.set_content_width(680);
     group.add(&scroll);
     let now = |b: &gtk::TextBuffer| b.text(&b.start_iter(), &b.end_iter(), false).trim().to_string();
     text.connect_changed(glib::clone!(#[weak] done, #[strong] before, move |t| done.set_sensitive(t.char_count() <= LONGEST && now(t) != before)));
