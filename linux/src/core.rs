@@ -302,6 +302,17 @@ mod tests {
     }
 
     #[test]
+    fn a_picture_without_its_end() {
+        let whole = image::RgbImage::from_fn(640, 480, |x, y| image::Rgb([x as u8, y as u8, (x * y) as u8]));
+        let mut file = Cursor::new(Vec::new());
+        image::codecs::jpeg::JpegEncoder::new(&mut file).encode_image(&whole).unwrap();
+        let file = file.into_inner();
+        for missing in [2, 2000] {
+            assert_eq!(decode(&file[..file.len() - missing]).map(|p| p.width()), Some(640), "{missing} bytes missing");
+        }
+    }
+
+    #[test]
     fn the_day_in_a_name() {
         for name in ["IMG-20260804-WA0003.jpg", "signal-2026-08-04-12-30-11-123.jpg", "PXL_20260804_101112123.jpg", "Screenshot_2026.08.04.png", "20260804.jpg", "Zürich 2026-08-04.jpg"] {
             assert_eq!(day(name).as_deref(), Some("2026-08-04"), "{name}");

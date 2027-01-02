@@ -4799,6 +4799,7 @@ dependencies = [
  "kamadak-exif",
  "libadwaita",
  "qrcode",
+ "ureq",
 ]
 
 [[package]]
