@@ -1,7 +1,6 @@
 photos	Kuvat
 albums	Albumit
 family	Perhe
-trip	Matka
 trip_end	%1$s – loppu
 open	Avaa
 close	Sulje
@@ -88,7 +87,7 @@ share	Jaa
 delete	Poista
 delete_why	Ne häviävät kaikilta perheessä.
 new_album	Uusi albumi
-new_album_what	Matka tai tilaisuus
+new_album_what	Matka, juhla tai aihe
 album_name	Albumin nimi
 create_album	Luo albumi
 fits_date	Sopii päivämäärään
@@ -117,7 +116,6 @@ drop	Poista tästä puhelimesta
 drop_what	Vapauttaa %1$s
 drop_ask	Poistetaanko tästä puhelimesta?
 drop_why	Tämä vapauttaa %1$s. ”%2$s” säilyy perheellä, ja voit hakea sen takaisin.
-only_admin	Vain ylläpitäjä
 search	Haku
 search_hint	Albumi, kuukausi tai henkilö
 remove_filter	Poista suodatin
@@ -207,7 +205,6 @@ new_device	%1$s: uusi laite
 new_device_why	Jos se tuntuu oudolta, kysy.
 was_removed	%1$s poisti: %2$s
 and	%1$s ja %2$s
-make_trip	Tehdäänkö tästä matka?
 head	Pääylläpitäjä
 takeover	Vaihtoa pyydetty
 take_over	Ryhdy pääylläpitäjäksi
@@ -233,8 +230,6 @@ p_add.one	Lisää %1$d kuva
 p_add.other	Lisää %1$d kuvaa
 p_delete_ask.one	Poistetaanko %1$d kuva kaikilta?
 p_delete_ask.other	Poistetaanko %1$d kuvaa kaikilta?
-p_delete_album_why.one	%1$d kuva häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.
-p_delete_album_why.other	%1$d kuvaa häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.
 p_devices.one	%1$d laite
 p_devices.other	%1$d laitetta
 p_gone_in.one	Poistuu lopullisesti %1$d päivän päästä
@@ -503,3 +498,10 @@ g_c1c100	Päivitä
 g_10814f	Päivitetään. Leporello avautuu sitten uudelleen.
 g_6982fd	Päivitys ei onnistunut
 g_a61ab1	Poista tästä laitteesta
+make_album	Tehdäänkö tästä albumi?
+give_up_why	Muiden kuvat jäävät aikajanalle.
+give_up	Vain albumi
+give_up_own	Albumi ja omat kuvani
+g_099d55	Muiden kuvat jäävät aikajanalle.
+g_704d52	Vain albumi
+g_dec841	Albumi ja omat kuvani

@@ -31,14 +31,15 @@ Info	Informace
 Rename	Přejmenovat
 Take Off This Device	Odebrat z tohoto zařízení
 This frees {0}. The family keeps “{1}”, and you can get it back.	Uvolní se {0}. Rodina si „{1}“ nechá a můžeš ho získat zpět.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} fotka zmizí všem. Správci mohou album 30 dní obnovit.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} fotek zmizí všem. Správci mohou album 30 dní obnovit.
 Delete “{}” for Everybody?	Smazat „{}“ pro všechny?
+Pictures from others stay in the timeline.	Fotky ostatních zůstanou na časové ose.
+Cancel	Zrušit
+Only the Album	Jen album
+Album and My Pictures	Album a moje fotky
 More	Více
 Done	Hotovo
 Name of the Album	Název alba
 Get “{}” Back?	Získat „{}“ zpět?
-Cancel	Zrušit
 Get It	Získat
 %-d %B %Y	%-d. %B %Y
 Still Empty	Zatím prázdné

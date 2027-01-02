@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
@@ -36,7 +36,15 @@
         </activity>
         <provider android:name=".Shared" android:authorities="${applicationId}.shared" android:exported="false" android:grantUriPermissions="true" />
         <receiver android:name=".Installed" android:exported="false" />
-        <service android:name=".Keeper" android:exported="false" android:foregroundServiceType="dataSync" />
+        <receiver android:name=".Started" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <service android:name=".Keeper" android:exported="false" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Peer-to-peer: there is no server that could wake the app, so it has to stay reachable for the family" />
+        </service>
         <service android:name=".Sync" android:permission="android.permission.BIND_JOB_SERVICE" />
     </application>
 </manifest>

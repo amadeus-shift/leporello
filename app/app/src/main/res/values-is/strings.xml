@@ -4,7 +4,6 @@
     <string name="photos">Myndir</string>
     <string name="albums">Albúm</string>
     <string name="family">Fjölskylda</string>
-    <string name="trip">Ferð</string>
     <string name="trip_end">Lok: %1$s</string>
     <string name="open">Opna</string>
     <string name="close">Loka</string>
@@ -91,7 +90,7 @@
     <string name="delete">Eyða</string>
     <string name="delete_why">Þær hverfa hjá öllum í fjölskyldunni.</string>
     <string name="new_album">Nýtt albúm</string>
-    <string name="new_album_what">Ferð eða tilefni</string>
+    <string name="new_album_what">Ferð, veisla eða þema</string>
     <string name="album_name">Heiti albúmsins</string>
     <string name="create_album">Búa til albúm</string>
     <string name="fits_date">Passar við dagsetninguna</string>
@@ -113,6 +112,9 @@
     <string name="done">Lokið</string>
     <string name="more">Meira</string>
     <string name="rename">Endurnefna</string>
+    <string name="give_up_why">Myndir annarra verða áfram á tímalínunni.</string>
+    <string name="give_up">Aðeins albúmið</string>
+    <string name="give_up_own">Albúmið og myndirnar mínar</string>
     <string name="delete_album_ask">Eyða „%1$s“ hjá öllum?</string>
     <string name="export">Flytja út</string>
     <string name="export_what">Til að prenta eða geyma</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Losar %1$s</string>
     <string name="drop_ask">Fjarlægja úr þessum síma?</string>
     <string name="drop_why">Þetta losar %1$s. Fjölskyldan heldur „%2$s“ og þú getur sótt það aftur.</string>
-    <string name="only_admin">Aðeins sem stjórnandi</string>
     <string name="search">Leita</string>
     <string name="search_hint">Albúm, mánuður eða manneskja</string>
     <string name="remove_filter">Fjarlægja síu</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Spyrðu ef það virðist skrýtið.</string>
     <string name="was_removed">%1$s fjarlægði %2$s</string>
     <string name="and">%1$s og %2$s</string>
-    <string name="make_trip">Gera ferð úr þessu?</string>
+    <string name="make_album">Gera albúm úr þessu?</string>
     <string name="head">Yfirstjórnandi</string>
     <string name="takeover">Beðið um yfirtöku</string>
     <string name="take_over">Verða yfirstjórnandi</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Eyða %1$d mynd hjá öllum?</item>
         <item quantity="other">Eyða %1$d myndum hjá öllum?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d mynd hverfur hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.</item>
-        <item quantity="other">%1$d myndir hverfa hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d tæki</item>

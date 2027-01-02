@@ -4,7 +4,6 @@
     <string name="photos">Φωτογραφίες</string>
     <string name="albums">Άλμπουμ</string>
     <string name="family">Οικογένεια</string>
-    <string name="trip">Ταξίδι</string>
     <string name="trip_end">Τέλος: %1$s</string>
     <string name="open">Άνοιγμα</string>
     <string name="close">Κλείσιμο</string>
@@ -91,7 +90,7 @@
     <string name="delete">Διαγραφή</string>
     <string name="delete_why">Εξαφανίζονται για όλους στην οικογένεια.</string>
     <string name="new_album">Νέο άλμπουμ</string>
-    <string name="new_album_what">Ταξίδι ή περίσταση</string>
+    <string name="new_album_what">Ταξίδι, γιορτή ή θέμα</string>
     <string name="album_name">Όνομα άλμπουμ</string>
     <string name="create_album">Δημιουργία άλμπουμ</string>
     <string name="fits_date">Ταιριάζει με την ημερομηνία</string>
@@ -113,6 +112,9 @@
     <string name="done">Τέλος</string>
     <string name="more">Περισσότερα</string>
     <string name="rename">Μετονομασία</string>
+    <string name="give_up_why">Οι φωτογραφίες των άλλων μένουν στο χρονολόγιο.</string>
+    <string name="give_up">Μόνο το άλμπουμ</string>
+    <string name="give_up_own">Το άλμπουμ και τις φωτογραφίες μου</string>
     <string name="delete_album_ask">Διαγραφή του «%1$s» για όλους;</string>
     <string name="export">Εξαγωγή</string>
     <string name="export_what">Για εκτύπωση ή φύλαξη</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Ελευθερώνει %1$s</string>
     <string name="drop_ask">Αφαίρεση από αυτό το τηλέφωνο;</string>
     <string name="drop_why">Ελευθερώνονται %1$s. Η οικογένεια κρατά το «%2$s» και μπορείτε να το επαναφέρετε.</string>
-    <string name="only_admin">Μόνο ως διαχειριστής</string>
     <string name="search">Αναζήτηση</string>
     <string name="search_hint">Άλμπουμ, μήνας ή άτομο</string>
     <string name="remove_filter">Αφαίρεση φίλτρου</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Αν σας φαίνεται παράξενο, ρωτήστε.</string>
     <string name="was_removed">%1$s: αφαίρεση μέλους %2$s</string>
     <string name="and">%1$s και %2$s</string>
-    <string name="make_trip">Να γίνει ταξίδι;</string>
+    <string name="make_album">Να γίνει άλμπουμ;</string>
     <string name="head">Κύριος διαχειριστής</string>
     <string name="takeover">Αίτημα ανάληψης</string>
     <string name="take_over">Ανάληψη κύριου διαχειριστή</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Διαγραφή %1$d εικόνας για όλους;</item>
         <item quantity="other">Διαγραφή %1$d εικόνων για όλους;</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d εικόνα εξαφανίζεται για όλους. Οι διαχειριστές μπορούν να επαναφέρουν το άλμπουμ για 30 ημέρες.</item>
-        <item quantity="other">%1$d εικόνες εξαφανίζονται για όλους. Οι διαχειριστές μπορούν να επαναφέρουν το άλμπουμ για 30 ημέρες.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d συσκευή</item>

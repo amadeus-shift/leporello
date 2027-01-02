@@ -31,14 +31,15 @@ Info	Eolas
 Rename	Athainmnigh
 Take Off This Device	Bain den ghléas seo
 This frees {0}. The family keeps “{1}”, and you can get it back.	Saorfaidh sé seo {0}. Coinníonn an teaghlach “{1}”, agus is féidir leat é a fháil ar ais.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	Imeoidh {} phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	Imeoidh {} pictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
 Delete “{}” for Everybody?	Scrios “{}” do chách?
+Pictures from others stay in the timeline.	Fanann grianghraif daoine eile san amlíne.
+Cancel	Cealaigh
+Only the Album	An t-albam amháin
+Album and My Pictures	An t-albam agus mo ghrianghraif
 More	Tuilleadh
 Done	Déanta
 Name of the Album	Ainm an albaim
 Get “{}” Back?	Faigh “{}” ar ais?
-Cancel	Cealaigh
 Get It	Faigh
 %-d %B %Y	%-d %B %Y
 Still Empty	Folamh fós

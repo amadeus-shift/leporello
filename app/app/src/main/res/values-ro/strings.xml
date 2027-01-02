@@ -4,7 +4,6 @@
     <string name="photos">Fotografii</string>
     <string name="albums">Albume</string>
     <string name="family">Familie</string>
-    <string name="trip">Călătorie</string>
     <string name="trip_end">Sfârșitul: %1$s</string>
     <string name="open">Deschide</string>
     <string name="close">Închide</string>
@@ -91,7 +90,7 @@
     <string name="delete">Șterge</string>
     <string name="delete_why">Dispar pentru toți din familie.</string>
     <string name="new_album">Album nou</string>
-    <string name="new_album_what">Călătorie sau ocazie</string>
+    <string name="new_album_what">Călătorie, sărbătoare sau temă</string>
     <string name="album_name">Numele albumului</string>
     <string name="create_album">Creează album</string>
     <string name="fits_date">Se potrivește cu data</string>
@@ -113,6 +112,9 @@
     <string name="done">Gata</string>
     <string name="more">Mai multe</string>
     <string name="rename">Redenumește</string>
+    <string name="give_up_why">Pozele celorlalți rămân în cronologie.</string>
+    <string name="give_up">Doar albumul</string>
+    <string name="give_up_own">Albumul și pozele mele</string>
     <string name="delete_album_ask">Ștergi „%1$s” pentru toți?</string>
     <string name="export">Exportă</string>
     <string name="export_what">Pentru tipărit sau păstrat</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Eliberează %1$s</string>
     <string name="drop_ask">Scoți de pe acest telefon?</string>
     <string name="drop_why">Se eliberează %1$s. Familia păstrează „%2$s” și îl poți aduce înapoi.</string>
-    <string name="only_admin">Doar ca administrator</string>
     <string name="search">Caută</string>
     <string name="search_hint">Album, lună sau persoană</string>
     <string name="remove_filter">Elimină filtrul</string>
@@ -216,7 +217,7 @@
     <string name="new_device_why">Dacă pare ciudat, întreabă.</string>
     <string name="was_removed">%1$s a eliminat pe %2$s</string>
     <string name="and">%1$s și %2$s</string>
-    <string name="make_trip">Faci din asta o călătorie?</string>
+    <string name="make_album">Faci din asta un album?</string>
     <string name="head">Administrator principal</string>
     <string name="takeover">Preluare cerută</string>
     <string name="take_over">Devino administrator principal</string>
@@ -259,11 +260,6 @@
         <item quantity="one">Ștergi %1$d poză pentru toți?</item>
         <item quantity="few">Ștergi %1$d poze pentru toți?</item>
         <item quantity="other">Ștergi %1$d de poze pentru toți?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d poză dispare pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.</item>
-        <item quantity="few">%1$d poze dispar pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.</item>
-        <item quantity="other">%1$d de poze dispar pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d dispozitiv</item>

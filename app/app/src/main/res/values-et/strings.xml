@@ -4,7 +4,6 @@
     <string name="photos">Fotod</string>
     <string name="albums">Albumid</string>
     <string name="family">Pere</string>
-    <string name="trip">Reis</string>
     <string name="trip_end">Lõpp: %1$s</string>
     <string name="open">Ava</string>
     <string name="close">Sulge</string>
@@ -91,7 +90,7 @@
     <string name="delete">Kustuta</string>
     <string name="delete_why">Need kaovad kogu pere jaoks.</string>
     <string name="new_album">Uus album</string>
-    <string name="new_album_what">Reis või sündmus</string>
+    <string name="new_album_what">Reis, pidu või teema</string>
     <string name="album_name">Albumi nimi</string>
     <string name="create_album">Loo album</string>
     <string name="fits_date">Sobib kuupäevaga</string>
@@ -113,6 +112,9 @@
     <string name="done">Valmis</string>
     <string name="more">Veel</string>
     <string name="rename">Nimeta ümber</string>
+    <string name="give_up_why">Teiste pildid jäävad ajajoonele.</string>
+    <string name="give_up">Ainult album</string>
+    <string name="give_up_own">Album ja minu pildid</string>
     <string name="delete_album_ask">Kas kustutada „%1$s“ kõigi jaoks?</string>
     <string name="export">Ekspordi</string>
     <string name="export_what">Printimiseks või alleshoidmiseks</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Vabastab %1$s</string>
     <string name="drop_ask">Kas eemaldada sellest telefonist?</string>
     <string name="drop_why">See vabastab %1$s. Perele jääb „%2$s“ alles ja saad selle tagasi tuua.</string>
-    <string name="only_admin">Ainult administraatorile</string>
     <string name="search">Otsi</string>
     <string name="search_hint">Album, kuu või inimene</string>
     <string name="remove_filter">Eemalda filter</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Kui see tundub vale, küsi üle.</string>
     <string name="was_removed">%1$s eemaldas: %2$s</string>
     <string name="and">%1$s ja %2$s</string>
-    <string name="make_trip">Kas teha sellest reis?</string>
+    <string name="make_album">Kas teha sellest album?</string>
     <string name="head">Peaadministraator</string>
     <string name="takeover">Ülevõtmist on taotletud</string>
     <string name="take_over">Hakka peaadministraatoriks</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Kas kustutada %1$d pilt kõigi jaoks?</item>
         <item quantity="other">Kas kustutada %1$d pilti kõigi jaoks?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d pilt kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.</item>
-        <item quantity="other">%1$d pilti kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d seade</item>

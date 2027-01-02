@@ -4,7 +4,6 @@
     <string name="photos">Fotoğraflar</string>
     <string name="albums">Albümler</string>
     <string name="family">Aile</string>
-    <string name="trip">Gezi</string>
     <string name="trip_end">%1$s sonu</string>
     <string name="open">Aç</string>
     <string name="close">Kapat</string>
@@ -91,7 +90,7 @@
     <string name="delete">Sil</string>
     <string name="delete_why">Ailedeki herkes için kaybolur.</string>
     <string name="new_album">Yeni albüm</string>
-    <string name="new_album_what">Gezi veya özel gün</string>
+    <string name="new_album_what">Gezi, kutlama veya konu</string>
     <string name="album_name">Albüm adı</string>
     <string name="create_album">Albüm oluştur</string>
     <string name="fits_date">Tarihe uyuyor</string>
@@ -113,6 +112,9 @@
     <string name="done">Bitti</string>
     <string name="more">Diğer</string>
     <string name="rename">Yeniden adlandır</string>
+    <string name="give_up_why">Başkalarının fotoğrafları zaman çizelgesinde kalır.</string>
+    <string name="give_up">Yalnızca albüm</string>
+    <string name="give_up_own">Albüm ve fotoğraflarım</string>
     <string name="delete_album_ask">“%1$s” herkes için silinsin mi?</string>
     <string name="export">Dışa aktar</string>
     <string name="export_what">Yazdırmak veya saklamak için</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s yer açar</string>
     <string name="drop_ask">Bu telefondan kaldırılsın mı?</string>
     <string name="drop_why">%1$s yer açılır. Aile “%2$s” albümünü saklar, geri getirebilirsiniz.</string>
-    <string name="only_admin">Yalnızca yönetici olarak</string>
     <string name="search">Ara</string>
     <string name="search_hint">Albüm, ay veya kişi</string>
     <string name="remove_filter">Filtreyi kaldır</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Size tuhaf geliyorsa sorun.</string>
     <string name="was_removed">%1$s, %2$s kişisini çıkardı</string>
     <string name="and">%1$s ve %2$s</string>
-    <string name="make_trip">Bundan bir gezi yapılsın mı?</string>
+    <string name="make_album">Bundan bir albüm yapılsın mı?</string>
     <string name="head">Baş yönetici</string>
     <string name="takeover">Devralma istendi</string>
     <string name="take_over">Baş yönetici ol</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d resim herkes için silinsin mi?</item>
         <item quantity="other">%1$d resim herkes için silinsin mi?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.</item>
-        <item quantity="other">%1$d resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d cihaz</item>

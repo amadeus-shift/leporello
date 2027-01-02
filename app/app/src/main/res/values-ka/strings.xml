@@ -4,7 +4,6 @@
     <string name="photos">ფოტოები</string>
     <string name="albums">ალბომები</string>
     <string name="family">ოჯახი</string>
-    <string name="trip">მოგზაურობა</string>
     <string name="trip_end">დასასრული: %1$s</string>
     <string name="open">გახსნა</string>
     <string name="close">დახურვა</string>
@@ -91,7 +90,7 @@
     <string name="delete">წაშლა</string>
     <string name="delete_why">ისინი ოჯახის ყველა წევრისთვის გაქრება.</string>
     <string name="new_album">ახალი ალბომი</string>
-    <string name="new_album_what">მოგზაურობა ან შემთხვევა</string>
+    <string name="new_album_what">მოგზაურობა, ზეიმი ან თემა</string>
     <string name="album_name">ალბომის სახელი</string>
     <string name="create_album">ალბომის შექმნა</string>
     <string name="fits_date">თარიღს ემთხვევა</string>
@@ -113,6 +112,9 @@
     <string name="done">მზადაა</string>
     <string name="more">მეტი</string>
     <string name="rename">სახელის შეცვლა</string>
+    <string name="give_up_why">სხვების ფოტოები ქრონოლოგიაში რჩება.</string>
+    <string name="give_up">მხოლოდ ალბომი</string>
+    <string name="give_up_own">ალბომი და ჩემი ფოტოები</string>
     <string name="delete_album_ask">წავშალოთ „%1$s“ ყველასთვის?</string>
     <string name="export">ექსპორტი</string>
     <string name="export_what">დასაბეჭდად ან შესანახად</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">გაათავისუფლებს %1$s-ს</string>
     <string name="drop_ask">მოვხსნათ ამ ტელეფონიდან?</string>
     <string name="drop_why">გათავისუფლდება %1$s. „%2$s“ ოჯახში დარჩება და შეგიძლია დაიბრუნო.</string>
-    <string name="only_admin">მხოლოდ ადმინისთვის</string>
     <string name="search">ძიება</string>
     <string name="search_hint">ალბომი, თვე ან ადამიანი</string>
     <string name="remove_filter">ფილტრის მოხსნა</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">თუ უცნაურად გეჩვენება, ჰკითხე.</string>
     <string name="was_removed">%1$s-მა ამოშალა %2$s</string>
     <string name="and">%1$s და %2$s</string>
-    <string name="make_trip">გავაკეთოთ მოგზაურობა?</string>
+    <string name="make_album">გავაკეთოთ ალბომი?</string>
     <string name="head">მთავარი ადმინი</string>
     <string name="takeover">მოთხოვნილია გადაბარება</string>
     <string name="take_over">მთავარ ადმინად გახდომა</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">წავშალოთ %1$d სურათი ყველასთვის?</item>
         <item quantity="other">წავშალოთ %1$d სურათი ყველასთვის?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d სურათი ყველასთვის გაქრება. ადმინებს 30 დღის განმავლობაში შეუძლიათ ალბომის დაბრუნება.</item>
-        <item quantity="other">%1$d სურათი ყველასთვის გაქრება. ადმინებს 30 დღის განმავლობაში შეუძლიათ ალბომის დაბრუნება.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d მოწყობილობა</item>

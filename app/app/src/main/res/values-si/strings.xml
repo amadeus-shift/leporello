@@ -4,7 +4,6 @@
     <string name="photos">ඡායාරූප</string>
     <string name="albums">ඇල්බම</string>
     <string name="family">පවුල</string>
-    <string name="trip">චාරිකාව</string>
     <string name="trip_end">%1$s අවසානය</string>
     <string name="open">විවෘත කරන්න</string>
     <string name="close">වසන්න</string>
@@ -91,7 +90,7 @@
     <string name="delete">මකන්න</string>
     <string name="delete_why">ඒවා පවුලේ සැමටම නැති වී යයි.</string>
     <string name="new_album">නව ඇල්බමය</string>
-    <string name="new_album_what">චාරිකාවක් හෝ අවස්ථාවක්</string>
+    <string name="new_album_what">චාරිකාවක්, උත්සවයක් හෝ තේමාවක්</string>
     <string name="album_name">ඇල්බමයේ නම</string>
     <string name="create_album">ඇල්බමය සාදන්න</string>
     <string name="fits_date">දිනයට ගැළපේ</string>
@@ -113,6 +112,9 @@
     <string name="done">නිමයි</string>
     <string name="more">තවත්</string>
     <string name="rename">නම වෙනස් කරන්න</string>
+    <string name="give_up_why">අන් අයගේ ඡායාරූප කාලරේඛාවේ පවතී.</string>
+    <string name="give_up">ඇල්බමය පමණි</string>
+    <string name="give_up_own">ඇල්බමය සහ මගේ ඡායාරූප</string>
     <string name="delete_album_ask">“%1$s” සැමටම මකන්නද?</string>
     <string name="export">නිර්යාත කරන්න</string>
     <string name="export_what">මුද්‍රණයට හෝ තබා ගැනීමට</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s නිදහස් වේ</string>
     <string name="drop_ask">මේ දුරකථනයෙන් ඉවත් කරන්නද?</string>
     <string name="drop_why">මෙයින් %1$s නිදහස් වේ. පවුල “%2$s” තබා ගන්නා අතර, ඔබට එය ආපසු ගත හැක.</string>
-    <string name="only_admin">පරිපාලක ලෙස පමණි</string>
     <string name="search">සොයන්න</string>
     <string name="search_hint">ඇල්බමය, මාසය හෝ පුද්ගලයා</string>
     <string name="remove_filter">පෙරහන ඉවත් කරන්න</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">එය වැරදියි නම් අසන්න.</string>
     <string name="was_removed">%1$s විසින් %2$s ඉවත් කළා</string>
     <string name="and">%1$s සහ %2$s</string>
-    <string name="make_trip">මෙය චාරිකාවක් කරන්නද?</string>
+    <string name="make_album">මෙය ඇල්බමයක් කරන්නද?</string>
     <string name="head">ප්‍රධාන පරිපාලක</string>
     <string name="takeover">භාර ගැනීමේ ඉල්ලීමක්</string>
     <string name="take_over">ප්‍රධාන පරිපාලක වන්න</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">පින්තූර %1$dක් සැමටම මකන්නද?</item>
         <item quantity="other">පින්තූර %1$dක් සැමටම මකන්නද?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">පින්තූර %1$dක් සැමටම නැති වී යයි. පරිපාලකයන්ට දින 30ක් යනතුරු ඇල්බමය ආපසු ගත හැක.</item>
-        <item quantity="other">පින්තූර %1$dක් සැමටම නැති වී යයි. පරිපාලකයන්ට දින 30ක් යනතුරු ඇල්බමය ආපසු ගත හැක.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">උපාංග %1$d</item>

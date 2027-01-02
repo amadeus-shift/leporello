@@ -1,7 +1,6 @@
 photos	Fotografije
 albums	Albumi
 family	Družina
-trip	Izlet
 trip_end	Konec: %1$s
 open	Odpri
 close	Zapri
@@ -88,7 +87,7 @@ share	Deli
 delete	Izbriši
 delete_why	Izginejo vsem v družini.
 new_album	Nov album
-new_album_what	Izlet ali priložnost
+new_album_what	Izlet, praznovanje ali tema
 album_name	Ime albuma
 create_album	Ustvari album
 fits_date	Ustreza datumu
@@ -117,7 +116,6 @@ drop	Odstrani s tega telefona
 drop_what	Sprosti %1$s
 drop_ask	Odstranim s tega telefona?
 drop_why	To sprosti %1$s. Družina obdrži »%2$s« in lahko ga dobiš nazaj.
-only_admin	Samo kot skrbnik
 search	Išči
 search_hint	Album, mesec ali oseba
 remove_filter	Odstrani filter
@@ -209,7 +207,6 @@ new_device	%1$s ima novo napravo
 new_device_why	Če se ti zdi narobe, vprašaj.
 was_removed	%1$s odstranjuje: %2$s
 and	%1$s in %2$s
-make_trip	Naj bo to izlet?
 head	Glavni skrbnik
 takeover	Zahtevan prevzem
 take_over	Postani glavni skrbnik
@@ -247,10 +244,6 @@ p_delete_ask.one	Izbrišem %1$d sliko za vse?
 p_delete_ask.two	Izbrišem %1$d sliki za vse?
 p_delete_ask.few	Izbrišem %1$d slike za vse?
 p_delete_ask.other	Izbrišem %1$d slik za vse?
-p_delete_album_why.one	%1$d slika izgine vsem. Skrbniki lahko album obnovijo še 30 dni.
-p_delete_album_why.two	%1$d sliki izgineta vsem. Skrbniki lahko album obnovijo še 30 dni.
-p_delete_album_why.few	%1$d slike izginejo vsem. Skrbniki lahko album obnovijo še 30 dni.
-p_delete_album_why.other	%1$d slik izgine vsem. Skrbniki lahko album obnovijo še 30 dni.
 p_devices.one	%1$d naprava
 p_devices.two	%1$d napravi
 p_devices.few	%1$d naprave
@@ -547,3 +540,10 @@ g_c1c100	Posodobi
 g_10814f	Posodabljanje. Leporello se nato znova odpre.
 g_6982fd	Posodobitev ni uspela
 g_a61ab1	Odstrani s te naprave
+make_album	Naj bo to album?
+give_up_why	Slike drugih ostanejo na časovnici.
+give_up	Samo album
+give_up_own	Album in moje slike
+g_099d55	Slike drugih ostanejo na časovnici.
+g_704d52	Samo album
+g_dec841	Album in moje slike

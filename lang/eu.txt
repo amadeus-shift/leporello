@@ -1,7 +1,6 @@
 photos	Argazkiak
 albums	Albumak
 family	Familia
-trip	Bidaia
 trip_end	Amaiera: %1$s
 open	Ireki
 close	Itxi
@@ -88,7 +87,7 @@ share	Partekatu
 delete	Ezabatu
 delete_why	Familiako guztientzat desagertuko dira.
 new_album	Album berria
-new_album_what	Bidaia edo ospakizuna
+new_album_what	Bidaia, festa edo gaia
 album_name	Albumaren izena
 create_album	Sortu albuma
 fits_date	Datarekin bat dator
@@ -117,7 +116,6 @@ drop	Kendu telefono honetatik
 drop_what	%1$s askatzen ditu
 drop_ask	Telefono honetatik kendu?
 drop_why	Horrek %1$s askatuko ditu. Familiak “%2$s” gordeko du, eta berreskuratu ahal izango duzu.
-only_admin	Administratzaile gisa soilik
 search	Bilatu
 search_hint	Albuma, hilabetea edo pertsona
 remove_filter	Kendu iragazkia
@@ -207,7 +205,6 @@ new_device	%1$s erabiltzaileak gailu berri bat du
 new_device_why	Arraroa iruditzen bazaizu, galdetu.
 was_removed	%1$s erabiltzaileak %2$s kendu du
 and	%1$s eta %2$s
-make_trip	Bidaia bihurtu?
 head	Administratzaile nagusia
 takeover	Kargu-hartzea eskatuta
 take_over	Izan administratzaile nagusi
@@ -233,8 +230,6 @@ p_add.one	Gehitu irudi %1$d
 p_add.other	Gehitu %1$d irudi
 p_delete_ask.one	Irudi %1$d guztientzat ezabatu?
 p_delete_ask.other	%1$d irudi guztientzat ezabatu?
-p_delete_album_why.one	Irudi %1$d desagertuko da guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.
-p_delete_album_why.other	%1$d irudi desagertuko dira guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.
 p_devices.one	Gailu %1$d
 p_devices.other	%1$d gailu
 p_gone_in.one	Betiko desagertuko da %1$d egunean
@@ -503,3 +498,10 @@ g_c1c100	Eguneratu
 g_10814f	Eguneratzen. Gero Leporello berriro irekiko da.
 g_6982fd	Eguneratzeak huts egin du
 g_a61ab1	Kendu gailu honetatik
+make_album	Album bihurtu?
+give_up_why	Besteen argazkiak denbora-lerroan geratzen dira.
+give_up	Albuma soilik
+give_up_own	Albuma eta nire argazkiak
+g_099d55	Besteen argazkiak denbora-lerroan geratzen dira.
+g_704d52	Albuma soilik
+g_dec841	Albuma eta nire argazkiak

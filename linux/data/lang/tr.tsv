@@ -31,14 +31,15 @@ Info	Bilgi
 Rename	Yeniden adlandır
 Take Off This Device	Bu cihazdan kaldır
 This frees {0}. The family keeps “{1}”, and you can get it back.	{0} yer açılır. Aile “{1}” albümünü saklar, geri getirebilirsiniz.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.
 Delete “{}” for Everybody?	“{}” herkes için silinsin mi?
+Pictures from others stay in the timeline.	Başkalarının fotoğrafları zaman çizelgesinde kalır.
+Cancel	İptal
+Only the Album	Yalnızca albüm
+Album and My Pictures	Albüm ve fotoğraflarım
 More	Diğer
 Done	Bitti
 Name of the Album	Albüm adı
 Get “{}” Back?	“{}” geri getirilsin mi?
-Cancel	İptal
 Get It	Geri getir
 %-d %B %Y	%-d %B %Y
 Still Empty	Henüz boş

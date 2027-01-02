@@ -4,7 +4,6 @@
     <string name="photos">ຮູບຖ່າຍ</string>
     <string name="albums">ອະລະບໍ້າ</string>
     <string name="family">ຄອບຄົວ</string>
-    <string name="trip">ການທ່ຽວ</string>
     <string name="trip_end">ຈົບ %1$s</string>
     <string name="open">ເປີດ</string>
     <string name="close">ປິດ</string>
@@ -91,7 +90,7 @@
     <string name="delete">ລຶບ</string>
     <string name="delete_why">ມັນຈະຫາຍໄປຈາກທຸກຄົນໃນຄອບຄົວ.</string>
     <string name="new_album">ອະລະບໍ້າໃໝ່</string>
-    <string name="new_album_what">ການທ່ຽວ ຫຼື ງານ</string>
+    <string name="new_album_what">ການທ່ຽວ, ງານ ຫຼື ຫົວຂໍ້</string>
     <string name="album_name">ຊື່ອະລະບໍ້າ</string>
     <string name="create_album">ສ້າງອະລະບໍ້າ</string>
     <string name="fits_date">ກົງກັບວັນທີ</string>
@@ -113,6 +112,9 @@
     <string name="done">ແລ້ວໆ</string>
     <string name="more">ເພີ່ມເຕີມ</string>
     <string name="rename">ປ່ຽນຊື່</string>
+    <string name="give_up_why">ຮູບຂອງຄົນອື່ນຍັງຢູ່ໃນໄທມ໌ລາຍ.</string>
+    <string name="give_up">ອະລະບໍ້າເທົ່ານັ້ນ</string>
+    <string name="give_up_own">ອະລະບໍ້າ ແລະ ຮູບຂອງຂ້ອຍ</string>
     <string name="delete_album_ask">ລຶບ “%1$s” ໃຫ້ທຸກຄົນບໍ?</string>
     <string name="export">ສົ່ງອອກ</string>
     <string name="export_what">ເພື່ອພິມ ຫຼື ເກັບໄວ້</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">ໄດ້ພື້ນທີ່ຄືນ %1$s</string>
     <string name="drop_ask">ເອົາອອກຈາກໂທລະສັບນີ້ບໍ?</string>
     <string name="drop_why">ຈະໄດ້ພື້ນທີ່ຄືນ %1$s. ຄອບຄົວຍັງເກັບ “%2$s” ໄວ້ ແລະ ເຈົ້າເອົາກັບມາໄດ້.</string>
-    <string name="only_admin">ສະເພາະແອດມິນ</string>
     <string name="search">ຊອກຫາ</string>
     <string name="search_hint">ອະລະບໍ້າ, ເດືອນ ຫຼື ຄົນ</string>
     <string name="remove_filter">ເອົາຕົວກອງອອກ</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">ຖ້າເບິ່ງຄືຜິດປົກກະຕິ ໃຫ້ຖາມເບິ່ງ.</string>
     <string name="was_removed">%1$s ໄດ້ເອົາ %2$s ອອກ</string>
     <string name="and">%1$s ແລະ %2$s</string>
-    <string name="make_trip">ເຮັດເປັນການທ່ຽວບໍ?</string>
+    <string name="make_album">ເຮັດເປັນອະລະບໍ້າບໍ?</string>
     <string name="head">ຫົວໜ້າແອດມິນ</string>
     <string name="takeover">ມີຄຳຂໍຮັບຕຳແໜ່ງ</string>
     <string name="take_over">ເປັນຫົວໜ້າແອດມິນ</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">ລຶບ %1$d ຮູບໃຫ້ທຸກຄົນບໍ?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">%1$d ຮູບຈະຫາຍໄປຈາກທຸກຄົນ. ແອດມິນເອົາອະລະບໍ້າກັບມາໄດ້ພາຍໃນ 30 ມື້.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">%1$d ອຸປະກອນ</item>

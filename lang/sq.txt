@@ -1,7 +1,6 @@
 photos	Fotot
 albums	Albumet
 family	Familja
-trip	Udhëtim
 trip_end	Fundi i %1$s
 open	Hap
 close	Mbyll
@@ -88,7 +87,7 @@ share	Ndaj
 delete	Fshi
 delete_why	Zhduken për të gjithë në familje.
 new_album	Album i ri
-new_album_what	Udhëtim ose rast
+new_album_what	Udhëtim, festë ose temë
 album_name	Emri i albumit
 create_album	Krijo album
 fits_date	Përputhet me datën
@@ -117,7 +116,6 @@ drop	Hiqe nga telefoni
 drop_what	Liron %1$s
 drop_ask	Të hiqet nga ky telefon?
 drop_why	Lirohen %1$s. Familja e mban «%2$s» dhe mund ta rikthesh.
-only_admin	Vetëm si administrator
 search	Kërko
 search_hint	Album, muaj ose person
 remove_filter	Hiq filtrin
@@ -207,7 +205,6 @@ new_device	%1$s ka një pajisje të re
 new_device_why	Nëse të duket e çuditshme, pyet.
 was_removed	%1$s e hoqi %2$s
 and	%1$s dhe %2$s
-make_trip	Të bëhet udhëtim?
 head	Administratori kryesor
 takeover	U kërkua marrja e rolit
 take_over	Bëhu administrator kryesor
@@ -233,8 +230,6 @@ p_add.one	Shto %1$d foto
 p_add.other	Shto %1$d foto
 p_delete_ask.one	Të fshihet %1$d foto për të gjithë?
 p_delete_ask.other	Të fshihen %1$d foto për të gjithë?
-p_delete_album_why.one	%1$d foto zhduket për të gjithë. Administratorët mund ta rikthejnë albumin për 30 ditë.
-p_delete_album_why.other	%1$d foto zhduken për të gjithë. Administratorët mund ta rikthejnë albumin për 30 ditë.
 p_devices.one	%1$d pajisje
 p_devices.other	%1$d pajisje
 p_gone_in.one	Zhduket përgjithmonë pas %1$d dite
@@ -503,3 +498,10 @@ g_c1c100	Përditëso
 g_10814f	Po përditësohet. Pastaj Leporello hapet sërish.
 g_6982fd	Përditësimi nuk funksionoi
 g_a61ab1	Hiqe nga kjo pajisje
+make_album	Të bëhet album?
+give_up_why	Fotot e të tjerëve mbeten në kronologji.
+give_up	Vetëm albumin
+give_up_own	Albumin dhe fotot e mia
+g_099d55	Fotot e të tjerëve mbeten në kronologji.
+g_704d52	Vetëm albumin
+g_dec841	Albumin dhe fotot e mia

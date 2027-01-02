@@ -5,7 +5,7 @@ use crate::people::sure;
 use crate::tr;
 use crate::window::Shown;
 use adw::prelude::*;
-use family_album_node::{AlbumView, PictureView, RoleView, View, Whereabouts};
+use family_album_node::{AlbumView, PictureView, View, Whereabouts};
 use gtk::{gio, glib};
 use std::rc::Rc;
 
@@ -170,8 +170,8 @@ pub fn info(shown: &Rc<Shown>, picture: &PictureView) {
 /// What can be done with the album that is open. `page` carries its name.
 pub fn album_menu(shown: &Rc<Shown>, album: i64, page: &adw::NavigationPage) -> Option<gtk::MenuButton> {
     let view = shown.view.borrow().clone()?;
-    let real = view.albums.iter().find(|a| a.id == album)?.year.is_none();
-    let admin = view.people.iter().any(|p| p.id == view.me && !matches!(p.role, RoleView::Member));
+    let open = view.albums.iter().find(|a| a.id == album)?;
+    let (real, may_delete) = (open.year.is_none(), open.may_delete);
     let (menu, actions) = (gio::Menu::new(), gio::SimpleActionGroup::new());
     let add = |label: String, key: &str, act: fn(Rc<Shown>, i64, adw::NavigationPage)| {
         menu.append(Some(&label), Some(&format!("album.{key}")));
@@ -201,17 +201,20 @@ pub fn album_menu(shown: &Rc<Shown>, album: i64, page: &adw::NavigationPage) -> 
             });
         });
     }
-    if real && admin {
+    if may_delete {
         add(asks(tr("Für alle löschen", "Delete for Everybody")), "delete", |shown, album, page| {
             glib::spawn_future_local(async move {
-                let Some(view) = shown.view.borrow().clone() else { return };
-                let count = crate::gallery::pictures(&view, Some(album)).len();
-                let why = many(
-                    || tr("{} Bild verschwindet bei allen. Admins können das Album 30 Tage lang zurückholen.", "{} picture disappears for everyone. Admins can bring the album back for 30 days."),
-                    || tr("{} Bilder verschwinden bei allen. Admins können das Album 30 Tage lang zurückholen.", "{} pictures disappear for everyone. Admins can bring the album back for 30 days."), count,
-                );
-                if sure(&shown, &tr("«{}» für alle löschen?", "Delete “{}” for Everybody?").replace("{}", &page.title()), &why, &tr("Für alle löschen", "Delete for Everybody")).await
-                    && shown.tell(shown.core.run(move |a| a.delete_album(album)).await).is_some() {
+                let own = shown.view.borrow().as_ref().and_then(|v| v.albums.iter().find(|a| a.id == album).map(|a| a.own)).unwrap_or(0);
+                let title = tr("«{}» für alle löschen?", "Delete “{}” for Everybody?").replace("{}", &page.title());
+                let dialog = adw::AlertDialog::new(Some(&title), Some(&tr("Die Bilder der anderen bleiben in der Zeitleiste.", "Pictures from others stay in the timeline.")));
+                dialog.add_responses(&[("no", &tr("Abbrechen", "Cancel")), ("album", &tr("Nur das Album", "Only the Album"))]);
+                dialog.set_response_appearance("album", adw::ResponseAppearance::Destructive);
+                if own > 0 {
+                    dialog.add_response("own", &tr("Album und meine Bilder", "Album and My Pictures"));
+                    dialog.set_response_appearance("own", adw::ResponseAppearance::Destructive);
+                }
+                let choice = dialog.choose_future(Some(&shown.window)).await;
+                if choice != "no" && choice != "close" && shown.tell(shown.core.run(move |a| a.delete_album(album, choice == "own")).await).is_some() {
                     shown.pages.pop_to_tag("main");
                 }
                 shown.refresh().await;

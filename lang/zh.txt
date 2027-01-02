@@ -1,7 +1,6 @@
 photos	照片
 albums	相册
 family	家庭
-trip	旅行
 trip_end	%1$s结束
 open	展开
 close	收起
@@ -88,7 +87,7 @@ share	分享
 delete	删除
 delete_why	全家人那里都会消失。
 new_album	新建相册
-new_album_what	旅行或活动
+new_album_what	旅行、庆祝或主题
 album_name	相册名称
 create_album	创建相册
 fits_date	日期相符
@@ -117,7 +116,6 @@ drop	从本机移除
 drop_what	释放%1$s
 drop_ask	从本机移除？
 drop_why	将释放%1$s。家庭仍保留“%2$s”，你可以随时取回。
-only_admin	仅限管理员
 search	搜索
 search_hint	相册、月份或人物
 remove_filter	移除筛选条件
@@ -206,7 +204,6 @@ new_device	%1$s有一台新设备
 new_device_why	如果觉得不对，请问一下本人。
 was_removed	%1$s移除了%2$s
 and	%1$s和%2$s
-make_trip	要把它们整理成一次旅行吗？
 head	主管理员
 takeover	有人申请接任
 take_over	成为主管理员
@@ -226,7 +223,6 @@ p_away.other	%1$d天未见
 p_move.other	移动%1$d张照片
 p_add.other	添加%1$d张照片
 p_delete_ask.other	为所有人删除%1$d张照片？
-p_delete_album_why.other	%1$d张照片将在所有人那里消失。管理员可以在30天内恢复相册。
 p_devices.other	%1$d台设备
 p_gone_in.other	%1$d天后永久删除
 p_pages.other	%1$d页 · A4 · 按日期排列
@@ -481,3 +477,10 @@ g_c1c100	更新
 g_10814f	正在更新。之后 Leporello 会重新打开。
 g_6982fd	更新失败
 g_a61ab1	从此设备移除
+make_album	要把它们整理成一个相册吗？
+give_up_why	其他人的照片会保留在时间线中。
+give_up	仅相册
+give_up_own	相册和我的照片
+g_099d55	其他人的照片会保留在时间线中。
+g_704d52	仅相册
+g_dec841	相册和我的照片

@@ -4,7 +4,6 @@
     <string name="photos">Fotot</string>
     <string name="albums">Albumet</string>
     <string name="family">Familja</string>
-    <string name="trip">Udhëtim</string>
     <string name="trip_end">Fundi i %1$s</string>
     <string name="open">Hap</string>
     <string name="close">Mbyll</string>
@@ -91,7 +90,7 @@
     <string name="delete">Fshi</string>
     <string name="delete_why">Zhduken për të gjithë në familje.</string>
     <string name="new_album">Album i ri</string>
-    <string name="new_album_what">Udhëtim ose rast</string>
+    <string name="new_album_what">Udhëtim, festë ose temë</string>
     <string name="album_name">Emri i albumit</string>
     <string name="create_album">Krijo album</string>
     <string name="fits_date">Përputhet me datën</string>
@@ -113,6 +112,9 @@
     <string name="done">U krye</string>
     <string name="more">Më shumë</string>
     <string name="rename">Riemërto</string>
+    <string name="give_up_why">Fotot e të tjerëve mbeten në kronologji.</string>
+    <string name="give_up">Vetëm albumin</string>
+    <string name="give_up_own">Albumin dhe fotot e mia</string>
     <string name="delete_album_ask">Të fshihet «%1$s» për të gjithë?</string>
     <string name="export">Eksporto</string>
     <string name="export_what">Për ta printuar ose ruajtur</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Liron %1$s</string>
     <string name="drop_ask">Të hiqet nga ky telefon?</string>
     <string name="drop_why">Lirohen %1$s. Familja e mban «%2$s» dhe mund ta rikthesh.</string>
-    <string name="only_admin">Vetëm si administrator</string>
     <string name="search">Kërko</string>
     <string name="search_hint">Album, muaj ose person</string>
     <string name="remove_filter">Hiq filtrin</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Nëse të duket e çuditshme, pyet.</string>
     <string name="was_removed">%1$s e hoqi %2$s</string>
     <string name="and">%1$s dhe %2$s</string>
-    <string name="make_trip">Të bëhet udhëtim?</string>
+    <string name="make_album">Të bëhet album?</string>
     <string name="head">Administratori kryesor</string>
     <string name="takeover">U kërkua marrja e rolit</string>
     <string name="take_over">Bëhu administrator kryesor</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Të fshihet %1$d foto për të gjithë?</item>
         <item quantity="other">Të fshihen %1$d foto për të gjithë?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d foto zhduket për të gjithë. Administratorët mund ta rikthejnë albumin për 30 ditë.</item>
-        <item quantity="other">%1$d foto zhduken për të gjithë. Administratorët mund ta rikthejnë albumin për 30 ditë.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d pajisje</item>

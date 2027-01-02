@@ -1,7 +1,6 @@
 photos	ፎቶዎች
 albums	አልበሞች
 family	ቤተሰብ
-trip	ጉዞ
 trip_end	የ%1$s መጨረሻ
 open	ክፈት
 close	ዝጋ
@@ -88,7 +87,7 @@ share	አጋራ
 delete	ሰርዝ
 delete_why	በቤተሰቡ ውስጥ ላሉ ሁሉ ይጠፋሉ።
 new_album	አዲስ አልበም
-new_album_what	ጉዞ ወይም ዝግጅት
+new_album_what	ጉዞ፣ በዓል ወይም ርዕስ
 album_name	የአልበሙ ስም
 create_album	አልበም ፍጠር
 fits_date	ከቀኑ ጋር ይስማማል
@@ -117,7 +116,6 @@ drop	ከዚህ ስልክ አንሳ
 drop_what	%1$s ነጻ ያደርጋል
 drop_ask	ከዚህ ስልክ ይነሳ?
 drop_why	ይህ %1$s ነጻ ያደርጋል። ቤተሰቡ “%2$s” ን ይይዛል፣ መልሰው ማምጣትም ይችላሉ።
-only_admin	እንደ አስተዳዳሪ ብቻ
 search	ፈልግ
 search_hint	አልበም፣ ወር ወይም ሰው
 remove_filter	ማጣሪያ አስወግድ
@@ -207,7 +205,6 @@ new_device	%1$s አዲስ መሣሪያ አለው
 new_device_why	ይህ ስህተት ከመሰለ ይጠይቁ።
 was_removed	%1$s %2$s ን አስወግዷል
 and	%1$s እና %2$s
-make_trip	ከዚህ ጉዞ እንፍጠር?
 head	ዋና አስተዳዳሪ
 takeover	ኃላፊነት ለመረከብ ተጠይቋል
 take_over	ዋና አስተዳዳሪ ሁን
@@ -233,8 +230,6 @@ p_add.one	%1$d ሥዕል ጨምር
 p_add.other	%1$d ሥዕሎች ጨምር
 p_delete_ask.one	%1$d ሥዕል ለሁሉም ይሰረዝ?
 p_delete_ask.other	%1$d ሥዕሎች ለሁሉም ይሰረዙ?
-p_delete_album_why.one	%1$d ሥዕል ለሁሉም ይጠፋል። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።
-p_delete_album_why.other	%1$d ሥዕሎች ለሁሉም ይጠፋሉ። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።
 p_devices.one	%1$d መሣሪያ
 p_devices.other	%1$d መሣሪያዎች
 p_gone_in.one	በ%1$d ቀን ውስጥ እስከ መጨረሻው ይጠፋል
@@ -503,3 +498,10 @@ g_c1c100	አዘምን
 g_10814f	በማዘመን ላይ። ከዚያ Leporello እንደገና ይከፈታል።
 g_6982fd	ማዘመኑ አልተሳካም
 g_a61ab1	ከዚህ መሣሪያ አንሳ
+make_album	ከዚህ አልበም እንፍጠር?
+give_up_why	የሌሎች ፎቶዎች በጊዜ መስመሩ ላይ ይቆያሉ።
+give_up	አልበሙን ብቻ
+give_up_own	አልበሙን እና የእኔን ፎቶዎች
+g_099d55	የሌሎች ፎቶዎች በጊዜ መስመሩ ላይ ይቆያሉ።
+g_704d52	አልበሙን ብቻ
+g_dec841	አልበሙን እና የእኔን ፎቶዎች

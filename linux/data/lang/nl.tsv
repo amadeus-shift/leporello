@@ -31,14 +31,15 @@ Info	Info
 Rename	Naam wijzigen
 Take Off This Device	Van dit apparaat halen
 This frees {0}. The family keeps “{1}”, and you can get it back.	Dit maakt {0} vrij. De familie houdt ‘{1}’ en je kunt het weer terughalen.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} foto verdwijnt voor iedereen. Beheerders kunnen het album nog 30 dagen terughalen.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} foto’s verdwijnen voor iedereen. Beheerders kunnen het album nog 30 dagen terughalen.
 Delete “{}” for Everybody?	‘{}’ voor iedereen verwijderen?
+Pictures from others stay in the timeline.	Foto’s van anderen blijven in de tijdlijn.
+Cancel	Annuleren
+Only the Album	Alleen het album
+Album and My Pictures	Album en mijn foto’s
 More	Meer
 Done	Klaar
 Name of the Album	Naam van het album
 Get “{}” Back?	‘{}’ terughalen?
-Cancel	Annuleren
 Get It	Terughalen
 %-d %B %Y	%-d %B %Y
 Still Empty	Nog leeg

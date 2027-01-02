@@ -1,7 +1,6 @@
 photos	照片
 albums	相簿
 family	家庭
-trip	旅行
 trip_end	%1$s結束
 open	展開
 close	收合
@@ -88,7 +87,7 @@ share	分享
 delete	刪除
 delete_why	全家人那裡都會消失。
 new_album	新增相簿
-new_album_what	旅行或活動
+new_album_what	旅行、慶祝或主題
 album_name	相簿名稱
 create_album	建立相簿
 fits_date	日期相符
@@ -117,7 +116,6 @@ drop	從這支手機移除
 drop_what	釋出%1$s
 drop_ask	要從這支手機移除嗎？
 drop_why	將釋出%1$s。家庭仍保留「%2$s」，你可以隨時取回。
-only_admin	僅限管理員
 search	搜尋
 search_hint	相簿、月份或人物
 remove_filter	移除篩選條件
@@ -206,7 +204,6 @@ new_device	%1$s有一部新裝置
 new_device_why	如果覺得不對勁，請問一下本人。
 was_removed	%1$s移除了%2$s
 and	%1$s和%2$s
-make_trip	要把它們整理成一趟旅行嗎？
 head	主要管理員
 takeover	有人要求接任
 take_over	成為主要管理員
@@ -226,7 +223,6 @@ p_away.other	%1$d天沒出現
 p_move.other	移動%1$d張照片
 p_add.other	新增%1$d張照片
 p_delete_ask.other	要為所有人刪除%1$d張照片嗎？
-p_delete_album_why.other	%1$d張照片會在所有人那裡消失。管理員可在30天內還原相簿。
 p_devices.other	%1$d部裝置
 p_gone_in.other	%1$d天後永久刪除
 p_pages.other	%1$d頁 · A4 · 依日期排列
@@ -481,3 +477,10 @@ g_c1c100	更新
 g_10814f	正在更新。之後 Leporello 會重新開啟。
 g_6982fd	更新失敗
 g_a61ab1	從這部裝置移除
+make_album	要把它們整理成一本相簿嗎？
+give_up_why	其他人的照片會留在時間軸。
+give_up	僅相簿
+give_up_own	相簿和我的照片
+g_099d55	其他人的照片會留在時間軸。
+g_704d52	僅相簿
+g_dec841	相簿和我的照片

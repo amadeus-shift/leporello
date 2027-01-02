@@ -1,7 +1,6 @@
 photos	Mga larawan
 albums	Mga album
 family	Pamilya
-trip	Biyahe
 trip_end	Katapusan ng %1$s
 open	Buksan
 close	Isara
@@ -88,7 +87,7 @@ share	Ibahagi
 delete	I-delete
 delete_why	Mawawala ang mga ito para sa lahat sa pamilya.
 new_album	Bagong album
-new_album_what	Biyahe o okasyon
+new_album_what	Biyahe, pagdiriwang o tema
 album_name	Pangalan ng album
 create_album	Gumawa ng album
 fits_date	Tugma sa petsa
@@ -117,7 +116,6 @@ drop	Alisin sa teleponong ito
 drop_what	Magbabakante ng %1$s
 drop_ask	Alisin sa teleponong ito?
 drop_why	Magbabakante ito ng %1$s. Nasa pamilya pa rin ang “%2$s”, at puwede mo itong kunin ulit.
-only_admin	Admin lang
 search	Maghanap
 search_hint	Album, buwan o tao
 remove_filter	Alisin ang filter
@@ -207,7 +205,6 @@ new_device	May bagong device si %1$s
 new_device_why	Kung parang mali, magtanong.
 was_removed	Inalis ni %1$s si %2$s
 and	%1$s at %2$s
-make_trip	Gawing biyahe?
 head	Punong admin
 takeover	May humihiling na pumalit
 take_over	Maging punong admin
@@ -233,8 +230,6 @@ p_add.one	Idagdag ang %1$d larawan
 p_add.other	Idagdag ang %1$d larawan
 p_delete_ask.one	I-delete ang %1$d larawan para sa lahat?
 p_delete_ask.other	I-delete ang %1$d larawan para sa lahat?
-p_delete_album_why.one	%1$d larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.
-p_delete_album_why.other	%1$d larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.
 p_devices.one	%1$d device
 p_devices.other	%1$d device
 p_gone_in.one	Tuluyang mawawala sa loob ng %1$d araw
@@ -503,3 +498,10 @@ g_c1c100	I-update
 g_10814f	Ina-update. Magbubukas muli ang Leporello pagkatapos.
 g_6982fd	Hindi gumana ang update
 g_a61ab1	Alisin sa device na ito
+make_album	Gawing album?
+give_up_why	Mananatili sa timeline ang mga larawan ng iba.
+give_up	Ang album lang
+give_up_own	Album at mga larawan ko
+g_099d55	Mananatili sa timeline ang mga larawan ng iba.
+g_704d52	Ang album lang
+g_dec841	Album at mga larawan ko

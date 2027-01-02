@@ -83,7 +83,7 @@ private sealed interface Purpose {
 }
 
 @Composable
-fun Comments(photo: Photo, node: Node, close: () -> Unit) = ModalBottomSheet(close, sheetState = rememberModalBottomSheetState(true)) {
+fun Comments(photo: Photo, family: Family, node: Node, close: () -> Unit) = ModalBottomSheet(close, sheetState = rememberModalBottomSheetState(true)) {
     var comments by remember(photo.id) { mutableStateOf(emptyList<Comment>()) }
     var reactions by remember(photo.id) { mutableStateOf(emptyList<Reaction>()) }
     var text by rememberSaveable(stateSaver = TextFieldValue.Saver) { mutableStateOf(TextFieldValue()) }
@@ -127,6 +127,7 @@ fun Comments(photo: Photo, node: Node, close: () -> Unit) = ModalBottomSheet(clo
         act { node.react(photo.id, comment?.id, emoji.takeIf { !mine }) }
     }
 
+    Box {
     Column(Modifier.imePadding().padding(16.dp, 0.dp, 16.dp, 16.dp)) {
         Text(stringResource(R.string.comments), Modifier.padding(8.dp, 0.dp, 8.dp, 8.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMediumEmphasized)
         Emojis(reactions, Modifier.padding(bottom = 8.dp)) { emoji, mine -> react(null, emoji, mine) }
@@ -196,6 +197,8 @@ fun Comments(photo: Photo, node: Node, close: () -> Unit) = ModalBottomSheet(clo
                 IconButtonDefaults.shapes(), Modifier.size(56.dp), enabled = text.text.isNotBlank(),
             ) { Icon(Icons.send, stringResource(R.string.send)) }
         }
+    }
+    Cheers(photo, family, node, Modifier.matchParentSize())
     }
     deleting?.let { comment ->
         Ask(stringResource(R.string.delete_comment), comment.text, stringResource(R.string.delete), onNo = { deleting = null }) {

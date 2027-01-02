@@ -31,14 +31,15 @@ Info	Informacija
 Rename	Pervadinti
 Take Off This Device	Pašalinti iš šio įrenginio
 This frees {0}. The family keeps “{1}”, and you can get it back.	Taip atsilaisvins {0}. Šeima išsaugos „{1}“, ir galėsi jį susigrąžinti.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} nuotrauka dings visiems. Administratoriai gali atkurti albumą 30 dienų.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} nuotraukų dings visiems. Administratoriai gali atkurti albumą 30 dienų.
 Delete “{}” for Everybody?	Ištrinti „{}“ visiems?
+Pictures from others stay in the timeline.	Kitų nuotraukos lieka laiko juostoje.
+Cancel	Atšaukti
+Only the Album	Tik albumą
+Album and My Pictures	Albumą ir mano nuotraukas
 More	Daugiau
 Done	Atlikta
 Name of the Album	Albumo pavadinimas
 Get “{}” Back?	Susigrąžinti „{}“?
-Cancel	Atšaukti
 Get It	Parsisiųsti
 %-d %B %Y	%Y m. %B %-d d.
 Still Empty	Dar tuščia

@@ -31,14 +31,15 @@ Info	መረጃ
 Rename	ስም ቀይር
 Take Off This Device	ከዚህ መሣሪያ አንሳ
 This frees {0}. The family keeps “{1}”, and you can get it back.	ይህ {0} ነጻ ያደርጋል። ቤተሰቡ “{1}” ን ይይዛል፣ መልሰው ማምጣትም ይችላሉ።
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ሥዕል ለሁሉም ይጠፋል። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ሥዕሎች ለሁሉም ይጠፋሉ። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።
 Delete “{}” for Everybody?	“{}” ለሁሉም ይሰረዝ?
+Pictures from others stay in the timeline.	የሌሎች ፎቶዎች በጊዜ መስመሩ ላይ ይቆያሉ።
+Cancel	ይቅር
+Only the Album	አልበሙን ብቻ
+Album and My Pictures	አልበሙን እና የእኔን ፎቶዎች
 More	ተጨማሪ
 Done	ተከናውኗል
 Name of the Album	የአልበሙ ስም
 Get “{}” Back?	“{}” ይመለስ?
-Cancel	ይቅር
 Get It	አምጣ
 %-d %B %Y	%-d %B %Y
 Still Empty	ገና ባዶ ነው

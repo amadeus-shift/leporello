@@ -1,7 +1,6 @@
 photos	Fotografije
 albums	Albumi
 family	Porodica
-trip	Putovanje
 trip_end	Kraj: %1$s
 open	Otvori
 close	Zatvori
@@ -88,7 +87,7 @@ share	Dijeli
 delete	Izbriši
 delete_why	Nestaju svima u porodici.
 new_album	Novi album
-new_album_what	Putovanje ili prilika
+new_album_what	Putovanje, slavlje ili tema
 album_name	Naziv albuma
 create_album	Napravi album
 fits_date	Odgovara datumu
@@ -117,7 +116,6 @@ drop	Ukloni s ovog telefona
 drop_what	Oslobađa %1$s
 drop_ask	Ukloniti s ovog telefona?
 drop_why	Ovo oslobađa %1$s. Porodica zadržava „%2$s” i možeš ga vratiti.
-only_admin	Samo kao administrator
 search	Pretraži
 search_hint	Album, mjesec ili osoba
 remove_filter	Ukloni filter
@@ -208,7 +206,6 @@ new_device	%1$s ima novi uređaj
 new_device_why	Ako ti djeluje pogrešno, pitaj.
 was_removed	%1$s uklanja: %2$s
 and	%1$s i %2$s
-make_trip	Napraviti od toga putovanje?
 head	Glavni administrator
 takeover	Zatraženo preuzimanje
 take_over	Postani glavni administrator
@@ -240,9 +237,6 @@ p_add.other	Dodaj %1$d slika
 p_delete_ask.one	Izbrisati %1$d sliku za sve?
 p_delete_ask.few	Izbrisati %1$d slike za sve?
 p_delete_ask.other	Izbrisati %1$d slika za sve?
-p_delete_album_why.one	%1$d slika nestaje svima. Administratori mogu vratiti album 30 dana.
-p_delete_album_why.few	%1$d slike nestaju svima. Administratori mogu vratiti album 30 dana.
-p_delete_album_why.other	%1$d slika nestaje svima. Administratori mogu vratiti album 30 dana.
 p_devices.one	%1$d uređaj
 p_devices.few	%1$d uređaja
 p_devices.other	%1$d uređaja
@@ -525,3 +519,10 @@ g_c1c100	Ažuriraj
 g_10814f	Ažuriranje u toku. Leporello se zatim ponovo otvara.
 g_6982fd	Ažuriranje nije uspjelo
 g_a61ab1	Ukloni s ovog uređaja
+make_album	Napraviti od toga album?
+give_up_why	Slike drugih ostaju na vremenskoj liniji.
+give_up	Samo album
+give_up_own	Album i moje slike
+g_099d55	Slike drugih ostaju na vremenskoj liniji.
+g_704d52	Samo album
+g_dec841	Album i moje slike

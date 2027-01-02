@@ -4,7 +4,6 @@
     <string name="photos">عکس‌ها</string>
     <string name="albums">آلبوم‌ها</string>
     <string name="family">خانواده</string>
-    <string name="trip">سفر</string>
     <string name="trip_end">پایان %1$s</string>
     <string name="open">باز کردن</string>
     <string name="close">بستن</string>
@@ -91,7 +90,7 @@
     <string name="delete">حذف</string>
     <string name="delete_why">برای همهٔ اعضای خانواده ناپدید می‌شوند.</string>
     <string name="new_album">آلبوم تازه</string>
-    <string name="new_album_what">سفر یا مناسبت</string>
+    <string name="new_album_what">سفر، جشن یا موضوع</string>
     <string name="album_name">نام آلبوم</string>
     <string name="create_album">ساختن آلبوم</string>
     <string name="fits_date">با تاریخ جور است</string>
@@ -113,6 +112,9 @@
     <string name="done">انجام شد</string>
     <string name="more">بیشتر</string>
     <string name="rename">تغییر نام</string>
+    <string name="give_up_why">عکس‌های دیگران در خط زمان می‌مانند.</string>
+    <string name="give_up">فقط آلبوم</string>
+    <string name="give_up_own">آلبوم و عکس‌های من</string>
     <string name="delete_album_ask">«%1$s» برای همه حذف شود؟</string>
     <string name="export">برون‌بری</string>
     <string name="export_what">برای چاپ یا نگه‌داری</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s آزاد می‌شود</string>
     <string name="drop_ask">از این گوشی برداشته شود؟</string>
     <string name="drop_why">با این کار %1$s آزاد می‌شود. خانواده «%2$s» را نگه می‌دارد و می‌توانید دوباره دریافتش کنید.</string>
-    <string name="only_admin">فقط برای مدیر</string>
     <string name="search">جستجو</string>
     <string name="search_hint">آلبوم، ماه یا شخص</string>
     <string name="remove_filter">برداشتن پالایه</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">اگر درست به نظر نمی‌رسد، بپرسید.</string>
     <string name="was_removed">%1$s، %2$s را حذف کرد</string>
     <string name="and">%1$s و %2$s</string>
-    <string name="make_trip">از این‌ها یک سفر ساخته شود؟</string>
+    <string name="make_album">از این‌ها یک آلبوم ساخته شود؟</string>
     <string name="head">مدیر اصلی</string>
     <string name="takeover">درخواست جانشینی</string>
     <string name="take_over">مدیر اصلی شدن</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d عکس برای همه حذف شود؟</item>
         <item quantity="other">%1$d عکس برای همه حذف شود؟</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d عکس برای همه ناپدید می‌شود. مدیران می‌توانند تا ۳۰ روز آلبوم را بازگردانند.</item>
-        <item quantity="other">%1$d عکس برای همه ناپدید می‌شود. مدیران می‌توانند تا ۳۰ روز آلبوم را بازگردانند.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d دستگاه</item>

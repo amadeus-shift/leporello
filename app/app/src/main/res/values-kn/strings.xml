@@ -4,7 +4,6 @@
     <string name="photos">ಫೋಟೋಗಳು</string>
     <string name="albums">ಆಲ್ಬಮ್‌ಗಳು</string>
     <string name="family">ಕುಟುಂಬ</string>
-    <string name="trip">ಪ್ರವಾಸ</string>
     <string name="trip_end">%1$s ಅಂತ್ಯ</string>
     <string name="open">ತೆರೆಯಿರಿ</string>
     <string name="close">ಮುಚ್ಚಿ</string>
@@ -91,7 +90,7 @@
     <string name="delete">ಅಳಿಸಿ</string>
     <string name="delete_why">ಇವು ಕುಟುಂಬದ ಎಲ್ಲರಿಗೂ ಮಾಯವಾಗುತ್ತವೆ.</string>
     <string name="new_album">ಹೊಸ ಆಲ್ಬಮ್</string>
-    <string name="new_album_what">ಪ್ರವಾಸ ಅಥವಾ ಸಮಾರಂಭ</string>
+    <string name="new_album_what">ಪ್ರವಾಸ, ಸಮಾರಂಭ ಅಥವಾ ವಿಷಯ</string>
     <string name="album_name">ಆಲ್ಬಮ್‌ನ ಹೆಸರು</string>
     <string name="create_album">ಆಲ್ಬಮ್ ರಚಿಸಿ</string>
     <string name="fits_date">ದಿನಾಂಕಕ್ಕೆ ಹೊಂದುತ್ತದೆ</string>
@@ -113,6 +112,9 @@
     <string name="done">ಆಯಿತು</string>
     <string name="more">ಇನ್ನಷ್ಟು</string>
     <string name="rename">ಮರುಹೆಸರಿಸಿ</string>
+    <string name="give_up_why">ಇತರರ ಫೋಟೋಗಳು ಟೈಮ್‌ಲೈನ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತವೆ.</string>
+    <string name="give_up">ಆಲ್ಬಮ್ ಮಾತ್ರ</string>
+    <string name="give_up_own">ಆಲ್ಬಮ್ ಮತ್ತು ನನ್ನ ಫೋಟೋಗಳು</string>
     <string name="delete_album_ask">“%1$s” ಅನ್ನು ಎಲ್ಲರಿಗೂ ಅಳಿಸಬೇಕೆ?</string>
     <string name="export">ರಫ್ತು ಮಾಡಿ</string>
     <string name="export_what">ಮುದ್ರಿಸಲು ಅಥವಾ ಇಟ್ಟುಕೊಳ್ಳಲು</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s ಜಾಗ ಖಾಲಿಯಾಗುತ್ತದೆ</string>
     <string name="drop_ask">ಈ ಫೋನ್‌ನಿಂದ ತೆಗೆಯಬೇಕೆ?</string>
     <string name="drop_why">ಇದರಿಂದ %1$s ಜಾಗ ಖಾಲಿಯಾಗುತ್ತದೆ. “%2$s” ಕುಟುಂಬದ ಬಳಿ ಇರುತ್ತದೆ, ನೀವು ಮರಳಿ ಪಡೆಯಬಹುದು.</string>
-    <string name="only_admin">ಅಡ್ಮಿನ್‌ಗೆ ಮಾತ್ರ</string>
     <string name="search">ಹುಡುಕಿ</string>
     <string name="search_hint">ಆಲ್ಬಮ್, ತಿಂಗಳು ಅಥವಾ ವ್ಯಕ್ತಿ</string>
     <string name="remove_filter">ಫಿಲ್ಟರ್ ತೆಗೆಯಿರಿ</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">ಏನಾದರೂ ತಪ್ಪೆನಿಸಿದರೆ ಕೇಳಿ.</string>
     <string name="was_removed">%1$s, %2$s ಅವರನ್ನು ತೆಗೆದುಹಾಕಿದರು</string>
     <string name="and">%1$s ಮತ್ತು %2$s</string>
-    <string name="make_trip">ಇದನ್ನು ಪ್ರವಾಸ ಮಾಡಬೇಕೆ?</string>
+    <string name="make_album">ಇದನ್ನು ಆಲ್ಬಮ್ ಮಾಡಬೇಕೆ?</string>
     <string name="head">ಮುಖ್ಯ ಅಡ್ಮಿನ್</string>
     <string name="takeover">ಹೊಣೆ ಕೋರಿಕೆ</string>
     <string name="take_over">ಮುಖ್ಯ ಅಡ್ಮಿನ್ ಆಗಿ</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d ಚಿತ್ರವನ್ನು ಎಲ್ಲರಿಗೂ ಅಳಿಸಬೇಕೆ?</item>
         <item quantity="other">%1$d ಚಿತ್ರಗಳನ್ನು ಎಲ್ಲರಿಗೂ ಅಳಿಸಬೇಕೆ?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d ಚಿತ್ರ ಎಲ್ಲರಿಗೂ ಮಾಯವಾಗುತ್ತದೆ. ಅಡ್ಮಿನ್‌ಗಳು 30 ದಿನಗಳವರೆಗೆ ಆಲ್ಬಮ್ ಮರಳಿ ತರಬಹುದು.</item>
-        <item quantity="other">%1$d ಚಿತ್ರಗಳು ಎಲ್ಲರಿಗೂ ಮಾಯವಾಗುತ್ತವೆ. ಅಡ್ಮಿನ್‌ಗಳು 30 ದಿನಗಳವರೆಗೆ ಆಲ್ಬಮ್ ಮರಳಿ ತರಬಹುದು.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d ಸಾಧನ</item>

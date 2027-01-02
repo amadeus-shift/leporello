@@ -4,7 +4,6 @@
     <string name="photos">相片</string>
     <string name="albums">相簿</string>
     <string name="family">屋企人</string>
-    <string name="trip">旅行</string>
     <string name="trip_end">%1$s完</string>
     <string name="open">開啟</string>
     <string name="close">閂</string>
@@ -91,7 +90,7 @@
     <string name="delete">刪除</string>
     <string name="delete_why">屋企所有人嗰度都會消失。</string>
     <string name="new_album">新相簿</string>
-    <string name="new_album_what">旅行或者場合</string>
+    <string name="new_album_what">旅行、慶祝或者主題</string>
     <string name="album_name">相簿名</string>
     <string name="create_album">建立相簿</string>
     <string name="fits_date">啱日子</string>
@@ -113,6 +112,9 @@
     <string name="done">完成</string>
     <string name="more">更多</string>
     <string name="rename">改名</string>
+    <string name="give_up_why">其他人嘅相片會留喺時間軸。</string>
+    <string name="give_up">淨係相簿</string>
+    <string name="give_up_own">相簿同我嘅相片</string>
     <string name="delete_album_ask">幫大家刪除「%1$s」？</string>
     <string name="export">匯出</string>
     <string name="export_what">用嚟印或者保存</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">騰出%1$s</string>
     <string name="drop_ask">由呢部手機拎走？</string>
     <string name="drop_why">會騰出%1$s。屋企人仲留住「%2$s」，你可以隨時攞返。</string>
-    <string name="only_admin">只限管理員</string>
     <string name="search">搜尋</string>
     <string name="search_hint">相簿、月份或者人</string>
     <string name="remove_filter">移除篩選</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">如果覺得唔對路，問一問啦。</string>
     <string name="was_removed">%1$s移除咗%2$s</string>
     <string name="and">%1$s同%2$s</string>
-    <string name="make_trip">當係一次旅行？</string>
+    <string name="make_album">整成一本相簿？</string>
     <string name="head">總管理員</string>
     <string name="takeover">有人申請接手</string>
     <string name="take_over">做總管理員</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">幫大家刪除 %1$d 張相？</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">%1$d 張相會喺大家嗰度消失。管理員喺30日內可以攞返本相簿。</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">%1$d 部裝置</item>

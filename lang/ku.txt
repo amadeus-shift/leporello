@@ -1,7 +1,6 @@
 photos	Wêne
 albums	Albûm
 family	Malbat
-trip	Rêwîtî
 trip_end	Dawiya %1$s
 open	Veke
 close	Bigire
@@ -88,7 +87,7 @@ share	Parve bike
 delete	Jê bibe
 delete_why	Ji bo her kesî di malbatê de winda dibin.
 new_album	Albûma nû
-new_album_what	Rêwîtî an bûyer
+new_album_what	Rêwîtî, şahî an mijar
 album_name	Navê albûmê
 create_album	Albûm çêke
 fits_date	Li dîrokê tê
@@ -117,7 +116,6 @@ drop	Ji vê telefonê rake
 drop_what	%1$s cih vala dike
 drop_ask	Ji vê telefonê were rakirin?
 drop_why	Ev %1$s cih vala dike. Malbat “%2$s” diparêze, û tu dikarî wê vegerînî.
-only_admin	Tenê wek rêveber
 search	Bigere
 search_hint	Albûm, meh an kes
 remove_filter	Parzûnê rake
@@ -207,7 +205,6 @@ new_device	Cîhazeke nû ya %1$s heye
 new_device_why	Ger şaş xuya dike, bipirse.
 was_removed	%1$s %2$s derxist
 and	%1$s û %2$s
-make_trip	Em vê bikin rêwîtî?
 head	Serrêveber
 takeover	Wergirtina rolê hat xwestin
 take_over	Bibe serrêveber
@@ -233,8 +230,6 @@ p_add.one	%1$d wêneyî lê zêde bike
 p_add.other	%1$d wêneyan lê zêde bike
 p_delete_ask.one	%1$d wêne ji bo her kesî were jêbirin?
 p_delete_ask.other	%1$d wêne ji bo her kesî werin jêbirin?
-p_delete_album_why.one	%1$d wêne ji bo her kesî winda dibe. Rêveber dikarin di nav 30 rojan de albûmê vegerînin.
-p_delete_album_why.other	%1$d wêne ji bo her kesî winda dibin. Rêveber dikarin di nav 30 rojan de albûmê vegerînin.
 p_devices.one	%1$d cîhaz
 p_devices.other	%1$d cîhaz
 p_gone_in.one	Piştî %1$d rojê bi temamî winda dibe
@@ -503,3 +498,10 @@ g_c1c100	Nû bike
 g_10814f	Tê nûkirin. Piştre Leporello ji nû ve vedibe.
 g_6982fd	Nûvekirin bi ser neket
 g_a61ab1	Ji vê cîhazê rake
+make_album	Em vê bikin albûm?
+give_up_why	Wêneyên kesên din di xêza demê de dimînin.
+give_up	Tenê album
+give_up_own	Album û wêneyên min
+g_099d55	Wêneyên kesên din di xêza demê de dimînin.
+g_704d52	Tenê album
+g_dec841	Album û wêneyên min

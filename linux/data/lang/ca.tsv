@@ -31,14 +31,15 @@ Info	Informació
 Rename	Canvia el nom
 Take Off This Device	Treu d’aquest dispositiu
 This frees {0}. The family keeps “{1}”, and you can get it back.	Això allibera {0}. La família conserva «{1}» i el pots recuperar.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} foto desapareix per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} fotos desapareixen per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.
 Delete “{}” for Everybody?	Vols suprimir «{}» per a tothom?
+Pictures from others stay in the timeline.	Les fotos dels altres es queden a la cronologia.
+Cancel	Cancel·la
+Only the Album	Només l’àlbum
+Album and My Pictures	L’àlbum i les meves fotos
 More	Més
 Done	Fet
 Name of the Album	Nom de l’àlbum
 Get “{}” Back?	Vols recuperar «{}»?
-Cancel	Cancel·la
 Get It	Recupera
 %-d %B %Y	%-d %B de %Y
 Still Empty	Encara buit

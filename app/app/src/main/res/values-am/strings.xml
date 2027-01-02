@@ -4,7 +4,6 @@
     <string name="photos">ፎቶዎች</string>
     <string name="albums">አልበሞች</string>
     <string name="family">ቤተሰብ</string>
-    <string name="trip">ጉዞ</string>
     <string name="trip_end">የ%1$s መጨረሻ</string>
     <string name="open">ክፈት</string>
     <string name="close">ዝጋ</string>
@@ -91,7 +90,7 @@
     <string name="delete">ሰርዝ</string>
     <string name="delete_why">በቤተሰቡ ውስጥ ላሉ ሁሉ ይጠፋሉ።</string>
     <string name="new_album">አዲስ አልበም</string>
-    <string name="new_album_what">ጉዞ ወይም ዝግጅት</string>
+    <string name="new_album_what">ጉዞ፣ በዓል ወይም ርዕስ</string>
     <string name="album_name">የአልበሙ ስም</string>
     <string name="create_album">አልበም ፍጠር</string>
     <string name="fits_date">ከቀኑ ጋር ይስማማል</string>
@@ -113,6 +112,9 @@
     <string name="done">ተከናውኗል</string>
     <string name="more">ተጨማሪ</string>
     <string name="rename">ስም ቀይር</string>
+    <string name="give_up_why">የሌሎች ፎቶዎች በጊዜ መስመሩ ላይ ይቆያሉ።</string>
+    <string name="give_up">አልበሙን ብቻ</string>
+    <string name="give_up_own">አልበሙን እና የእኔን ፎቶዎች</string>
     <string name="delete_album_ask">“%1$s” ለሁሉም ይሰረዝ?</string>
     <string name="export">ወደ ውጭ ላክ</string>
     <string name="export_what">ለማተም ወይም ለማስቀመጥ</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s ነጻ ያደርጋል</string>
     <string name="drop_ask">ከዚህ ስልክ ይነሳ?</string>
     <string name="drop_why">ይህ %1$s ነጻ ያደርጋል። ቤተሰቡ “%2$s” ን ይይዛል፣ መልሰው ማምጣትም ይችላሉ።</string>
-    <string name="only_admin">እንደ አስተዳዳሪ ብቻ</string>
     <string name="search">ፈልግ</string>
     <string name="search_hint">አልበም፣ ወር ወይም ሰው</string>
     <string name="remove_filter">ማጣሪያ አስወግድ</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">ይህ ስህተት ከመሰለ ይጠይቁ።</string>
     <string name="was_removed">%1$s %2$s ን አስወግዷል</string>
     <string name="and">%1$s እና %2$s</string>
-    <string name="make_trip">ከዚህ ጉዞ እንፍጠር?</string>
+    <string name="make_album">ከዚህ አልበም እንፍጠር?</string>
     <string name="head">ዋና አስተዳዳሪ</string>
     <string name="takeover">ኃላፊነት ለመረከብ ተጠይቋል</string>
     <string name="take_over">ዋና አስተዳዳሪ ሁን</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d ሥዕል ለሁሉም ይሰረዝ?</item>
         <item quantity="other">%1$d ሥዕሎች ለሁሉም ይሰረዙ?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d ሥዕል ለሁሉም ይጠፋል። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።</item>
-        <item quantity="other">%1$d ሥዕሎች ለሁሉም ይጠፋሉ። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d መሣሪያ</item>

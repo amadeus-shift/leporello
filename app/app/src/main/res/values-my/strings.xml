@@ -4,7 +4,6 @@
     <string name="photos">ဓာတ်ပုံများ</string>
     <string name="albums">အယ်လ်ဘမ်များ</string>
     <string name="family">မိသားစု</string>
-    <string name="trip">ခရီးစဉ်</string>
     <string name="trip_end">%1$s အဆုံး</string>
     <string name="open">ဖွင့်ရန်</string>
     <string name="close">ပိတ်ရန်</string>
@@ -91,7 +90,7 @@
     <string name="delete">ဖျက်ရန်</string>
     <string name="delete_why">မိသားစုဝင်အားလုံးထံမှ ပျောက်သွားပါမည်။</string>
     <string name="new_album">အယ်လ်ဘမ်အသစ်</string>
-    <string name="new_album_what">ခရီး သို့မဟုတ် ပွဲ</string>
+    <string name="new_album_what">ခရီး၊ ပွဲ သို့မဟုတ် အကြောင်းအရာ</string>
     <string name="album_name">အယ်လ်ဘမ်အမည်</string>
     <string name="create_album">အယ်လ်ဘမ် ဖန်တီးရန်</string>
     <string name="fits_date">ရက်စွဲနှင့် ကိုက်သည်</string>
@@ -113,6 +112,9 @@
     <string name="done">ပြီးပြီ</string>
     <string name="more">နောက်ထပ်</string>
     <string name="rename">အမည်ပြောင်းရန်</string>
+    <string name="give_up_why">အခြားသူများ၏ ဓာတ်ပုံများသည် အချိန်စဉ်တွင် ဆက်ရှိနေမည်။</string>
+    <string name="give_up">အယ်လ်ဘမ်သာ</string>
+    <string name="give_up_own">အယ်လ်ဘမ်နှင့် ကျွန်ုပ်၏ ဓာတ်ပုံများ</string>
     <string name="delete_album_ask">“%1$s” ကို အားလုံးအတွက် ဖျက်မလား။</string>
     <string name="export">ထုတ်ယူရန်</string>
     <string name="export_what">ပရင့်ထုတ်ရန် သို့မဟုတ် သိမ်းထားရန်</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s နေရာ ပြန်ရမည်</string>
     <string name="drop_ask">ဤဖုန်းမှ ဖယ်မလား။</string>
     <string name="drop_why">%1$s နေရာ ပြန်ရပါမည်။ “%2$s” ကို မိသားစုက သိမ်းထားပြီး သင် ပြန်ယူနိုင်ပါသည်။</string>
-    <string name="only_admin">အက်ဒမင်သာ</string>
     <string name="search">ရှာရန်</string>
     <string name="search_hint">အယ်လ်ဘမ်၊ လ သို့မဟုတ် လူ</string>
     <string name="remove_filter">စစ်ထုတ်မှု ဖယ်ရန်</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">မှားနေသည်ဟု ထင်လျှင် မေးကြည့်ပါ။</string>
     <string name="was_removed">%1$s က %2$s ကို ဖယ်ရှားလိုက်သည်</string>
     <string name="and">%1$s နှင့် %2$s</string>
-    <string name="make_trip">ခရီးစဉ်အဖြစ် သတ်မှတ်မလား။</string>
+    <string name="make_album">အယ်လ်ဘမ်အဖြစ် သတ်မှတ်မလား။</string>
     <string name="head">အက်ဒမင်ချုပ်</string>
     <string name="takeover">တာဝန်လွှဲယူရန် တောင်းဆိုထားသည်</string>
     <string name="take_over">အက်ဒမင်ချုပ် ဖြစ်ရန်</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">ပုံ %1$d ပုံကို အားလုံးအတွက် ဖျက်မလား။</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">ပုံ %1$d ပုံ အားလုံးထံမှ ပျောက်ပါမည်။ အက်ဒမင်များက ရက် ၃၀ အတွင်း အယ်လ်ဘမ်ကို ပြန်ယူနိုင်သည်။</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">စက် %1$d လုံး</item>

@@ -161,7 +161,8 @@ fun Modifier.morphing(key: Any, shape: Shape): Modifier = with(LocalShared.curre
 @Composable
 internal fun App(node: Node, id: Long, incoming: Incoming, page: MutableState<Page>) {
     val albums by node.albums.collectAsStateWithLifecycle()
-    val blocks by node.timeline.collectAsStateWithLifecycle()
+    val ordered by node.timeline.collectAsStateWithLifecycle()
+    val blocks = remember(ordered) { spread(ordered) }
     val family by node.family.collectAsStateWithLifecycle()
     val previews = remember(node) { Previews(node) }
     val faces = rememberFaces(family, node)
@@ -233,7 +234,7 @@ internal fun App(node: Node, id: Long, incoming: Incoming, page: MutableState<Pa
                         Screen.Home -> Home(page, id, blocks, albums, family, node, previews, seen, incoming, ::open) { show(it, NONE) }
                         is Screen.Invite -> Invite(family, node, screen.own, ::back)
                         is Screen.Album -> albums.find { it.id == screen.album }?.let { album ->
-                            AlbumPage(album, isAdmin, node, previews, seen, ::open, { show(it, album.id) }, ::back)
+                            AlbumPage(album, node, previews, seen, ::open, { show(it, album.id) }, ::back)
                         }
                         is Screen.Viewer -> {
                             val all = remember(blocks) { blocks.photos() }

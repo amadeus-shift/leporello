@@ -1,7 +1,6 @@
 photos	Photos
 albums	Albums
 family	Family
-trip	Trip
 trip_end	End of %1$s
 open	Open
 close	Close
@@ -88,7 +87,7 @@ share	Share
 delete	Delete
 delete_why	They disappear for everyone in the family.
 new_album	New album
-new_album_what	Trip or occasion
+new_album_what	Trip, celebration or theme
 album_name	Name of the album
 create_album	Create album
 fits_date	Fits the date
@@ -110,6 +109,9 @@ look_changes	Have a look at the changes
 done	Done
 more	More
 rename	Rename
+give_up_why	Pictures from others stay in the timeline.
+give_up	Only the album
+give_up_own	Album and my pictures
 delete_album_ask	Delete “%1$s” for everyone?
 export	Export
 export_what	To print or to keep
@@ -117,7 +119,6 @@ drop	Take off this phone
 drop_what	Frees %1$s
 drop_ask	Take off this phone?
 drop_why	This frees %1$s. The family keeps “%2$s”, and you can get it back.
-only_admin	Only as admin
 search	Search
 search_hint	Album, month or person
 remove_filter	Remove filter
@@ -210,7 +211,7 @@ new_device	%1$s has a new device
 new_device_why	If that seems wrong, ask.
 was_removed	%1$s removed %2$s
 and	%1$s and %2$s
-make_trip	Make a trip of it?
+make_album	Make an album of it?
 head	Head admin
 takeover	Takeover requested
 take_over	Become head admin
@@ -236,8 +237,6 @@ p_add.one	Add %1$d picture
 p_add.other	Add %1$d pictures
 p_delete_ask.one	Delete %1$d picture for everyone?
 p_delete_ask.other	Delete %1$d pictures for everyone?
-p_delete_album_why.one	%1$d picture disappears for everyone. Admins can bring the album back for 30 days.
-p_delete_album_why.other	%1$d pictures disappear for everyone. Admins can bring the album back for 30 days.
 p_devices.one	%1$d device
 p_devices.other	%1$d devices
 p_gone_in.one	Gone for good in %1$d day
@@ -373,14 +372,15 @@ g_170322	Info
 g_3064d7	Rename
 g_a61ab1	Take Off This Device
 g_71b2be	This frees {0}. The family keeps “{1}”, and you can get it back.
-g_3df452	{} picture disappears for everyone. Admins can bring the album back for 30 days.
-g_e86377	{} pictures disappear for everyone. Admins can bring the album back for 30 days.
 g_708fae	Delete “{}” for Everybody?
+g_099d55	Pictures from others stay in the timeline.
+g_19766e	Cancel
+g_704d52	Only the Album
+g_dec841	Album and My Pictures
 g_d47d7c	More
 g_11a676	Done
 g_57c06e	Name of the Album
 g_c84bc3	Get “{}” Back?
-g_19766e	Cancel
 g_b80652	Get It
 g_71e27a	%-d %B %Y
 g_df99e8	Still Empty

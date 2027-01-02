@@ -1,7 +1,6 @@
 photos	Ảnh
 albums	Album
 family	Gia đình
-trip	Chuyến đi
 trip_end	Kết thúc %1$s
 open	Mở
 close	Đóng
@@ -88,7 +87,7 @@ share	Chia sẻ
 delete	Xóa
 delete_why	Chúng sẽ biến mất với cả gia đình.
 new_album	Album mới
-new_album_what	Chuyến đi hoặc dịp đặc biệt
+new_album_what	Chuyến đi, dịp vui hoặc chủ đề
 album_name	Tên album
 create_album	Tạo album
 fits_date	Khớp ngày
@@ -117,7 +116,6 @@ drop	Gỡ khỏi điện thoại này
 drop_what	Giải phóng %1$s
 drop_ask	Gỡ khỏi điện thoại này?
 drop_why	Việc này giải phóng %1$s. Gia đình vẫn giữ “%2$s” và bạn có thể tải lại.
-only_admin	Chỉ dành cho quản trị viên
 search	Tìm kiếm
 search_hint	Album, tháng hoặc người
 remove_filter	Bỏ bộ lọc
@@ -206,7 +204,6 @@ new_device	%1$s có thiết bị mới
 new_device_why	Nếu thấy lạ, hãy hỏi lại.
 was_removed	%1$s đã xóa %2$s
 and	%1$s và %2$s
-make_trip	Tạo thành một chuyến đi?
 head	Quản trị viên chính
 takeover	Có yêu cầu tiếp quản
 take_over	Làm quản trị viên chính
@@ -226,7 +223,6 @@ p_away.other	Đã %1$d ngày không thấy
 p_move.other	Chuyển %1$d ảnh
 p_add.other	Thêm %1$d ảnh
 p_delete_ask.other	Xóa %1$d ảnh cho mọi người?
-p_delete_album_why.other	%1$d ảnh sẽ biến mất với mọi người. Quản trị viên có thể khôi phục album trong 30 ngày.
 p_devices.other	%1$d thiết bị
 p_gone_in.other	Xóa vĩnh viễn sau %1$d ngày
 p_pages.other	%1$d trang · A4 · theo từng ngày
@@ -481,3 +477,10 @@ g_c1c100	Cập nhật
 g_10814f	Đang cập nhật. Sau đó Leporello sẽ mở lại.
 g_6982fd	Cập nhật không thành công
 g_a61ab1	Gỡ khỏi thiết bị này
+make_album	Tạo thành một album?
+give_up_why	Ảnh của người khác vẫn ở trong dòng thời gian.
+give_up	Chỉ album
+give_up_own	Album và ảnh của tôi
+g_099d55	Ảnh của người khác vẫn ở trong dòng thời gian.
+g_704d52	Chỉ album
+g_dec841	Album và ảnh của tôi

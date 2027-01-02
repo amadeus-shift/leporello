@@ -587,6 +587,7 @@ impl Viewer {
         header.pack_end(&gtk::MenuButton::builder().icon_name("view-more-symbolic").tooltip_text(tr("Mehr", "More")).menu_model(&menu).build());
         header.pack_end(&save);
         let talk = Talk::new(&shown.core, &shown.window, &shown.toasts);
+        over.add_overlay(&talk.stage);
         let side = adw::OverlaySplitView::builder().content(&over).sidebar(&talk.whole).sidebar_position(gtk::PackType::End).show_sidebar(false).min_sidebar_width(340.).max_sidebar_width(460.).sidebar_width_fraction(0.34).build();
         let toggle = gtk::ToggleButton::builder().icon_name("chat-message-new-symbolic").tooltip_text(tr("Kommentare", "Comments")).build();
         toggle.bind_property("active", &side, "show-sidebar").bidirectional().sync_create().build();

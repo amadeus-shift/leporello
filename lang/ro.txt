@@ -1,7 +1,6 @@
 photos	Fotografii
 albums	Albume
 family	Familie
-trip	Călătorie
 trip_end	Sfârșitul: %1$s
 open	Deschide
 close	Închide
@@ -88,7 +87,7 @@ share	Distribuie
 delete	Șterge
 delete_why	Dispar pentru toți din familie.
 new_album	Album nou
-new_album_what	Călătorie sau ocazie
+new_album_what	Călătorie, sărbătoare sau temă
 album_name	Numele albumului
 create_album	Creează album
 fits_date	Se potrivește cu data
@@ -117,7 +116,6 @@ drop	Scoate de pe telefon
 drop_what	Eliberează %1$s
 drop_ask	Scoți de pe acest telefon?
 drop_why	Se eliberează %1$s. Familia păstrează „%2$s” și îl poți aduce înapoi.
-only_admin	Doar ca administrator
 search	Caută
 search_hint	Album, lună sau persoană
 remove_filter	Elimină filtrul
@@ -208,7 +206,6 @@ new_device	%1$s are un dispozitiv nou
 new_device_why	Dacă pare ciudat, întreabă.
 was_removed	%1$s a eliminat pe %2$s
 and	%1$s și %2$s
-make_trip	Faci din asta o călătorie?
 head	Administrator principal
 takeover	Preluare cerută
 take_over	Devino administrator principal
@@ -240,9 +237,6 @@ p_add.other	Adaugă %1$d de poze
 p_delete_ask.one	Ștergi %1$d poză pentru toți?
 p_delete_ask.few	Ștergi %1$d poze pentru toți?
 p_delete_ask.other	Ștergi %1$d de poze pentru toți?
-p_delete_album_why.one	%1$d poză dispare pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.
-p_delete_album_why.few	%1$d poze dispar pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.
-p_delete_album_why.other	%1$d de poze dispar pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.
 p_devices.one	%1$d dispozitiv
 p_devices.few	%1$d dispozitive
 p_devices.other	%1$d de dispozitive
@@ -525,3 +519,10 @@ g_c1c100	Actualizează
 g_10814f	Se actualizează. Apoi Leporello se deschide din nou.
 g_6982fd	Actualizarea nu a reușit
 g_a61ab1	Scoate de pe acest dispozitiv
+make_album	Faci din asta un album?
+give_up_why	Pozele celorlalți rămân în cronologie.
+give_up	Doar albumul
+give_up_own	Albumul și pozele mele
+g_099d55	Pozele celorlalți rămân în cronologie.
+g_704d52	Doar albumul
+g_dec841	Albumul și pozele mele

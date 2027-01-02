@@ -216,7 +216,7 @@ private fun Trip(trip: Block.Trip, open: Boolean, previews: Previews, modifier: 
         }
         Line(Modifier.padding(4.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Text(stringResource(R.string.trip), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLargeEmphasized)
+                Text(stringResource(R.string.album), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLargeEmphasized)
                 Text(trip.title, Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineMediumEmphasized)
                 Text(
                     "${range(trip.first, trip.last)} · ${pluralStringResource(R.plurals.pictures, trip.photos.size, trip.photos.size)}",

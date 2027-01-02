@@ -15,10 +15,12 @@ class AlbumApp : Application() {
         Notices(this, node) { visible > 0 }
         Live(this, node) { visible > 0 }
         Sync.plan(this)
+        Keeper.follow(this, node)
         Hold(this, node) { visible > 0 }.also { hold = it }
         registerActivityLifecycleCallbacks(object : ActivityLifecycleCallbacks {
             override fun onActivityStarted(activity: Activity) {
                 if (visible++ == 0) {
+                    Keeper.start(this@AlbumApp, node)
                     node.open(true)
                     Update.look(this@AlbumApp, alone = { false })
                     Update.resume(this@AlbumApp)

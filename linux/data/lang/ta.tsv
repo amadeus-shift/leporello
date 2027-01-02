@@ -31,14 +31,15 @@ Info	விவரம்
 Rename	பெயர் மாற்று
 Take Off This Device	இந்தச் சாதனத்திலிருந்து எடு
 This frees {0}. The family keeps “{1}”, and you can get it back.	இதனால் {0} இடம் கிடைக்கும். “{1}” குடும்பத்திடம் இருக்கும், நீங்கள் திரும்பப் பெறலாம்.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} படம் எல்லோருக்கும் மறையும். நிர்வாகிகள் 30 நாட்களுக்குள் ஆல்பத்தை மீட்கலாம்.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} படங்கள் எல்லோருக்கும் மறையும். நிர்வாகிகள் 30 நாட்களுக்குள் ஆல்பத்தை மீட்கலாம்.
 Delete “{}” for Everybody?	“{}”-ஐ எல்லோருக்கும் நீக்கவா?
+Pictures from others stay in the timeline.	மற்றவர்களின் படங்கள் காலவரிசையில் இருக்கும்.
+Cancel	ரத்துசெய்
+Only the Album	ஆல்பம் மட்டும்
+Album and My Pictures	ஆல்பமும் என் படங்களும்
 More	மேலும்
 Done	முடிந்தது
 Name of the Album	ஆல்பத்தின் பெயர்
 Get “{}” Back?	“{}”-ஐத் திரும்பக் கொண்டுவரவா?
-Cancel	ரத்துசெய்
 Get It	கொண்டுவா
 %-d %B %Y	%-d %B %Y
 Still Empty	இன்னும் காலியாக உள்ளது

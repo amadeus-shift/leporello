@@ -4,7 +4,6 @@
     <string name="photos">Kuvat</string>
     <string name="albums">Albumit</string>
     <string name="family">Perhe</string>
-    <string name="trip">Matka</string>
     <string name="trip_end">%1$s – loppu</string>
     <string name="open">Avaa</string>
     <string name="close">Sulje</string>
@@ -91,7 +90,7 @@
     <string name="delete">Poista</string>
     <string name="delete_why">Ne häviävät kaikilta perheessä.</string>
     <string name="new_album">Uusi albumi</string>
-    <string name="new_album_what">Matka tai tilaisuus</string>
+    <string name="new_album_what">Matka, juhla tai aihe</string>
     <string name="album_name">Albumin nimi</string>
     <string name="create_album">Luo albumi</string>
     <string name="fits_date">Sopii päivämäärään</string>
@@ -113,6 +112,9 @@
     <string name="done">Valmis</string>
     <string name="more">Lisää</string>
     <string name="rename">Nimeä uudelleen</string>
+    <string name="give_up_why">Muiden kuvat jäävät aikajanalle.</string>
+    <string name="give_up">Vain albumi</string>
+    <string name="give_up_own">Albumi ja omat kuvani</string>
     <string name="delete_album_ask">Poistetaanko ”%1$s” kaikilta?</string>
     <string name="export">Vie</string>
     <string name="export_what">Tulostettavaksi tai talteen</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Vapauttaa %1$s</string>
     <string name="drop_ask">Poistetaanko tästä puhelimesta?</string>
     <string name="drop_why">Tämä vapauttaa %1$s. ”%2$s” säilyy perheellä, ja voit hakea sen takaisin.</string>
-    <string name="only_admin">Vain ylläpitäjä</string>
     <string name="search">Haku</string>
     <string name="search_hint">Albumi, kuukausi tai henkilö</string>
     <string name="remove_filter">Poista suodatin</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Jos se tuntuu oudolta, kysy.</string>
     <string name="was_removed">%1$s poisti: %2$s</string>
     <string name="and">%1$s ja %2$s</string>
-    <string name="make_trip">Tehdäänkö tästä matka?</string>
+    <string name="make_album">Tehdäänkö tästä albumi?</string>
     <string name="head">Pääylläpitäjä</string>
     <string name="takeover">Vaihtoa pyydetty</string>
     <string name="take_over">Ryhdy pääylläpitäjäksi</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Poistetaanko %1$d kuva kaikilta?</item>
         <item quantity="other">Poistetaanko %1$d kuvaa kaikilta?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d kuva häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.</item>
-        <item quantity="other">%1$d kuvaa häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d laite</item>

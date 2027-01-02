@@ -31,14 +31,15 @@ Info	Информация
 Rename	Преименуване
 Take Off This Device	Махане от това устройство
 This frees {0}. The family keeps “{1}”, and you can get it back.	Освобождават се {0}. Семейството пази „{1}“ и можете да го върнете.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} снимка изчезва за всички. Администраторите могат да върнат албума до 30 дни.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} снимки изчезват за всички. Администраторите могат да върнат албума до 30 дни.
 Delete “{}” for Everybody?	Да се изтрие ли „{}“ за всички?
+Pictures from others stay in the timeline.	Снимките на другите остават в хронологията.
+Cancel	Отказ
+Only the Album	Само албума
+Album and My Pictures	Албума и моите снимки
 More	Още
 Done	Готово
 Name of the Album	Име на албума
 Get “{}” Back?	Да се върне ли „{}“?
-Cancel	Отказ
 Get It	Връщане
 %-d %B %Y	%-d %B %Y
 Still Empty	Все още празно

@@ -1,7 +1,6 @@
 photos	Foton
 albums	Album
 family	Familj
-trip	Resa
 trip_end	Slut på %1$s
 open	Öppna
 close	Stäng
@@ -88,7 +87,7 @@ share	Dela
 delete	Radera
 delete_why	De försvinner för alla i familjen.
 new_album	Nytt album
-new_album_what	Resa eller tillfälle
+new_album_what	Resa, fest eller tema
 album_name	Albumets namn
 create_album	Skapa album
 fits_date	Passar datumet
@@ -117,7 +116,6 @@ drop	Ta bort från den här telefonen
 drop_what	Frigör %1$s
 drop_ask	Ta bort från den här telefonen?
 drop_why	Det frigör %1$s. Familjen behåller ”%2$s” och du kan hämta tillbaka det.
-only_admin	Bara som administratör
 search	Sök
 search_hint	Album, månad eller person
 remove_filter	Ta bort filtret
@@ -207,7 +205,6 @@ new_device	%1$s har en ny enhet
 new_device_why	Fråga om det verkar fel.
 was_removed	%1$s har tagit bort %2$s
 and	%1$s och %2$s
-make_trip	Göra det till en resa?
 head	Huvudadministratör
 takeover	Övertagande begärt
 take_over	Bli huvudadministratör
@@ -233,8 +230,6 @@ p_add.one	Lägg till %1$d bild
 p_add.other	Lägg till %1$d bilder
 p_delete_ask.one	Radera %1$d bild för alla?
 p_delete_ask.other	Radera %1$d bilder för alla?
-p_delete_album_why.one	%1$d bild försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.
-p_delete_album_why.other	%1$d bilder försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.
 p_devices.one	%1$d enhet
 p_devices.other	%1$d enheter
 p_gone_in.one	Borta för gott om %1$d dag
@@ -503,3 +498,10 @@ g_c1c100	Uppdatera
 g_10814f	Uppdaterar. Leporello öppnas sedan igen.
 g_6982fd	Uppdateringen gick inte
 g_a61ab1	Ta bort från den här enheten
+make_album	Göra det till ett album?
+give_up_why	De andras bilder blir kvar på tidslinjen.
+give_up	Bara albumet
+give_up_own	Albumet och mina bilder
+g_099d55	De andras bilder blir kvar på tidslinjen.
+g_704d52	Bara albumet
+g_dec841	Albumet och mina bilder

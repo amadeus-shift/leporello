@@ -1,7 +1,6 @@
 photos	写真
 albums	アルバム
 family	家族
-trip	旅行
 trip_end	%1$sの終わり
 open	開く
 close	閉じる
@@ -88,7 +87,7 @@ share	共有
 delete	削除
 delete_why	家族全員の端末から消えます。
 new_album	新しいアルバム
-new_album_what	旅行やイベント
+new_album_what	旅行、お祝い、テーマなど
 album_name	アルバム名
 create_album	アルバムを作成
 fits_date	日付が合う
@@ -117,7 +116,6 @@ drop	このスマホから外す
 drop_what	%1$s空きます
 drop_ask	このスマホから外しますか？
 drop_why	%1$s空きます。「%2$s」は家族に残り、いつでも取り戻せます。
-only_admin	管理者のみ
 search	検索
 search_hint	アルバム、月、人
 remove_filter	絞り込みを解除
@@ -206,7 +204,6 @@ new_device	%1$sさんの新しい端末があります
 new_device_why	おかしいと思ったら、本人に聞いてください。
 was_removed	%1$sさんが%2$sさんを外しました
 and	%1$sと%2$s
-make_trip	旅行としてまとめますか？
 head	代表管理者
 takeover	引き継ぎのリクエストがあります
 take_over	代表管理者になる
@@ -226,7 +223,6 @@ p_away.other	%1$d日間不在
 p_move.other	写真%1$d枚を移動
 p_add.other	写真%1$d枚を追加
 p_delete_ask.other	写真%1$d枚を全員分削除しますか？
-p_delete_album_why.other	写真%1$d枚が全員の端末から消えます。管理者は30日以内ならアルバムを元に戻せます。
 p_devices.other	端末%1$d台
 p_gone_in.other	%1$d日後に完全に削除
 p_pages.other	%1$dページ · A4 · 日付順
@@ -481,3 +477,10 @@ g_c1c100	更新
 g_10814f	更新しています。その後 Leporello が開き直します。
 g_6982fd	更新できませんでした
 g_a61ab1	この端末から外す
+make_album	アルバムにまとめますか？
+give_up_why	ほかの人の写真はタイムラインに残ります。
+give_up	アルバムのみ
+give_up_own	アルバムと自分の写真
+g_099d55	ほかの人の写真はタイムラインに残ります。
+g_704d52	アルバムのみ
+g_dec841	アルバムと自分の写真

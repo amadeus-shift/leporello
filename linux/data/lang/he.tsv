@@ -31,14 +31,15 @@ Info	פרטים
 Rename	שינוי שם
 Take Off This Device	הסרה מהמכשיר הזה
 This frees {0}. The family keeps “{1}”, and you can get it back.	זה יפנה {0}. המשפחה שומרת את ”{1}”, ואפשר להחזיר אותו.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	תמונה אחת תיעלם אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} תמונות ייעלמו אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.
 Delete “{}” for Everybody?	למחוק את ”{}” עבור כולם?
+Pictures from others stay in the timeline.	התמונות של האחרים נשארות בציר הזמן.
+Cancel	ביטול
+Only the Album	רק האלבום
+Album and My Pictures	האלבום והתמונות שלי
 More	עוד
 Done	סיום
 Name of the Album	שם האלבום
 Get “{}” Back?	להחזיר את ”{}”?
-Cancel	ביטול
 Get It	החזרה
 %-d %B %Y	%-d ב%B %Y
 Still Empty	עדיין ריק

@@ -164,3 +164,6 @@ g_c1c100	Mettre à jour
 g_10814f	Mise à jour en cours. Leporello s’ouvrira ensuite à nouveau.
 g_6982fd	La mise à jour a échoué
 g_a61ab1	Retirer de cet appareil
+g_099d55	Les photos des autres restent dans la chronologie.
+g_704d52	Seulement l’album
+g_dec841	L’album et mes photos

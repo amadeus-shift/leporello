@@ -4,7 +4,6 @@
     <string name="photos">תמונות</string>
     <string name="albums">אלבומים</string>
     <string name="family">משפחה</string>
-    <string name="trip">טיול</string>
     <string name="trip_end">סוף %1$s</string>
     <string name="open">פתיחה</string>
     <string name="close">סגירה</string>
@@ -91,7 +90,7 @@
     <string name="delete">מחיקה</string>
     <string name="delete_why">הן ייעלמו אצל כל המשפחה.</string>
     <string name="new_album">אלבום חדש</string>
-    <string name="new_album_what">טיול או אירוע</string>
+    <string name="new_album_what">טיול, חגיגה או נושא</string>
     <string name="album_name">שם האלבום</string>
     <string name="create_album">יצירת אלבום</string>
     <string name="fits_date">מתאים לתאריך</string>
@@ -113,6 +112,9 @@
     <string name="done">סיום</string>
     <string name="more">עוד</string>
     <string name="rename">שינוי שם</string>
+    <string name="give_up_why">התמונות של האחרים נשארות בציר הזמן.</string>
+    <string name="give_up">רק האלבום</string>
+    <string name="give_up_own">האלבום והתמונות שלי</string>
     <string name="delete_album_ask">למחוק את ”%1$s” עבור כולם?</string>
     <string name="export">ייצוא</string>
     <string name="export_what">להדפסה או לשמירה</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">מפנה %1$s</string>
     <string name="drop_ask">להסיר מהטלפון הזה?</string>
     <string name="drop_why">זה יפנה %1$s. המשפחה שומרת את ”%2$s”, ואפשר להחזיר אותו.</string>
-    <string name="only_admin">למנהלים בלבד</string>
     <string name="search">חיפוש</string>
     <string name="search_hint">אלבום, חודש או אדם</string>
     <string name="remove_filter">הסרת המסנן</string>
@@ -216,7 +217,7 @@
     <string name="new_device_why">אם זה נראה לא נכון, כדאי לשאול.</string>
     <string name="was_removed">%1$s הסיר את %2$s</string>
     <string name="and">%1$s ו־%2$s</string>
-    <string name="make_trip">להפוך את זה לטיול?</string>
+    <string name="make_album">להפוך את זה לאלבום?</string>
     <string name="head">מנהל ראשי</string>
     <string name="takeover">התקבלה בקשה להחלפה</string>
     <string name="take_over">להפוך למנהל ראשי</string>
@@ -259,11 +260,6 @@
         <item quantity="one">למחוק תמונה אחת עבור כולם?</item>
         <item quantity="two">למחוק שתי תמונות עבור כולם?</item>
         <item quantity="other">למחוק %1$d תמונות עבור כולם?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">תמונה אחת תיעלם אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.</item>
-        <item quantity="two">שתי תמונות ייעלמו אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.</item>
-        <item quantity="other">%1$d תמונות ייעלמו אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">מכשיר אחד</item>

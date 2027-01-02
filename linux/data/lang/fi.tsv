@@ -31,14 +31,15 @@ Info	Tiedot
 Rename	Nimeä uudelleen
 Take Off This Device	Poista tästä laitteesta
 This frees {0}. The family keeps “{1}”, and you can get it back.	Tämä vapauttaa {0}. ”{1}” säilyy perheellä, ja voit hakea sen takaisin.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} kuva häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} kuvaa häviää kaikilta. Ylläpitäjät voivat palauttaa albumin 30 päivän ajan.
 Delete “{}” for Everybody?	Poistetaanko ”{}” kaikilta?
+Pictures from others stay in the timeline.	Muiden kuvat jäävät aikajanalle.
+Cancel	Peruuta
+Only the Album	Vain albumi
+Album and My Pictures	Albumi ja omat kuvani
 More	Lisää
 Done	Valmis
 Name of the Album	Albumin nimi
 Get “{}” Back?	Haetaanko ”{}” takaisin?
-Cancel	Peruuta
 Get It	Hae
 %-d %B %Y	%-d. %B %Y
 Still Empty	Vielä tyhjä

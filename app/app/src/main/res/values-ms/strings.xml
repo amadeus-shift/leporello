@@ -4,7 +4,6 @@
     <string name="photos">Foto</string>
     <string name="albums">Album</string>
     <string name="family">Keluarga</string>
-    <string name="trip">Perjalanan</string>
     <string name="trip_end">Akhir %1$s</string>
     <string name="open">Buka</string>
     <string name="close">Tutup</string>
@@ -91,7 +90,7 @@
     <string name="delete">Padam</string>
     <string name="delete_why">Ia akan hilang untuk semua orang dalam keluarga.</string>
     <string name="new_album">Album baharu</string>
-    <string name="new_album_what">Perjalanan atau majlis</string>
+    <string name="new_album_what">Perjalanan, sambutan atau tema</string>
     <string name="album_name">Nama album</string>
     <string name="create_album">Cipta album</string>
     <string name="fits_date">Sepadan dengan tarikh</string>
@@ -113,6 +112,9 @@
     <string name="done">Selesai</string>
     <string name="more">Lagi</string>
     <string name="rename">Namakan semula</string>
+    <string name="give_up_why">Gambar orang lain kekal dalam garis masa.</string>
+    <string name="give_up">Album sahaja</string>
+    <string name="give_up_own">Album dan gambar saya</string>
     <string name="delete_album_ask">Padam “%1$s” untuk semua?</string>
     <string name="export">Eksport</string>
     <string name="export_what">Untuk dicetak atau disimpan</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Mengosongkan %1$s</string>
     <string name="drop_ask">Keluarkan daripada telefon ini?</string>
     <string name="drop_why">Ini mengosongkan %1$s. Keluarga kekal menyimpan “%2$s”, dan anda boleh mendapatkannya semula.</string>
-    <string name="only_admin">Sebagai pentadbir sahaja</string>
     <string name="search">Cari</string>
     <string name="search_hint">Album, bulan atau orang</string>
     <string name="remove_filter">Buang penapis</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">Jika rasa tidak kena, tanyalah.</string>
     <string name="was_removed">%1$s mengeluarkan %2$s</string>
     <string name="and">%1$s dan %2$s</string>
-    <string name="make_trip">Jadikan sebagai perjalanan?</string>
+    <string name="make_album">Jadikan sebagai album?</string>
     <string name="head">Ketua pentadbir</string>
     <string name="takeover">Pengambilalihan diminta</string>
     <string name="take_over">Jadi ketua pentadbir</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">Padam %1$d gambar untuk semua?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">%1$d gambar akan hilang untuk semua orang. Pentadbir boleh mengembalikan album selama 30 hari.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">%1$d peranti</item>

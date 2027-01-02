@@ -1,7 +1,6 @@
 photos	Foto
 albums	Album
 family	Keluarga
-trip	Perjalanan
 trip_end	Akhir %1$s
 open	Buka
 close	Tutup
@@ -88,7 +87,7 @@ share	Bagikan
 delete	Hapus
 delete_why	Akan hilang bagi semua orang di keluarga.
 new_album	Album baru
-new_album_what	Perjalanan atau acara
+new_album_what	Perjalanan, perayaan, atau tema
 album_name	Nama album
 create_album	Buat album
 fits_date	Cocok dengan tanggal
@@ -117,7 +116,6 @@ drop	Lepas dari ponsel ini
 drop_what	Mengosongkan %1$s
 drop_ask	Lepas dari ponsel ini?
 drop_why	Ini mengosongkan %1$s. Keluarga tetap menyimpan “%2$s”, dan kamu bisa mengambilnya lagi.
-only_admin	Hanya untuk admin
 search	Cari
 search_hint	Album, bulan, atau orang
 remove_filter	Hapus filter
@@ -206,7 +204,6 @@ new_device	%1$s punya perangkat baru
 new_device_why	Kalau terasa janggal, tanyakan.
 was_removed	%1$s mengeluarkan %2$s
 and	%1$s dan %2$s
-make_trip	Jadikan perjalanan?
 head	Admin utama
 takeover	Ada permintaan pengambilalihan
 take_over	Jadi admin utama
@@ -226,7 +223,6 @@ p_away.other	Tidak terlihat selama %1$d hari
 p_move.other	Pindahkan %1$d foto
 p_add.other	Tambahkan %1$d foto
 p_delete_ask.other	Hapus %1$d foto untuk semua?
-p_delete_album_why.other	%1$d foto hilang untuk semua orang. Admin bisa mengembalikan album selama 30 hari.
 p_devices.other	%1$d perangkat
 p_gone_in.other	Hilang selamanya dalam %1$d hari
 p_pages.other	%1$d halaman · A4 · hari demi hari
@@ -481,3 +477,10 @@ g_c1c100	Perbarui
 g_10814f	Sedang memperbarui. Setelah itu Leporello terbuka lagi.
 g_6982fd	Pembaruan tidak berhasil
 g_a61ab1	Lepas dari perangkat ini
+make_album	Jadikan album?
+give_up_why	Foto orang lain tetap ada di linimasa.
+give_up	Hanya album
+give_up_own	Album dan foto saya
+g_099d55	Foto orang lain tetap ada di linimasa.
+g_704d52	Hanya album
+g_dec841	Album dan foto saya

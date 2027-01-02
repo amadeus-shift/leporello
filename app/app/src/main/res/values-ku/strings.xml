@@ -4,7 +4,6 @@
     <string name="photos">Wêne</string>
     <string name="albums">Albûm</string>
     <string name="family">Malbat</string>
-    <string name="trip">Rêwîtî</string>
     <string name="trip_end">Dawiya %1$s</string>
     <string name="open">Veke</string>
     <string name="close">Bigire</string>
@@ -91,7 +90,7 @@
     <string name="delete">Jê bibe</string>
     <string name="delete_why">Ji bo her kesî di malbatê de winda dibin.</string>
     <string name="new_album">Albûma nû</string>
-    <string name="new_album_what">Rêwîtî an bûyer</string>
+    <string name="new_album_what">Rêwîtî, şahî an mijar</string>
     <string name="album_name">Navê albûmê</string>
     <string name="create_album">Albûm çêke</string>
     <string name="fits_date">Li dîrokê tê</string>
@@ -113,6 +112,9 @@
     <string name="done">Temam</string>
     <string name="more">Zêdetir</string>
     <string name="rename">Nav biguherîne</string>
+    <string name="give_up_why">Wêneyên kesên din di xêza demê de dimînin.</string>
+    <string name="give_up">Tenê album</string>
+    <string name="give_up_own">Album û wêneyên min</string>
     <string name="delete_album_ask">“%1$s” ji bo her kesî were jêbirin?</string>
     <string name="export">Derxistin</string>
     <string name="export_what">Ji bo çapkirinê an parastinê</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s cih vala dike</string>
     <string name="drop_ask">Ji vê telefonê were rakirin?</string>
     <string name="drop_why">Ev %1$s cih vala dike. Malbat “%2$s” diparêze, û tu dikarî wê vegerînî.</string>
-    <string name="only_admin">Tenê wek rêveber</string>
     <string name="search">Bigere</string>
     <string name="search_hint">Albûm, meh an kes</string>
     <string name="remove_filter">Parzûnê rake</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Ger şaş xuya dike, bipirse.</string>
     <string name="was_removed">%1$s %2$s derxist</string>
     <string name="and">%1$s û %2$s</string>
-    <string name="make_trip">Em vê bikin rêwîtî?</string>
+    <string name="make_album">Em vê bikin albûm?</string>
     <string name="head">Serrêveber</string>
     <string name="takeover">Wergirtina rolê hat xwestin</string>
     <string name="take_over">Bibe serrêveber</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d wêne ji bo her kesî were jêbirin?</item>
         <item quantity="other">%1$d wêne ji bo her kesî werin jêbirin?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d wêne ji bo her kesî winda dibe. Rêveber dikarin di nav 30 rojan de albûmê vegerînin.</item>
-        <item quantity="other">%1$d wêne ji bo her kesî winda dibin. Rêveber dikarin di nav 30 rojan de albûmê vegerînin.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d cîhaz</item>

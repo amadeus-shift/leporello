@@ -4,7 +4,6 @@
     <string name="photos">Fotky</string>
     <string name="albums">Albumy</string>
     <string name="family">Rodina</string>
-    <string name="trip">Výlet</string>
     <string name="trip_end">Koniec: %1$s</string>
     <string name="open">Otvoriť</string>
     <string name="close">Zavrieť</string>
@@ -91,7 +90,7 @@
     <string name="delete">Odstrániť</string>
     <string name="delete_why">Zmiznú všetkým v rodine.</string>
     <string name="new_album">Nový album</string>
-    <string name="new_album_what">Výlet alebo udalosť</string>
+    <string name="new_album_what">Výlet, oslava alebo téma</string>
     <string name="album_name">Názov albumu</string>
     <string name="create_album">Vytvoriť album</string>
     <string name="fits_date">Zodpovedá dátumu</string>
@@ -113,6 +112,9 @@
     <string name="done">Hotovo</string>
     <string name="more">Viac</string>
     <string name="rename">Premenovať</string>
+    <string name="give_up_why">Fotky ostatných zostanú na časovej osi.</string>
+    <string name="give_up">Len album</string>
+    <string name="give_up_own">Album a moje fotky</string>
     <string name="delete_album_ask">Odstrániť „%1$s“ všetkým?</string>
     <string name="export">Exportovať</string>
     <string name="export_what">Na tlač alebo na pamiatku</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Uvoľní %1$s</string>
     <string name="drop_ask">Odstrániť z tohto telefónu?</string>
     <string name="drop_why">Uvoľní sa %1$s. Rodina si „%2$s“ nechá a môžeš ho získať späť.</string>
-    <string name="only_admin">Len ako správca</string>
     <string name="search">Hľadať</string>
     <string name="search_hint">Album, mesiac alebo osoba</string>
     <string name="remove_filter">Zrušiť filter</string>
@@ -217,7 +218,7 @@
     <string name="new_device_why">Ak sa ti to nezdá, opýtaj sa.</string>
     <string name="was_removed">%1$s odstraňuje: %2$s</string>
     <string name="and">%1$s a %2$s</string>
-    <string name="make_trip">Urobiť z toho výlet?</string>
+    <string name="make_album">Urobiť z toho album?</string>
     <string name="head">Hlavný správca</string>
     <string name="takeover">Žiadosť o prevzatie</string>
     <string name="take_over">Stať sa hlavným správcom</string>
@@ -266,12 +267,6 @@
         <item quantity="few">Odstrániť %1$d fotky všetkým?</item>
         <item quantity="many">Odstrániť %1$d fotky všetkým?</item>
         <item quantity="other">Odstrániť %1$d fotiek všetkým?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d fotka zmizne všetkým. Správcovia môžu album 30 dní obnoviť.</item>
-        <item quantity="few">%1$d fotky zmiznú všetkým. Správcovia môžu album 30 dní obnoviť.</item>
-        <item quantity="many">%1$d fotky zmizne všetkým. Správcovia môžu album 30 dní obnoviť.</item>
-        <item quantity="other">%1$d fotiek zmizne všetkým. Správcovia môžu album 30 dní obnoviť.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d zariadenie</item>

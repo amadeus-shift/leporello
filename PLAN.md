@@ -62,8 +62,8 @@ Davor klärt die App selbst, worüber sie sich verbindet (entschieden am 31.12.2
 ### Fotos (Zeitleiste)
 
 - Nach Monaten, Neuestes oben. Zwei Finger ändern die Dichte.
-- Eine Reise ist ein eigener Block mit Titel, Titelbild und Zeitraum. Antippen klappt sie auf, **direkt in der Zeitleiste**. Aufgeklappt bleibt sie klar markiert: farbiger Buchrücken am Rand, getönter Grund, Kopf mit «Reise» und eine Schlusszeile «Ende Tessin».
-- Liegen viele Bilder dicht beieinander, fragt eine wegklickbare Karte: «Reise daraus machen?» Grundlage ist das Datum. Androids Bildauswahl entfernt den Ort.
+- Ein Album, dessen Bilder innert dreier Monate liegen (Reise, Fest), ist ein eigener Block mit Titel, Titelbild und Zeitraum. Liegen sie weiter auseinander (Oma, Garten), bleibt jedes Bild an seinem Tag und das Album steht nur unter «Alben». Antippen klappt sie auf, **direkt in der Zeitleiste**. Aufgeklappt bleibt sie klar markiert: farbiger Buchrücken am Rand, getönter Grund, Kopf mit «Album» und eine Schlusszeile «Ende Tessin».
+- Liegen viele Bilder dicht beieinander, fragt eine wegklickbare Karte: «Album daraus machen?» Grundlage ist das Datum. Androids Bildauswahl entfernt den Ort.
 
 ### Neu dabei
 
@@ -241,7 +241,7 @@ Der eigene Teil kommt zuerst. Volla Cloud folgt, sobald Volla einen Dienst mit 0
 ### Netze
 
 - Ein **Familien-Netz**: Mitglieder, Albenliste, Schlüssel.
-- **Ein Netz pro Album** für dessen Fotos. Nur so wird Platz wirklich frei: Löscht ein Admin ein Album, löschen alle Geräte nach 30 Tagen dieses Netz; «Vom Handy nehmen» löscht es nur auf einem.
+- **Ein Netz pro Album** für dessen Fotos. Nur so wird Platz wirklich frei: «Vom Handy nehmen» löscht es auf einem Gerät.
 - Fotos ohne Album kommen in ein Netz pro Jahr.
 - Ein Foto in ein anderes Album zu verschieben heisst, es dort neu abzulegen.
 - **Ein** Regelwerk für alle Netze (31.12.2026): Das Familien-Netz nennt in seinen Eigenschaften die Gründerin, und jedes Gerät weist sich mit einer Kette von Bestätigungen aus. Ein Album-Netz hat keine Gründerin; sein Kennwort reist nur verschlüsselt in der Familie.
@@ -297,7 +297,7 @@ Der QR-Code enthält Netzwerk-Kennwort und einen Einmal-Ausweis, abgeleitet aus 
 |---|---|---|
 | Betreiber des Vermittlungsservers | IP-Adressen und Zeiten sehen | Inhalte lesen |
 | Finder eines gesperrten Handys | nichts | — |
-| Familienmitglied | alles sehen, weitergeben, alle Bilder ordnen, andere einladen und entfernen | fremde Bilder für alle löschen |
+| Familienmitglied | alles sehen, weitergeben, alle Bilder ordnen, eigene Alben löschen, andere einladen und entfernen | fremde Bilder für alle löschen |
 | Entferntes Mitglied | behalten, was es hat | Neues sehen |
 | Künftiger Quantencomputer | Unterschriften fälschen | aufgezeichnete Inhalte lesen |
 
@@ -319,11 +319,12 @@ Entschieden am 30.12.2026:
 | Was | Wer |
 |---|---|
 | Ein Foto oder Video | wer es hineingelegt hat, oder ein Admin |
-| Ein ganzes Album | ein Admin; 30 Tage Papierkorb |
+| Ein Album | wer es erstellt hat, oder ein Admin |
 
 - **Haupt-Admin** ist, wer die Familie gegründet hat. Er kann weitere Admins festlegen (siehe «Admins»).
 - Die Regeln im Netz prüfen das, nicht nur die Oberfläche.
-- Ein einzelnes Bild wird überall ausgeblendet, sein Platz bleibt belegt. Frei wird er erst, wenn das ganze Album gelöscht wird. Auch neue Mitglieder laden die ausgeblendeten Bilder verschlüsselt mit.
+- **Album löschen** (entschieden am 02.01.2027): Die App fragt «Nur das Album» oder «Album und meine Bilder». Fremde Bilder bleiben immer, in der Zeitleiste. Eigene liegen 30 Tage im Papierkorb, das Album selbst kommt nicht zurück. Was Admins mit 0.1.5 und älter gelöscht haben, bleibt samt Papierkorb gültig.
+- Ein einzelnes Bild wird überall ausgeblendet, sein Platz bleibt belegt. Frei wird er derzeit nicht mehr, weil beim Löschen eines Albums fremde Bilder bleiben. Auch neue Mitglieder laden die ausgeblendeten Bilder verschlüsselt mit.
 - **Papierkorb für Bilder** (gewünscht am 02.01.2027): Gelöschte Bilder lassen sich 30 Tage lang zurückholen, mit allen Kommentaren, von denen, die sie löschen dürfen: wer sie hineingelegt hat und die Admins. Zusammen Gelöschtes kommt zusammen zurück.
 - **Ordnen dürfen alle Mitglieder** (entschieden am 30.12.2026), auch Bilder von anderen. Verschieben ist kein Löschen: Im alten Album verschwindet ein Bild erst, wenn es im neuen wirklich da ist. Das prüft jedes Gerät selbst.
 - **Offen (Technik):** Beim Verschieben wird ein Bild neu abgelegt. Wer es ursprünglich hineingelegt und wer kommentiert hat, muss dabei nachweisbar erhalten bleiben.

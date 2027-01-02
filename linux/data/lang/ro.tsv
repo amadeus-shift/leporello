@@ -31,14 +31,15 @@ Info	Informații
 Rename	Redenumește
 Take Off This Device	Scoate de pe acest dispozitiv
 This frees {0}. The family keeps “{1}”, and you can get it back.	Se eliberează {0}. Familia păstrează „{1}” și îl poți aduce înapoi.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} poză dispare pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} de poze dispar pentru toți. Administratorii pot aduce albumul înapoi timp de 30 de zile.
 Delete “{}” for Everybody?	Ștergi „{}” pentru toți?
+Pictures from others stay in the timeline.	Pozele celorlalți rămân în cronologie.
+Cancel	Anulează
+Only the Album	Doar albumul
+Album and My Pictures	Albumul și pozele mele
 More	Mai multe
 Done	Gata
 Name of the Album	Numele albumului
 Get “{}” Back?	Aduci înapoi „{}”?
-Cancel	Anulează
 Get It	Adu înapoi
 %-d %B %Y	%-d %B %Y
 Still Empty	Încă gol

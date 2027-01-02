@@ -31,14 +31,15 @@ Info	معلومات
 Rename	إعادة التسمية
 Take Off This Device	إزالة من هذا الجهاز
 This frees {0}. The family keeps “{1}”, and you can get it back.	سيتحرّر {0}. تحتفظ العائلة بـ«{1}»، ويمكنك استرجاعه.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	ستختفي صورة واحدة لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	ستختفي {} صورة لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.
 Delete “{}” for Everybody?	حذف «{}» للجميع؟
+Pictures from others stay in the timeline.	تبقى صور الآخرين في الخط الزمني.
+Cancel	إلغاء
+Only the Album	الألبوم فقط
+Album and My Pictures	الألبوم وصوري
 More	المزيد
 Done	تم
 Name of the Album	اسم الألبوم
 Get “{}” Back?	استرجاع «{}»؟
-Cancel	إلغاء
 Get It	استرجاع
 %-d %B %Y	%-d %B %Y
 Still Empty	ما زال فارغًا

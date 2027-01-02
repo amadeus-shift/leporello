@@ -4,7 +4,6 @@
     <string name="photos">Suratlar</string>
     <string name="albums">Albomlar</string>
     <string name="family">Oila</string>
-    <string name="trip">Sayohat</string>
     <string name="trip_end">Oxiri: %1$s</string>
     <string name="open">Ochish</string>
     <string name="close">Yopish</string>
@@ -91,7 +90,7 @@
     <string name="delete">Oʻchirish</string>
     <string name="delete_why">Ular oiladagi hamma uchun yoʻqoladi.</string>
     <string name="new_album">Yangi albom</string>
-    <string name="new_album_what">Sayohat yoki voqea</string>
+    <string name="new_album_what">Sayohat, bayram yoki mavzu</string>
     <string name="album_name">Albom nomi</string>
     <string name="create_album">Albom yaratish</string>
     <string name="fits_date">Sanaga mos</string>
@@ -113,6 +112,9 @@
     <string name="done">Tayyor</string>
     <string name="more">Yana</string>
     <string name="rename">Nomini oʻzgartirish</string>
+    <string name="give_up_why">Boshqalarning suratlari vaqt tasmasida qoladi.</string>
+    <string name="give_up">Faqat albom</string>
+    <string name="give_up_own">Albom va mening suratlarim</string>
     <string name="delete_album_ask">“%1$s” hamma uchun oʻchirilsinmi?</string>
     <string name="export">Eksport qilish</string>
     <string name="export_what">Chop etish yoki saqlash uchun</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s boʻshatadi</string>
     <string name="drop_ask">Bu telefondan olib tashlansinmi?</string>
     <string name="drop_why">Bu %1$s joy boʻshatadi. “%2$s” oilada qoladi va uni qaytarib olishingiz mumkin.</string>
-    <string name="only_admin">Faqat administrator uchun</string>
     <string name="search">Qidirish</string>
     <string name="search_hint">Albom, oy yoki odam</string>
     <string name="remove_filter">Filtrni olib tashlash</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Shubhali tuyulsa, soʻrab koʻring.</string>
     <string name="was_removed">%1$s %2$s foydalanuvchisini chiqardi</string>
     <string name="and">%1$s va %2$s</string>
-    <string name="make_trip">Buni sayohat qilamizmi?</string>
+    <string name="make_album">Buni albom qilamizmi?</string>
     <string name="head">Bosh administrator</string>
     <string name="takeover">Rolni olish soʻraldi</string>
     <string name="take_over">Bosh administrator boʻlish</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d ta rasm hamma uchun oʻchirilsinmi?</item>
         <item quantity="other">%1$d ta rasm hamma uchun oʻchirilsinmi?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d ta rasm hamma uchun yoʻqoladi. Administratorlar albomni 30 kun ichida qaytarishi mumkin.</item>
-        <item quantity="other">%1$d ta rasm hamma uchun yoʻqoladi. Administratorlar albomni 30 kun ichida qaytarishi mumkin.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d ta qurilma</item>

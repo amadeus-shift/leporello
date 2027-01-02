@@ -3,7 +3,6 @@
     <string name="photos">Photos</string>
     <string name="albums">Albums</string>
     <string name="family">Family</string>
-    <string name="trip">Trip</string>
     <string name="trip_end">End of %1$s</string>
     <string name="open">Open</string>
     <string name="close">Close</string>
@@ -90,7 +89,7 @@
     <string name="delete">Delete</string>
     <string name="delete_why">They disappear for everyone in the family.</string>
     <string name="new_album">New album</string>
-    <string name="new_album_what">Trip or occasion</string>
+    <string name="new_album_what">Trip, celebration or theme</string>
     <string name="album_name">Name of the album</string>
     <string name="create_album">Create album</string>
     <string name="fits_date">Fits the date</string>
@@ -112,6 +111,9 @@
     <string name="done">Done</string>
     <string name="more">More</string>
     <string name="rename">Rename</string>
+    <string name="give_up_why">Pictures from others stay in the timeline.</string>
+    <string name="give_up">Only the album</string>
+    <string name="give_up_own">Album and my pictures</string>
     <string name="delete_album_ask">Delete “%1$s” for everyone?</string>
     <string name="export">Export</string>
     <string name="export_what">To print or to keep</string>
@@ -119,7 +121,6 @@
     <string name="drop_what">Frees %1$s</string>
     <string name="drop_ask">Take off this phone?</string>
     <string name="drop_why">This frees %1$s. The family keeps “%2$s”, and you can get it back.</string>
-    <string name="only_admin">Only as admin</string>
     <string name="search">Search</string>
     <string name="search_hint">Album, month or person</string>
     <string name="remove_filter">Remove filter</string>
@@ -216,7 +217,7 @@
     <string name="new_device_why">If that seems wrong, ask.</string>
     <string name="was_removed">%1$s removed %2$s</string>
     <string name="and">%1$s and %2$s</string>
-    <string name="make_trip">Make a trip of it?</string>
+    <string name="make_album">Make an album of it?</string>
     <string name="head">Head admin</string>
     <string name="takeover">Takeover requested</string>
     <string name="take_over">Become head admin</string>
@@ -253,10 +254,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Delete %1$d picture for everyone?</item>
         <item quantity="other">Delete %1$d pictures for everyone?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d picture disappears for everyone. Admins can bring the album back for 30 days.</item>
-        <item quantity="other">%1$d pictures disappear for everyone. Admins can bring the album back for 30 days.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d device</item>

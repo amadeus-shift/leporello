@@ -31,14 +31,15 @@ Info	資料
 Rename	改名
 Take Off This Device	由呢部裝置拎走
 This frees {0}. The family keeps “{1}”, and you can get it back.	會騰出{0}。屋企人仲留住「{1}」，你可以隨時攞返。
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} 張相會喺大家嗰度消失。管理員喺30日內可以攞返本相簿。
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} 張相會喺大家嗰度消失。管理員喺30日內可以攞返本相簿。
 Delete “{}” for Everybody?	幫大家刪除「{}」？
+Pictures from others stay in the timeline.	其他人嘅相片會留喺時間軸。
+Cancel	取消
+Only the Album	淨係相簿
+Album and My Pictures	相簿同我嘅相片
 More	更多
 Done	完成
 Name of the Album	相簿名
 Get “{}” Back?	攞返「{}」？
-Cancel	取消
 Get It	攞返
 %-d %B %Y	%Y年%-m月%-d日
 Still Empty	仲係空嘅

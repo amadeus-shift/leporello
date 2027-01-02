@@ -164,3 +164,6 @@ g_c1c100	Actualisar
 g_10814f	Vegn actualisà. Suenter s'avra Leporello da nov.
 g_6982fd	L’actualisaziun n’è betg reussida
 g_a61ab1	Prender da quest apparat
+g_099d55	Las fotos dals auters restan en la cronologia.
+g_704d52	Mo l’album
+g_dec841	L’album e mias fotos

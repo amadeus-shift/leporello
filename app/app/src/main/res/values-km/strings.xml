@@ -4,7 +4,6 @@
     <string name="photos">រូបថត</string>
     <string name="albums">អាល់ប៊ុម</string>
     <string name="family">គ្រួសារ</string>
-    <string name="trip">ដំណើរកម្សាន្ត</string>
     <string name="trip_end">ចប់ %1$s</string>
     <string name="open">បើក</string>
     <string name="close">បិទ</string>
@@ -91,7 +90,7 @@
     <string name="delete">លុប</string>
     <string name="delete_why">វានឹងបាត់ពីគ្រប់គ្នាក្នុងគ្រួសារ។</string>
     <string name="new_album">អាល់ប៊ុមថ្មី</string>
-    <string name="new_album_what">ដំណើរ ឬពិធីបុណ្យ</string>
+    <string name="new_album_what">ដំណើរ ពិធីបុណ្យ ឬប្រធានបទ</string>
     <string name="album_name">ឈ្មោះអាល់ប៊ុម</string>
     <string name="create_album">បង្កើតអាល់ប៊ុម</string>
     <string name="fits_date">ត្រូវនឹងកាលបរិច្ឆេទ</string>
@@ -113,6 +112,9 @@
     <string name="done">រួចរាល់</string>
     <string name="more">ច្រើនទៀត</string>
     <string name="rename">ប្ដូរឈ្មោះ</string>
+    <string name="give_up_why">រូបភាពរបស់អ្នកដទៃនៅតែមានក្នុងបន្ទាត់ពេលវេលា។</string>
+    <string name="give_up">តែអាល់ប៊ុម</string>
+    <string name="give_up_own">អាល់ប៊ុម និងរូបភាពរបស់ខ្ញុំ</string>
     <string name="delete_album_ask">លុប «%1$s» សម្រាប់គ្រប់គ្នា?</string>
     <string name="export">នាំចេញ</string>
     <string name="export_what">ដើម្បីបោះពុម្ព ឬទុក</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">បានទំនេរ %1$s</string>
     <string name="drop_ask">ដកចេញពីទូរសព្ទនេះ?</string>
     <string name="drop_why">វាធ្វើឱ្យទំនេរ %1$s។ គ្រួសាររក្សា «%2$s» ហើយអ្នកអាចយកវាមកវិញបាន។</string>
-    <string name="only_admin">តែអ្នកគ្រប់គ្រង</string>
     <string name="search">ស្វែងរក</string>
     <string name="search_hint">អាល់ប៊ុម ខែ ឬមនុស្ស</string>
     <string name="remove_filter">ដកតម្រងចេញ</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">បើមើលទៅខុស សូមសួរ។</string>
     <string name="was_removed">%1$s បានដក %2$s ចេញ</string>
     <string name="and">%1$s និង %2$s</string>
-    <string name="make_trip">ធ្វើវាជាដំណើរកម្សាន្ត?</string>
+    <string name="make_album">ធ្វើវាជាអាល់ប៊ុម?</string>
     <string name="head">អ្នកគ្រប់គ្រងចម្បង</string>
     <string name="takeover">បានស្នើទទួលតំណែង</string>
     <string name="take_over">ធ្វើជាអ្នកគ្រប់គ្រងចម្បង</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">លុបរូបភាព %1$d សម្រាប់គ្រប់គ្នា?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">រូបភាព %1$d បាត់ពីគ្រប់គ្នា។ អ្នកគ្រប់គ្រងអាចយកអាល់ប៊ុមមកវិញក្នុង 30 ថ្ងៃ។</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">ឧបករណ៍ %1$d</item>

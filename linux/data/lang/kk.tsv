@@ -31,14 +31,15 @@ Info	Ақпарат
 Rename	Атын өзгерту
 Take Off This Device	Осы құрылғыдан алып тастау
 This frees {0}. The family keeps “{1}”, and you can get it back.	Бұл {0} босатады. «{1}» отбасында қалады және оны қайтара аласыз.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} сурет барлығынан жоғалады. Әкімшілер альбомды 30 күн ішінде қайтара алады.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} сурет барлығынан жоғалады. Әкімшілер альбомды 30 күн ішінде қайтара алады.
 Delete “{}” for Everybody?	«{}» барлығынан жойылсын ба?
+Pictures from others stay in the timeline.	Басқалардың суреттері уақыт желісінде қалады.
+Cancel	Бас тарту
+Only the Album	Тек альбом
+Album and My Pictures	Альбом және менің суреттерім
 More	Тағы
 Done	Дайын
 Name of the Album	Альбом атауы
 Get “{}” Back?	«{}» қайтарылсын ба?
-Cancel	Бас тарту
 Get It	Жүктеп алу
 %-d %B %Y	%Y ж. %-d %B
 Still Empty	Әзірге бос

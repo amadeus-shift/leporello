@@ -31,14 +31,15 @@ Info	Thông tin
 Rename	Đổi tên
 Take Off This Device	Gỡ khỏi thiết bị này
 This frees {0}. The family keeps “{1}”, and you can get it back.	Việc này giải phóng {0}. Gia đình vẫn giữ “{1}” và bạn có thể tải lại.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ảnh sẽ biến mất với mọi người. Quản trị viên có thể khôi phục album trong 30 ngày.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ảnh sẽ biến mất với mọi người. Quản trị viên có thể khôi phục album trong 30 ngày.
 Delete “{}” for Everybody?	Xóa “{}” cho mọi người?
+Pictures from others stay in the timeline.	Ảnh của người khác vẫn ở trong dòng thời gian.
+Cancel	Hủy
+Only the Album	Chỉ album
+Album and My Pictures	Album và ảnh của tôi
 More	Thêm
 Done	Xong
 Name of the Album	Tên album
 Get “{}” Back?	Tải lại “{}”?
-Cancel	Hủy
 Get It	Tải về
 %-d %B %Y	%-d %B, %Y
 Still Empty	Còn trống

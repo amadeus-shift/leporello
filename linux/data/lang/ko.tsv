@@ -31,14 +31,15 @@ Info	정보
 Rename	이름 바꾸기
 Take Off This Device	이 기기에서 빼기
 This frees {0}. The family keeps “{1}”, and you can get it back.	{0}가 확보돼요. ‘{1}’ 앨범은 가족에게 남고 다시 가져올 수 있어요.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	사진 {}장이 모두에게서 사라져요. 관리자는 30일 동안 앨범을 복원할 수 있어요.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	사진 {}장이 모두에게서 사라져요. 관리자는 30일 동안 앨범을 복원할 수 있어요.
 Delete “{}” for Everybody?	모두에게서 ‘{}’ 삭제할까요?
+Pictures from others stay in the timeline.	다른 사람의 사진은 타임라인에 남습니다.
+Cancel	취소
+Only the Album	앨범만
+Album and My Pictures	앨범과 내 사진
 More	더보기
 Done	완료
 Name of the Album	앨범 이름
 Get “{}” Back?	‘{}’ 다시 가져올까요?
-Cancel	취소
 Get It	가져오기
 %-d %B %Y	%Y년 %-m월 %-d일
 Still Empty	아직 비어 있어요

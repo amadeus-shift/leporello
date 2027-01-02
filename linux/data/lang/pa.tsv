@@ -31,14 +31,15 @@ Info	ਜਾਣਕਾਰੀ
 Rename	ਨਾਂ ਬਦਲੋ
 Take Off This Device	ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਹਟਾਓ
 This frees {0}. The family keeps “{1}”, and you can get it back.	ਇਸ ਨਾਲ {0} ਥਾਂ ਖਾਲੀ ਹੋਵੇਗੀ। ਪਰਿਵਾਰ ਕੋਲ “{1}” ਰਹੇਗੀ ਤੇ ਤੁਸੀਂ ਇਸ ਨੂੰ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹੋ।
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ਤਸਵੀਰ ਸਭ ਲਈ ਗ਼ਾਇਬ ਹੋ ਜਾਵੇਗੀ। ਐਡਮਿਨ 30 ਦਿਨਾਂ ਤੱਕ ਐਲਬਮ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹਨ।
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ਤਸਵੀਰਾਂ ਸਭ ਲਈ ਗ਼ਾਇਬ ਹੋ ਜਾਣਗੀਆਂ। ਐਡਮਿਨ 30 ਦਿਨਾਂ ਤੱਕ ਐਲਬਮ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹਨ।
 Delete “{}” for Everybody?	ਸਭ ਲਈ “{}” ਮਿਟਾਉਣਾ ਹੈ?
+Pictures from others stay in the timeline.	ਦੂਜਿਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਟਾਈਮਲਾਈਨ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।
+Cancel	ਰੱਦ ਕਰੋ
+Only the Album	ਸਿਰਫ਼ ਐਲਬਮ
+Album and My Pictures	ਐਲਬਮ ਅਤੇ ਮੇਰੀਆਂ ਤਸਵੀਰਾਂ
 More	ਹੋਰ
 Done	ਹੋ ਗਿਆ
 Name of the Album	ਐਲਬਮ ਦਾ ਨਾਂ
 Get “{}” Back?	“{}” ਵਾਪਸ ਲਿਆਉਣੀ ਹੈ?
-Cancel	ਰੱਦ ਕਰੋ
 Get It	ਲਿਆਓ
 %-d %B %Y	%-d %B %Y
 Still Empty	ਅਜੇ ਖਾਲੀ

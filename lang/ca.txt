@@ -1,7 +1,6 @@
 photos	Fotos
 albums	Àlbums
 family	Família
-trip	Viatge
 trip_end	Final de %1$s
 open	Obre
 close	Tanca
@@ -88,7 +87,7 @@ share	Comparteix
 delete	Suprimeix
 delete_why	Desapareixen per a tota la família.
 new_album	Àlbum nou
-new_album_what	Viatge o ocasió
+new_album_what	Viatge, festa o tema
 album_name	Nom de l’àlbum
 create_album	Crea l’àlbum
 fits_date	Coincideix la data
@@ -117,7 +116,6 @@ drop	Treu d’aquest telèfon
 drop_what	Allibera %1$s
 drop_ask	Vols treure’l d’aquest telèfon?
 drop_why	Això allibera %1$s. La família conserva «%2$s» i el pots recuperar.
-only_admin	Només com a administrador
 search	Cerca
 search_hint	Àlbum, mes o persona
 remove_filter	Elimina el filtre
@@ -208,7 +206,6 @@ new_device	%1$s té un dispositiu nou
 new_device_why	Si et sembla estrany, pregunta-ho.
 was_removed	%1$s ha tret %2$s
 and	%1$s i %2$s
-make_trip	En fem un viatge?
 head	Administrador principal
 takeover	S’ha demanat el relleu
 take_over	Fes-te administrador principal
@@ -240,9 +237,6 @@ p_add.other	Afegeix %1$d fotos
 p_delete_ask.one	Vols suprimir %1$d foto per a tothom?
 p_delete_ask.many	Vols suprimir %1$d fotos per a tothom?
 p_delete_ask.other	Vols suprimir %1$d fotos per a tothom?
-p_delete_album_why.one	%1$d foto desapareix per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.
-p_delete_album_why.many	%1$d fotos desapareixen per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.
-p_delete_album_why.other	%1$d fotos desapareixen per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.
 p_devices.one	%1$d dispositiu
 p_devices.many	%1$d dispositius
 p_devices.other	%1$d dispositius
@@ -525,3 +519,10 @@ g_c1c100	Actualitza
 g_10814f	S’està actualitzant. Després Leporello es tornarà a obrir.
 g_6982fd	L’actualització no ha funcionat
 g_a61ab1	Treu d’aquest dispositiu
+make_album	En fem un àlbum?
+give_up_why	Les fotos dels altres es queden a la cronologia.
+give_up	Només l’àlbum
+give_up_own	L’àlbum i les meves fotos
+g_099d55	Les fotos dels altres es queden a la cronologia.
+g_704d52	Només l’àlbum
+g_dec841	L’àlbum i les meves fotos

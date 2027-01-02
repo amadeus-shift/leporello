@@ -4,7 +4,6 @@
     <string name="photos">Լուսանկարներ</string>
     <string name="albums">Ալբոմներ</string>
     <string name="family">Ընտանիք</string>
-    <string name="trip">Ճամփորդություն</string>
     <string name="trip_end">Ավարտ՝ %1$s</string>
     <string name="open">Բացել</string>
     <string name="close">Փակել</string>
@@ -91,7 +90,7 @@
     <string name="delete">Ջնջել</string>
     <string name="delete_why">Դրանք կանհետանան ընտանիքի բոլոր անդամների մոտ։</string>
     <string name="new_album">Նոր ալբոմ</string>
-    <string name="new_album_what">Ճամփորդություն կամ առիթ</string>
+    <string name="new_album_what">Ճամփորդություն, տոն կամ թեմա</string>
     <string name="album_name">Ալբոմի անունը</string>
     <string name="create_album">Ստեղծել ալբոմ</string>
     <string name="fits_date">Համապատասխանում է ամսաթվին</string>
@@ -113,6 +112,9 @@
     <string name="done">Պատրաստ է</string>
     <string name="more">Ավելին</string>
     <string name="rename">Վերանվանել</string>
+    <string name="give_up_why">Մյուսների լուսանկարները մնում են ժամանակագրությունում։</string>
+    <string name="give_up">Միայն ալբոմը</string>
+    <string name="give_up_own">Ալբոմը և իմ լուսանկարները</string>
     <string name="delete_album_ask">Ջնջե՞լ «%1$s»-ը բոլորի համար։</string>
     <string name="export">Արտահանել</string>
     <string name="export_what">Տպելու կամ պահելու համար</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Կազատի %1$s</string>
     <string name="drop_ask">Հանե՞լ այս հեռախոսից։</string>
     <string name="drop_why">Կազատվի %1$s։ «%2$s»-ը կմնա ընտանիքում, և կարող ես հետ բերել։</string>
-    <string name="only_admin">Միայն ադմինի համար</string>
     <string name="search">Որոնել</string>
     <string name="search_hint">Ալբոմ, ամիս կամ մարդ</string>
     <string name="remove_filter">Հեռացնել զտիչը</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Եթե տարօրինակ է թվում, հարցրու։</string>
     <string name="was_removed">%1$s հեռացրեց %2$s օգտատիրոջը</string>
     <string name="and">%1$s և %2$s</string>
-    <string name="make_trip">Դարձնե՞լ ճամփորդություն։</string>
+    <string name="make_album">Դարձնե՞լ ալբոմ։</string>
     <string name="head">Գլխավոր ադմին</string>
     <string name="takeover">Խնդրվել է փոխանցում</string>
     <string name="take_over">Դառնալ գլխավոր ադմին</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Ջնջե՞լ %1$d նկար բոլորի համար։</item>
         <item quantity="other">Ջնջե՞լ %1$d նկար բոլորի համար։</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d նկար կանհետանա բոլորի մոտ։ Ադմինները կարող են 30 օրվա ընթացքում վերականգնել ալբոմը։</item>
-        <item quantity="other">%1$d նկար կանհետանա բոլորի մոտ։ Ադմինները կարող են 30 օրվա ընթացքում վերականգնել ալբոմը։</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d սարք</item>

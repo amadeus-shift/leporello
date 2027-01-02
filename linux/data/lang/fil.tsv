@@ -31,14 +31,15 @@ Info	Impormasyon
 Rename	Palitan ang pangalan
 Take Off This Device	Alisin sa device na ito
 This frees {0}. The family keeps “{1}”, and you can get it back.	Magbabakante ito ng {0}. Nasa pamilya pa rin ang “{1}”, at puwede mo itong kunin ulit.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.
 Delete “{}” for Everybody?	I-delete ang “{}” para sa lahat?
+Pictures from others stay in the timeline.	Mananatili sa timeline ang mga larawan ng iba.
+Cancel	Kanselahin
+Only the Album	Ang album lang
+Album and My Pictures	Album at mga larawan ko
 More	Higit pa
 Done	Tapos na
 Name of the Album	Pangalan ng album
 Get “{}” Back?	Kunin ulit ang “{}”?
-Cancel	Kanselahin
 Get It	Kunin
 %-d %B %Y	%B %-d, %Y
 Still Empty	Wala pang laman

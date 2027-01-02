@@ -4,7 +4,6 @@
     <string name="photos">Billeder</string>
     <string name="albums">Album</string>
     <string name="family">Familie</string>
-    <string name="trip">Rejse</string>
     <string name="trip_end">Slut på %1$s</string>
     <string name="open">Åbn</string>
     <string name="close">Luk</string>
@@ -91,7 +90,7 @@
     <string name="delete">Slet</string>
     <string name="delete_why">De forsvinder for alle i familien.</string>
     <string name="new_album">Nyt album</string>
-    <string name="new_album_what">Rejse eller anledning</string>
+    <string name="new_album_what">Rejse, fest eller tema</string>
     <string name="album_name">Albummets navn</string>
     <string name="create_album">Opret album</string>
     <string name="fits_date">Passer til datoen</string>
@@ -113,6 +112,9 @@
     <string name="done">Færdig</string>
     <string name="more">Mere</string>
     <string name="rename">Omdøb</string>
+    <string name="give_up_why">De andres billeder bliver på tidslinjen.</string>
+    <string name="give_up">Kun albummet</string>
+    <string name="give_up_own">Albummet og mine billeder</string>
     <string name="delete_album_ask">Slet “%1$s” for alle?</string>
     <string name="export">Eksportér</string>
     <string name="export_what">Til print eller til at gemme</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Frigør %1$s</string>
     <string name="drop_ask">Fjern fra denne telefon?</string>
     <string name="drop_why">Det frigør %1$s. Familien beholder “%2$s”, og du kan hente det igen.</string>
-    <string name="only_admin">Kun som administrator</string>
     <string name="search">Søg</string>
     <string name="search_hint">Album, måned eller person</string>
     <string name="remove_filter">Fjern filter</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Spørg, hvis det virker forkert.</string>
     <string name="was_removed">%1$s har fjernet %2$s</string>
     <string name="and">%1$s og %2$s</string>
-    <string name="make_trip">Skal det være en rejse?</string>
+    <string name="make_album">Skal det være et album?</string>
     <string name="head">Hovedadministrator</string>
     <string name="takeover">Overtagelse ønsket</string>
     <string name="take_over">Bliv hovedadministrator</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Slet %1$d billede for alle?</item>
         <item quantity="other">Slet %1$d billeder for alle?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d billede forsvinder for alle. Administratorer kan hente albummet tilbage i 30 dage.</item>
-        <item quantity="other">%1$d billeder forsvinder for alle. Administratorer kan hente albummet tilbage i 30 dage.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d enhed</item>

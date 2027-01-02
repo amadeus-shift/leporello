@@ -31,14 +31,15 @@ Info	তথ্য
 Rename	নাম সলনি কৰক
 Take Off This Device	এই ডিভাইচৰ পৰা আঁতৰাওক
 This frees {0}. The family keeps “{1}”, and you can get it back.	ইয়াৰ ফলত {0} ঠাই খালী হ’ব। পৰিয়ালৰ ওচৰত “{1}” থাকিব, আপুনি আকৌ ঘূৰাই আনিব পাৰিব।
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{}খন ছবি সকলোৰে পৰা নোহোৱা হ’ব। এডমিনসকলে ৩০ দিনলৈ এলবামটো ঘূৰাই আনিব পাৰিব।
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{}খন ছবি সকলোৰে পৰা নোহোৱা হ’ব। এডমিনসকলে ৩০ দিনলৈ এলবামটো ঘূৰাই আনিব পাৰিব।
 Delete “{}” for Everybody?	সকলোৰে বাবে “{}” মচিবনে?
+Pictures from others stay in the timeline.	আনৰ ছবিবোৰ টাইমলাইনত থাকিব।
+Cancel	বাতিল কৰক
+Only the Album	কেৱল এলবামটো
+Album and My Pictures	এলবাম আৰু মোৰ ছবি
 More	অধিক
 Done	হৈ গ’ল
 Name of the Album	এলবামৰ নাম
 Get “{}” Back?	“{}” ঘূৰাই আনিবনে?
-Cancel	বাতিল কৰক
 Get It	লৈ আনক
 %-d %B %Y	%-d %B %Y
 Still Empty	এতিয়াও খালী

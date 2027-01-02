@@ -1,7 +1,6 @@
 photos	Fotoattēli
 albums	Albumi
 family	Ģimene
-trip	Ceļojums
 trip_end	Beigas: %1$s
 open	Atvērt
 close	Aizvērt
@@ -88,7 +87,7 @@ share	Kopīgot
 delete	Dzēst
 delete_why	Tie pazudīs visiem ģimenē.
 new_album	Jauns albums
-new_album_what	Ceļojums vai notikums
+new_album_what	Ceļojums, svētki vai temats
 album_name	Albuma nosaukums
 create_album	Izveidot albumu
 fits_date	Atbilst datumam
@@ -117,7 +116,6 @@ drop	Noņemt no šī tālruņa
 drop_what	Atbrīvos %1$s
 drop_ask	Noņemt no šī tālruņa?
 drop_why	Tas atbrīvos %1$s. Ģimene patur “%2$s”, un tu varēsi to atgūt.
-only_admin	Tikai administratoram
 search	Meklēt
 search_hint	Albums, mēnesis vai cilvēks
 remove_filter	Noņemt filtru
@@ -208,7 +206,6 @@ new_device	%1$s: jauna ierīce
 new_device_why	Ja tas šķiet aizdomīgi, pajautā.
 was_removed	%1$s izņēma: %2$s
 and	%1$s un %2$s
-make_trip	Veidot no tā ceļojumu?
 head	Galvenais administrators
 takeover	Pieprasīta pārņemšana
 take_over	Kļūt par galveno administratoru
@@ -240,9 +237,6 @@ p_add.other	Pievienot %1$d attēlus
 p_delete_ask.zero	Dzēst %1$d attēlu visiem?
 p_delete_ask.one	Dzēst %1$d attēlu visiem?
 p_delete_ask.other	Dzēst %1$d attēlus visiem?
-p_delete_album_why.zero	%1$d attēlu pazudīs visiem. Administratori var atjaunot albumu 30 dienas.
-p_delete_album_why.one	%1$d attēls pazudīs visiem. Administratori var atjaunot albumu 30 dienas.
-p_delete_album_why.other	%1$d attēli pazudīs visiem. Administratori var atjaunot albumu 30 dienas.
 p_devices.zero	%1$d ierīču
 p_devices.one	%1$d ierīce
 p_devices.other	%1$d ierīces
@@ -525,3 +519,10 @@ g_c1c100	Atjaunināt
 g_10814f	Notiek atjaunināšana. Pēc tam Leporello atvērsies no jauna.
 g_6982fd	Atjaunināt neizdevās
 g_a61ab1	Noņemt no šīs ierīces
+make_album	Veidot no tā albumu?
+give_up_why	Citu attēli paliek laika skalā.
+give_up	Tikai albumu
+give_up_own	Albumu un manus attēlus
+g_099d55	Citu attēli paliek laika skalā.
+g_704d52	Tikai albumu
+g_dec841	Albumu un manus attēlus

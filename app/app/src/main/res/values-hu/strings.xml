@@ -4,7 +4,6 @@
     <string name="photos">Fotók</string>
     <string name="albums">Albumok</string>
     <string name="family">Család</string>
-    <string name="trip">Utazás</string>
     <string name="trip_end">Vége: %1$s</string>
     <string name="open">Megnyitás</string>
     <string name="close">Bezárás</string>
@@ -91,7 +90,7 @@
     <string name="delete">Törlés</string>
     <string name="delete_why">Eltűnnek mindenkinél a családban.</string>
     <string name="new_album">Új album</string>
-    <string name="new_album_what">Utazás vagy alkalom</string>
+    <string name="new_album_what">Utazás, ünnep vagy téma</string>
     <string name="album_name">Az album neve</string>
     <string name="create_album">Album létrehozása</string>
     <string name="fits_date">Illik a dátumhoz</string>
@@ -113,6 +112,9 @@
     <string name="done">Kész</string>
     <string name="more">Több</string>
     <string name="rename">Átnevezés</string>
+    <string name="give_up_why">Mások képei az idővonalon maradnak.</string>
+    <string name="give_up">Csak az albumot</string>
+    <string name="give_up_own">Az albumot és a képeimet</string>
     <string name="delete_album_ask">Törlöd mindenkinél: „%1$s”?</string>
     <string name="export">Exportálás</string>
     <string name="export_what">Nyomtatásra vagy megőrzésre</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Felszabadít: %1$s</string>
     <string name="drop_ask">Leveszed erről a telefonról?</string>
     <string name="drop_why">Ez %1$s helyet szabadít fel. A család megtartja („%2$s”), és visszahozhatod.</string>
-    <string name="only_admin">Csak adminként</string>
     <string name="search">Keresés</string>
     <string name="search_hint">Album, hónap vagy személy</string>
     <string name="remove_filter">Szűrő törlése</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Ha ez furcsának tűnik, kérdezz rá.</string>
     <string name="was_removed">%1$s eltávolította: %2$s</string>
     <string name="and">%1$s és %2$s</string>
-    <string name="make_trip">Legyen belőle utazás?</string>
+    <string name="make_album">Legyen belőle album?</string>
     <string name="head">Főadmin</string>
     <string name="takeover">Átvételt kértek</string>
     <string name="take_over">Legyek főadmin</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Törölsz %1$d képet mindenkinél?</item>
         <item quantity="other">Törölsz %1$d képet mindenkinél?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.</item>
-        <item quantity="other">%1$d kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d eszköz</item>

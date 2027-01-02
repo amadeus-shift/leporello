@@ -4,7 +4,6 @@
     <string name="photos">Фотографии</string>
     <string name="albums">Албуми</string>
     <string name="family">Семејство</string>
-    <string name="trip">Патување</string>
     <string name="trip_end">Крај на %1$s</string>
     <string name="open">Отвори</string>
     <string name="close">Затвори</string>
@@ -91,7 +90,7 @@
     <string name="delete">Избриши</string>
     <string name="delete_why">Исчезнуваат за сите во семејството.</string>
     <string name="new_album">Нов албум</string>
-    <string name="new_album_what">Патување или пригода</string>
+    <string name="new_album_what">Патување, прослава или тема</string>
     <string name="album_name">Име на албумот</string>
     <string name="create_album">Создај албум</string>
     <string name="fits_date">Одговара на датумот</string>
@@ -113,6 +112,9 @@
     <string name="done">Готово</string>
     <string name="more">Повеќе</string>
     <string name="rename">Преименувај</string>
+    <string name="give_up_why">Сликите на другите остануваат на временската линија.</string>
+    <string name="give_up">Само албумот</string>
+    <string name="give_up_own">Албумот и моите слики</string>
     <string name="delete_album_ask">Да се избрише „%1$s“ за сите?</string>
     <string name="export">Извези</string>
     <string name="export_what">За печатење или чување</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Ослободува %1$s</string>
     <string name="drop_ask">Да се тргне од телефонот?</string>
     <string name="drop_why">Ова ослободува %1$s. Семејството го чува „%2$s“ и можете да го вратите.</string>
-    <string name="only_admin">Само како администратор</string>
     <string name="search">Пребарај</string>
     <string name="search_hint">Албум, месец или лице</string>
     <string name="remove_filter">Отстрани филтер</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Ако ви изгледа чудно, прашајте.</string>
     <string name="was_removed">%1$s го отстрани %2$s</string>
     <string name="and">%1$s и %2$s</string>
-    <string name="make_trip">Да стане патување?</string>
+    <string name="make_album">Да стане албум?</string>
     <string name="head">Главен администратор</string>
     <string name="takeover">Побарано преземање</string>
     <string name="take_over">Стани главен администратор</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Да се избрише %1$d слика за сите?</item>
         <item quantity="other">Да се избришат %1$d слики за сите?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d слика исчезнува за сите. Администраторите можат да го вратат албумот во рок од 30 дена.</item>
-        <item quantity="other">%1$d слики исчезнуваат за сите. Администраторите можат да го вратат албумот во рок од 30 дена.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d уред</item>
