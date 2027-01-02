@@ -86,5 +86,7 @@
   "szene_aus": "Tämä laite on pois päältä. Muut jatkavat.",
   "cloud_hack": "Pilveen voidaan murtautua. Silloin kaikki kuvat ovat kerralla vieraissa käsissä.",
   "spende_titel": "Tue Leporelloa",
-  "spende_text": "Leporello on maksuton, mainokseton eikä myy tietoja. Pieni lahjoitus auttaa sitä jatkumaan."
+  "spende_text": "Leporello on maksuton, mainokseton eikä myy tietoja. Pieni lahjoitus auttaa sitä jatkumaan.",
+  "kopieren": "Kopioi",
+  "kopiert": "Kopioitu"
 }

@@ -526,9 +526,12 @@ footer .mitte { display: grid; gap: .75rem; }
 .spenden > div { padding-block: clamp(4rem, 8vw, 7rem); }
 .spenden .mitte > p { max-width: 46ch; margin: 1rem auto 0; text-wrap: balance; }
 .spenden ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; list-style: none; }
-.spenden li { flex: 1 1 18rem; max-width: 24rem; }
-.spenden a { display: flex; align-items: center; gap: 1rem; height: 100%; padding: 1.1rem 1.25rem; background: var(--karte); color: inherit; border: 1px solid var(--linie); border-radius: 12px; text-align: start; text-decoration: none; }
-.spenden a:hover { border-color: var(--leise); }
+.spenden li { display: flex; flex: 1 1 20rem; align-items: center; max-width: 26rem; background: var(--karte); border: 1px solid var(--linie); border-radius: 12px; }
+.spenden li:hover { border-color: var(--leise); }
+.spenden a { display: flex; flex: 1; align-items: center; gap: 1rem; min-width: 0; padding: 1.1rem 1.25rem; color: inherit; border-radius: 12px; text-align: start; text-decoration: none; }
+.kopieren { flex: none; min-height: 44px; margin-inline-end: .75rem; padding: .5rem 1rem; background: var(--knopf); color: var(--knopf-tinte); border: 0; border-radius: 8px; font: inherit; font-size: .9375rem; font-weight: 600; cursor: pointer; }
+.kopieren[hidden] { display: none; }
+.kopieren:hover { opacity: .86; }
 .spenden svg { flex: none; width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .spenden a > span, .spenden b { display: block; }
 .spenden a > span { min-width: 0; overflow-wrap: anywhere; }

@@ -1,6 +1,6 @@
 # Website
 
-Eine Seite aus HTML und CSS (JavaScript nur für den Hell/Dunkel-Schalter, `thema.js`, und das Durchblättern der App-Bilder beim Scrollen, `blaettern.js`), mit eigener Schriftdatei und ohne Anfragen an andere Server.
+Eine Seite aus HTML und CSS (JavaScript nur für den Hell/Dunkel-Schalter, `thema.js`, und das Durchblättern der App-Bilder beim Scrollen, `blaettern.js`, und den Knopf zum Kopieren der Lightning-Adresse, `kopieren.js`), mit eigener Schriftdatei und ohne Anfragen an andere Server.
 
 ```
 python3 website/build.py
