@@ -159,3 +159,7 @@ g_b3eb37	Esci
 guard	Blocca l’app
 guard_what	Apri con l’impronta o il blocco schermo
 unlock	Sblocca
+g_6e858c	È arrivata una nuova versione
+g_c1c100	Aggiorna
+g_10814f	Aggiornamento in corso. Poi Leporello si riapre.
+g_6982fd	L’aggiornamento non è riuscito

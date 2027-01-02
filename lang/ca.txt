@@ -520,3 +520,7 @@ g_b3eb37	Surt
 guard	Bloqueja l’aplicació
 guard_what	Obre amb l’empremta o el bloqueig de pantalla
 unlock	Desbloqueja
+g_6e858c	Hi ha una versió nova
+g_c1c100	Actualitza
+g_10814f	S’està actualitzant. Després Leporello es tornarà a obrir.
+g_6982fd	L’actualització no ha funcionat

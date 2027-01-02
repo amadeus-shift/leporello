@@ -520,3 +520,7 @@ g_b3eb37	Ieșire
 guard	Blochează aplicația
 guard_what	Deschide cu amprenta sau blocarea ecranului
 unlock	Deblochează
+g_6e858c	Există o versiune nouă
+g_c1c100	Actualizează
+g_10814f	Se actualizează. Apoi Leporello se deschide din nou.
+g_6982fd	Actualizarea nu a reușit

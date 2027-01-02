@@ -120,6 +120,10 @@ Text	文章
 Changes by {}	{}さんの変更
 Restore My Text	自分の文章に戻す
 Fine	OK
+A new version is here	新しいバージョンがあります
+Update	更新
+The update did not work	更新できませんでした
+Updating. Leporello then opens again.	更新しています。その後 Leporello が開き直します。
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	「{0}」は{1}日後に全員分削除されます。残したいものは保存してください。
 invitation no longer valid	招待は無効です
 waits for confirmation	承認待ち

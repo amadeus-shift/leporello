@@ -120,6 +120,10 @@ Text	Teksti
 Changes by {}	Muutokset: {}
 Restore My Text	Palauta tekstini
 Fine	Hyvä
+A new version is here	Uusi versio on saatavilla
+Update	Päivitä
+The update did not work	Päivitys ei onnistunut
+Updating. Leporello then opens again.	Päivitetään. Leporello avautuu sitten uudelleen.
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	”{0}” poistetaan kaikilta {1} päivän kuluttua. Tallenna, mitä haluat säilyttää.
 invitation no longer valid	kutsu ei ole enää voimassa
 waits for confirmation	odottaa vahvistusta

@@ -48,12 +48,31 @@ fn key(dir: &Path) -> Result<Vec<u8>> {
     Ok(key.to_vec())
 }
 
+/// Whoever holds this file has the pictures open.
+fn lock() -> Result<std::fs::File> {
+    let dir = glib::user_data_dir().join("leporello");
+    std::fs::DirBuilder::new().recursive(true).mode(0o700).create(&dir).map_err(text)?;
+    std::fs::OpenOptions::new().write(true).create(true).truncate(false).mode(0o600).open(dir.join("lock")).map_err(text)
+}
+
+/// Until the version before is gone, at most half a minute.
+pub fn wait() {
+    let Ok(lock) = lock() else { return };
+    for _ in 0..60 {
+        // The name on the bus goes a moment after the file, so one more round follows.
+        let free = lock.try_lock().is_ok();
+        std::thread::sleep(std::time::Duration::from_millis(500));
+        if free {
+            return;
+        }
+    }
+}
+
 impl Core {
     /// Takes seconds. The receiver hears of every change.
     pub fn open() -> Result<(Self, async_channel::Receiver<()>)> {
         let dir: PathBuf = glib::user_data_dir().join("leporello");
-        std::fs::DirBuilder::new().recursive(true).mode(0o700).create(&dir).map_err(text)?;
-        let lock = std::fs::OpenOptions::new().write(true).create(true).truncate(false).mode(0o600).open(dir.join("lock")).map_err(text)?;
+        let lock = lock()?;
         lock.try_lock().map_err(|_| crate::tr("Leporello läuft schon ohne Fenster.", "Leporello is running already without a window."))?;
         let server = |name: &str, usual: &str| std::env::var(name).unwrap_or_else(|_| usual.into());
         let (bell, rings) = async_channel::bounded(1);

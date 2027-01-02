@@ -498,3 +498,7 @@ g_b3eb37	Kilépés
 guard	Alkalmazás zárolása
 guard_what	Megnyitás ujjlenyomattal vagy képernyőzárral
 unlock	Feloldás
+g_6e858c	Új verzió érhető el
+g_c1c100	Frissítés
+g_10814f	Frissítés folyamatban. Utána a Leporello újra megnyílik.
+g_6982fd	A frissítés nem sikerült

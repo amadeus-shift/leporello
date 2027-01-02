@@ -520,3 +520,7 @@ g_b3eb37	Salir
 guard	Bloquear la app
 guard_what	Abrir con huella o bloqueo de pantalla
 unlock	Desbloquear
+g_6e858c	Hay una versión nueva
+g_c1c100	Actualizar
+g_10814f	Actualizando. Después, Leporello se abrirá de nuevo.
+g_6982fd	La actualización ha fallado

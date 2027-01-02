@@ -476,3 +476,7 @@ g_b3eb37	Keluar
 guard	Kunci apl
 guard_what	Buka dengan cap jari atau kunci skrin
 unlock	Buka kunci
+g_6e858c	Ada versi baharu
+g_c1c100	Kemas kini
+g_10814f	Sedang mengemas kini. Selepas itu Leporello dibuka semula.
+g_6982fd	Kemas kini tidak berjaya

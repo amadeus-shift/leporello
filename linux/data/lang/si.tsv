@@ -120,6 +120,10 @@ Text	පෙළ
 Changes by {}	{} කළ වෙනස්කම්
 Restore My Text	මගේ පෙළ ප්‍රතිසාධනය කරන්න
 Fine	හොඳයි
+A new version is here	නව අනුවාදයක් ඇත
+Update	යාවත්කාලීන කරන්න
+The update did not work	යාවත්කාලීන කිරීම අසාර්ථක විය
+Updating. Leporello then opens again.	යාවත්කාලීන වෙමින් පවතී. ඉන්පසු Leporello නැවත විවෘත වේ.
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	“{0}” දින {1}කින් සැමටම මැකේ. තබා ගැනීමට කැමති දේ සුරකින්න.
 invitation no longer valid	ආරාධනාව තවදුරටත් වලංගු නැත
 waits for confirmation	තහවුරු කිරීම බලාපොරොත්තුවෙන්

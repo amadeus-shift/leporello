@@ -498,3 +498,7 @@ g_b3eb37	Çık
 guard	Uygulamayı kilitle
 guard_what	Parmak izi veya ekran kilidiyle aç
 unlock	Kilidi aç
+g_6e858c	Yeni bir sürüm var
+g_c1c100	Güncelle
+g_10814f	Güncelleniyor. Ardından Leporello yeniden açılır.
+g_6982fd	Güncelleme olmadı

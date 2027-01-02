@@ -542,3 +542,7 @@ g_b3eb37	Zakończ
 guard	Blokuj aplikację
 guard_what	Otwieraj odciskiem palca lub blokadą ekranu
 unlock	Odblokuj
+g_6e858c	Jest nowa wersja
+g_c1c100	Aktualizuj
+g_10814f	Trwa aktualizacja. Potem Leporello otworzy się ponownie.
+g_6982fd	Aktualizacja się nie udała

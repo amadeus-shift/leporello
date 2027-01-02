@@ -275,6 +275,8 @@ async fn fill(window: adw::ApplicationWindow, core: Core, rings: async_channel::
     main.add_top_bar(&ending);
     let metered = adw::Banner::builder().title(tr("Begrenztes Datenvolumen: Originale warten auf ein anderes Netz", "Limited data: originals wait for another network")).button_label(tr("Trotzdem laden", "Load Anyway")).build();
     main.add_top_bar(&metered);
+    let newer = adw::Banner::new("");
+    main.add_top_bar(&newer);
     main.add_bottom_bar(&switcher);
     let pages = adw::NavigationView::new();
     pages.add(&adw::NavigationPage::builder().child(&main).title("Leporello").tag("main").build());
@@ -388,6 +390,12 @@ async fn fill(window: adw::ApplicationWindow, core: Core, rings: async_channel::
         anyway.set(false);
         spare(net);
     });
+
+    glib::spawn_future_local(glib::clone!(#[weak] toasts, async move {
+        if let Err(why) = crate::update::watch(newer, move |what| toasts.add_toast(adw::Toast::new(what))).await {
+            glib::g_warning!("leporello", "updates: {why}");
+        }
+    }));
 
     shown.refresh().await;
     window.set_content(Some(&toasts));

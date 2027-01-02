@@ -542,3 +542,7 @@ g_b3eb37	Baigti
 guard	Užrakinti programą
 guard_what	Atidaryti piršto atspaudu arba ekrano užraktu
 unlock	Atrakinti
+g_6e858c	Yra nauja versija
+g_c1c100	Atnaujinti
+g_10814f	Atnaujinama. Po to Leporello atsivers iš naujo.
+g_6982fd	Atnaujinti nepavyko

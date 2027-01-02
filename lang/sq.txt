@@ -498,3 +498,7 @@ g_b3eb37	Dil
 guard	Kyç aplikacionin
 guard_what	Hape me gjurmë gishti ose kyçjen e ekranit
 unlock	Shkyç
+g_6e858c	Ka një version të ri
+g_c1c100	Përditëso
+g_10814f	Po përditësohet. Pastaj Leporello hapet sërish.
+g_6982fd	Përditësimi nuk funksionoi

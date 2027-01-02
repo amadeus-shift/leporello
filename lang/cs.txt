@@ -542,3 +542,7 @@ g_b3eb37	Ukončit
 guard	Zamknout aplikaci
 guard_what	Otevírat otiskem prstu nebo zámkem obrazovky
 unlock	Odemknout
+g_6e858c	Je tu nová verze
+g_c1c100	Aktualizovat
+g_10814f	Aktualizuje se. Leporello se pak znovu otevře.
+g_6982fd	Aktualizace se nepovedla

@@ -120,6 +120,10 @@ Text	Бичвэр
 Changes by {}	{}-н хийсэн өөрчлөлт
 Restore My Text	Миний бичвэрийг сэргээх
 Fine	За
+A new version is here	Шинэ хувилбар гарлаа
+Update	Шинэчлэх
+The update did not work	Шинэчлэлт амжилтгүй боллоо
+Updating. Leporello then opens again.	Шинэчилж байна. Дараа нь Leporello дахин нээгдэнэ.
 “{0}” will be deleted for everybody in {1} days. Save what you want to keep.	“{0}” {1} хоногийн дараа бүгдэд устгагдана. Үлдээхийг хүссэнээ хадгална уу.
 invitation no longer valid	урилга хүчингүй болсон
 waits for confirmation	батлахыг хүлээж байна

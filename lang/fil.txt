@@ -498,3 +498,7 @@ g_b3eb37	Umalis
 guard	I-lock ang app
 guard_what	Buksan gamit ang fingerprint o lock ng screen
 unlock	I-unlock
+g_6e858c	May bagong bersyon
+g_c1c100	I-update
+g_10814f	Ina-update. Magbubukas muli ang Leporello pagkatapos.
+g_6982fd	Hindi gumana ang update
