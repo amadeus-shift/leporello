@@ -546,3 +546,4 @@ g_6e858c	Na voljo je nova različica
 g_c1c100	Posodobi
 g_10814f	Posodabljanje. Leporello se nato znova odpre.
 g_6982fd	Posodobitev ni uspela
+g_a61ab1	Odstrani s te naprave

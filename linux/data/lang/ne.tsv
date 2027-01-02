@@ -5,39 +5,72 @@ Scan Code	कोड स्क्यान गर्नुहोस्
 Leporello is running already without a window.	Leporello पहिल्यै विन्डोबिना चलिरहेको छ।
 The original has not arrived completely yet.	मूल फाइल अझै पूरा आइपुगेको छैन।
 This format cannot be read here.	यो ढाँचा यहाँ पढ्न सकिँदैन।
+Delete {} Picture for Everyone?	सबैका लागि {} तस्बिर मेटाउने हो?
+Delete {} Pictures for Everyone?	सबैका लागि {} तस्बिर मेटाउने हो?
+They disappear for everyone in the family.	यी परिवारका सबैका लागि हराउनेछन्।
+Bin	रद्दीटोकरी
+Gone for good in {} days	{} दिनमा सधैँका लागि हट्नेछ
+Delete for Everybody	सबैका लागि मेटाउनुहोस्
+Export	निर्यात गर्नुहोस्
+{0} of {1} pictures	{1} मध्ये {0} तस्बिर
+Exported	निर्यात भयो
+Move {} Picture	{} तस्बिर सार्नुहोस्
+Move {} Pictures	{} तस्बिर सार्नुहोस्
+New Album	नयाँ एल्बम
+Only Timeline	टाइमलाइन मात्र
+Not in Any Album	कुनै एल्बममा छैन
+Taken	खिचिएको
+Added By	थप्ने व्यक्ति
+Album	एल्बम
+None	कुनै पनि होइन
+Size	आकार
+Arrived with {0} of {1}	{1} मध्ये {0} सहित आइपुग्यो
+Has It	पाउनुभयो
+On Its Way	बाटोमा छ
+Info	जानकारी
+Rename	नाम बदल्नुहोस्
+Take Off This Device	यस उपकरणबाट हटाउनुहोस्
+This frees {0}. The family keeps “{1}”, and you can get it back.	यसले {0} खाली गर्छ। परिवारसँग “{1}” रहन्छ र तपाईं यसलाई फिर्ता ल्याउन सक्नुहुन्छ।
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} तस्बिर सबैका लागि हराउँछ। एडमिनले ३० दिनसम्म एल्बम फिर्ता ल्याउन सक्छन्।
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} तस्बिर सबैका लागि हराउँछन्। एडमिनले ३० दिनसम्म एल्बम फिर्ता ल्याउन सक्छन्।
+Delete “{}” for Everybody?	सबैका लागि “{}” मेटाउने हो?
+More	थप
+Done	भयो
+Name of the Album	एल्बमको नाम
+Get “{}” Back?	“{}” फिर्ता ल्याउने हो?
+Cancel	रद्द गर्नुहोस्
+Get It	ल्याउनुहोस्
 %-d %B %Y	%-d %B %Y
 Still Empty	अझै खाली
 Drag pictures or videos here or open them with the plus.	तस्बिर वा भिडियो यहाँ तान्नुहोस् वा प्लसबाट खोल्नुहोस्।
 No Results Found	कुनै नतिजा भेटिएन
 Search for an album, a month or a person.	एल्बम, महिना वा व्यक्ति खोज्नुहोस्।
+Select	छान्नुहोस्
+Into Album	एल्बममा राख्नुहोस्
+picture	तस्बिर
+pictures	तस्बिरहरू
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	भिडियो
 Photo	फोटो
 Text for the Album	एल्बमका लागि पाठ
 Write Text	केही लेख्नुहोस्
-No Comments Yet	अहिलेसम्म कुनै टिप्पणी छैन
-Write a Comment	टिप्पणी लेख्नुहोस्
-Send	पठाउनुहोस्
 Cannot Be Shown Here	यहाँ देखाउन सकिँदैन
 The original is here and can be saved.	मूल फाइल यहाँ छ र सेभ गर्न सकिन्छ।
 Previous Picture	अघिल्लो तस्बिर
 Next Picture	अर्को तस्बिर
 Save Original	मूल फाइल सेभ गर्नुहोस्
+Other Album	अर्को एल्बम
+Use as Cover	आवरण बनाउनुहोस्
 Comments	टिप्पणीहरू
 Original saved	मूल फाइल सेभ भयो
 No Albums Yet	अहिलेसम्म कुनै एल्बम छैन
-picture	तस्बिर
-pictures	तस्बिरहरू
+Being Left	छोडिँदै
 Add Pictures to This Album	यस एल्बममा तस्बिर थप्नुहोस्
-New Album	नयाँ एल्बम
 Create	बनाउनुहोस्
 Name	नाम
 The bin is empty.	रद्दीटोकरी खाली छ।
-Gone for good in {} days	{} दिनमा सधैँका लागि हट्नेछ
 Bring Back	फिर्ता ल्याउनुहोस्
-Bin	रद्दीटोकरी
 Your photos, only on your devices.	तपाईंका फोटो, तपाईंकै उपकरणहरूमा मात्र।
-Delete for Everybody	सबैका लागि मेटाउनुहोस्
 Invite	निम्तो दिनुहोस्
 Start	सुरु गर्नुहोस्
 Join	सामेल हुनुहोस्
@@ -65,7 +98,6 @@ Later	पछि
 Decline	अस्वीकार गर्नुहोस्
 Add	थप्नुहोस्
 Let In	आउन दिनुहोस्
-Cancel	रद्द गर्नुहोस्
 Delete “{}” from This Device?	यस उपकरणबाट “{}” मेटाउने हो?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	तपाईं अब यस परिवारमा हुनुहुन्न। यहाँ भएको कुरा सधैँका लागि हट्नेछ। अरूसँग सबै रहन्छ।
 Delete	मेटाउनुहोस्
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	प
 Leave “{}”?	“{}” छोड्ने हो?
 Leave	छोड्नुहोस्
 New Head Admin	नयाँ मुख्य एडमिन
-Delete “{}” for Everybody?	सबैका लागि “{}” मेटाउने हो?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	परिवार यहाँबाट तुरुन्तै हट्छ। अरूका उपकरणमा सबै एल्बम र तस्बिर ३० दिनमा मेटिन्छन्। त्यतिन्जेल तपाईं यसलाई फिर्ता लिन सक्नुहुन्छ।
 Your Name	तपाईंको नाम
 Name and Picture	नाम र तस्बिर
-Done	भयो
 Name of the Family or Group	परिवार वा समूहको नाम
 No Longer Admin	अब एडमिन होइन
 Hand the Head Role to {}?	{} लाई मुख्य भूमिका सुम्पने हो?
@@ -114,6 +144,15 @@ Scan with the Camera	क्यामेराले स्क्यान गर
 {} invites you to “{}”.	{} ले तपाईंलाई “{}” मा निम्तो दिनुभयो।
 There is no code in this picture.	यस तस्बिरमा कुनै कोड छैन।
 An admin still has to confirm you.	एक जना एडमिनले अझै तपाईंलाई पुष्टि गर्न बाँकी छ।
+No Comments Yet	अहिलेसम्म कुनै टिप्पणी छैन
+Write a Comment	टिप्पणी लेख्नुहोस्
+Send	पठाउनुहोस्
+React with {}	{} ले प्रतिक्रिया दिनुहोस्
+edited	सम्पादित
+Reply to {}	{} लाई जवाफ दिनुहोस्
+Reply	जवाफ दिनुहोस्
+Edit	सम्पादन गर्नुहोस्
+Delete Comment?	टिप्पणी मेटाउने हो?
 {} changed your text	{} ले तपाईंको पाठ बदल्नुभयो
 Edit Text	पाठ सम्पादन गर्नुहोस्
 Text	पाठ
@@ -154,7 +193,6 @@ Family	परिवार
 Album, month or person	एल्बम, महिना वा व्यक्ति
 _New Album…	नयाँ एल्बम… (_N)
 Add Pictures	तस्बिर थप्नुहोस्
-More	थप
 Main Menu	मुख्य मेनु
 Search	खोज्नुहोस्
 Families	परिवारहरू

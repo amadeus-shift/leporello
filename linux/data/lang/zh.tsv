@@ -5,39 +5,72 @@ Scan Code	扫描二维码
 Leporello is running already without a window.	Leporello 已在无窗口状态下运行。
 The original has not arrived completely yet.	原件尚未完全传到。
 This format cannot be read here.	这里无法读取此格式。
+Delete {} Picture for Everyone?	为所有人删除{}张照片？
+Delete {} Pictures for Everyone?	为所有人删除{}张照片？
+They disappear for everyone in the family.	全家人那里都会消失。
+Bin	回收站
+Gone for good in {} days	{}天后永久删除
+Delete for Everybody	为所有人删除
+Export	导出
+{0} of {1} pictures	{0}/{1}张照片
+Exported	已导出
+Move {} Picture	移动{}张照片
+Move {} Pictures	移动{}张照片
+New Album	新建相册
+Only Timeline	仅时间线
+Not in Any Album	不放入任何相册
+Taken	拍摄时间
+Added By	添加者
+Album	相册
+None	无
+Size	大小
+Arrived with {0} of {1}	已送达 {0}/{1}
+Has It	已收到
+On Its Way	传送中
+Info	详情
+Rename	重命名
+Take Off This Device	从此设备移除
+This frees {0}. The family keeps “{1}”, and you can get it back.	将释放{0}。家庭仍保留“{1}”，你可以随时取回。
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{}张照片将在所有人那里消失。管理员可以在30天内恢复相册。
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{}张照片将在所有人那里消失。管理员可以在30天内恢复相册。
+Delete “{}” for Everybody?	为所有人删除“{}”？
+More	更多
+Done	完成
+Name of the Album	相册名称
+Get “{}” Back?	取回“{}”？
+Cancel	取消
+Get It	取回
 %-d %B %Y	%Y年%-m月%-d日
 Still Empty	还是空的
 Drag pictures or videos here or open them with the plus.	把照片或视频拖到这里，或用加号打开。
 No Results Found	未找到结果
 Search for an album, a month or a person.	搜索相册、月份或人物。
+Select	选择
+Into Album	放入相册
+picture	张照片
+pictures	张照片
 %A, %-d %B %Y	%Y年%-m月%-d日 %A
 Video	视频
 Photo	照片
 Text for the Album	相册文字
 Write Text	写文字
-No Comments Yet	还没有评论
-Write a Comment	写评论
-Send	发送
 Cannot Be Shown Here	这里无法显示
 The original is here and can be saved.	原件在本机，可以保存。
 Previous Picture	上一张
 Next Picture	下一张
 Save Original	保存原件
+Other Album	其他相册
+Use as Cover	设为封面
 Comments	评论
 Original saved	原件已保存
 No Albums Yet	还没有相册
-picture	张照片
-pictures	张照片
+Being Left	正在退出
 Add Pictures to This Album	向此相册添加照片
-New Album	新建相册
 Create	创建
 Name	名称
 The bin is empty.	回收站是空的。
-Gone for good in {} days	{}天后永久删除
 Bring Back	恢复
-Bin	回收站
 Your photos, only on your devices.	你的照片，只在你们的设备上。
-Delete for Everybody	为所有人删除
 Invite	邀请
 Start	创建
 Join	加入
@@ -65,7 +98,6 @@ Later	以后
 Decline	拒绝
 Add	添加
 Let In	允许加入
-Cancel	取消
 Delete “{}” from This Device?	从此设备删除“{}”？
 You are no longer in this family. What is here will be gone for good. The others keep everything.	你已不在这个家庭中。本机上的内容将永久消失，其他人仍保留全部内容。
 Delete	删除
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	这
 Leave “{}”?	退出“{}”？
 Leave	退出
 New Head Admin	新的主管理员
-Delete “{}” for Everybody?	为所有人删除“{}”？
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	这个家庭会立即从本机消失。其他人设备上的所有相册和照片将在30天后删除。在此之前你可以撤销。
 Your Name	你的名字
 Name and Picture	名字和头像
-Done	完成
 Name of the Family or Group	家庭或群组的名称
 No Longer Admin	取消管理员
 Hand the Head Role to {}?	将主管理员身份移交给{}？
@@ -114,6 +144,15 @@ Scan with the Camera	用相机扫描
 {} invites you to “{}”.	{}邀请你加入“{}”。
 There is no code in this picture.	这张图片里没有二维码。
 An admin still has to confirm you.	还需要一位管理员确认你。
+No Comments Yet	还没有评论
+Write a Comment	写评论
+Send	发送
+React with {}	用{}回应
+edited	已编辑
+Reply to {}	回复{}
+Reply	回复
+Edit	编辑
+Delete Comment?	删除评论？
 {} changed your text	{}修改了你的文字
 Edit Text	编辑文字
 Text	文字
@@ -154,7 +193,6 @@ Family	家庭
 Album, month or person	相册、月份或人物
 _New Album…	新建相册(_N)…
 Add Pictures	添加照片
-More	更多
 Main Menu	主菜单
 Search	搜索
 Families	家庭

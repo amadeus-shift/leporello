@@ -5,39 +5,72 @@ Scan Code	Код уншуулах
 Leporello is running already without a window.	Leporello цонхгүйгээр аль хэдийн ажиллаж байна.
 The original has not arrived completely yet.	Эх хувь хараахан бүрэн ирээгүй байна.
 This format cannot be read here.	Энэ форматыг энд унших боломжгүй.
+Delete {} Picture for Everyone?	{} зургийг бүгдэд устгах уу?
+Delete {} Pictures for Everyone?	{} зургийг бүгдэд устгах уу?
+They disappear for everyone in the family.	Гэр бүлийн бүх хүнд алга болно.
+Bin	Хогийн сав
+Gone for good in {} days	{} хоногийн дараа бүрмөсөн устана
+Delete for Everybody	Бүгдэд устгах
+Export	Экспорт
+{0} of {1} pictures	{0} / {1} зураг
+Exported	Экспортолсон
+Move {} Picture	{} зураг зөөх
+Move {} Pictures	{} зураг зөөх
+New Album	Шинэ цомог
+Only Timeline	Зөвхөн он цагийн дараалалд
+Not in Any Album	Ямар ч цомогт байхгүй
+Taken	Авсан
+Added By	Нэмсэн
+Album	Цомог
+None	Байхгүй
+Size	Хэмжээ
+Arrived with {0} of {1}	Хүрсэн: {0} / {1}
+Has It	Авсан
+On Its Way	Замдаа
+Info	Мэдээлэл
+Rename	Нэр өөрчлөх
+Take Off This Device	Энэ төхөөрөмжөөс хасах
+This frees {0}. The family keeps “{1}”, and you can get it back.	Энэ нь {0} зай чөлөөлнө. “{1}” гэр бүлд хадгалагдана, та буцааж татаж болно.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} зураг бүгдэд алга болно. Админууд 30 хоногийн дотор цомгийг сэргээж чадна.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} зураг бүгдэд алга болно. Админууд 30 хоногийн дотор цомгийг сэргээж чадна.
+Delete “{}” for Everybody?	“{}”-г бүгдэд устгах уу?
+More	Бусад
+Done	Болсон
+Name of the Album	Цомгийн нэр
+Get “{}” Back?	“{}”-г буцааж татах уу?
+Cancel	Цуцлах
+Get It	Татах
 %-d %B %Y	%Y оны %B %-d
 Still Empty	Одоохондоо хоосон
 Drag pictures or videos here or open them with the plus.	Зураг эсвэл видеог энд чирч оруулах эсвэл нэмэх товчоор нээнэ үү.
 No Results Found	Үр дүн олдсонгүй
 Search for an album, a month or a person.	Цомог, сар эсвэл хүн хайна уу.
+Select	Сонгох
+Into Album	Цомог руу
+picture	зураг
+pictures	зураг
 %A, %-d %B %Y	%A, %Y оны %B %-d
 Video	Видео
 Photo	Зураг
 Text for the Album	Цомгийн бичвэр
 Write Text	Бичвэр бичих
-No Comments Yet	Сэтгэгдэл алга
-Write a Comment	Сэтгэгдэл бичих
-Send	Илгээх
 Cannot Be Shown Here	Энд харуулах боломжгүй
 The original is here and can be saved.	Эх хувь энд байгаа тул хадгалж болно.
 Previous Picture	Өмнөх зураг
 Next Picture	Дараагийн зураг
 Save Original	Эх хувийг хадгалах
+Other Album	Өөр цомог
+Use as Cover	Хавтас болгох
 Comments	Сэтгэгдлүүд
 Original saved	Эх хувийг хадгаллаа
 No Albums Yet	Цомог алга
-picture	зураг
-pictures	зураг
+Being Left	Гарч байна
 Add Pictures to This Album	Энэ цомогт зураг нэмэх
-New Album	Шинэ цомог
 Create	Үүсгэх
 Name	Нэр
 The bin is empty.	Хогийн сав хоосон.
-Gone for good in {} days	{} хоногийн дараа бүрмөсөн устана
 Bring Back	Сэргээх
-Bin	Хогийн сав
 Your photos, only on your devices.	Таны зургууд зөвхөн таны төхөөрөмжүүдэд.
-Delete for Everybody	Бүгдэд устгах
 Invite	Урих
 Start	Үүсгэх
 Join	Нэгдэх
@@ -65,7 +98,6 @@ Later	Дараа
 Decline	Татгалзах
 Add	Нэмэх
 Let In	Оруулах
-Cancel	Цуцлах
 Delete “{}” from This Device?	“{}”-г энэ төхөөрөмжөөс устгах уу?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Та энэ гэр бүлд байхаа больсон. Энд байгаа зүйл бүрмөсөн устана. Бусад нь бүгдийг хадгална.
 Delete	Устгах
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Г�
 Leave “{}”?	“{}”-с гарах уу?
 Leave	Гарах
 New Head Admin	Шинэ ерөнхий админ
-Delete “{}” for Everybody?	“{}”-г бүгдэд устгах уу?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Гэр бүл эндээс шууд алга болно. Бусдын төхөөрөмжид бүх цомог, зураг 30 хоногийн дараа устана. Тэр хүртэл буцааж болно.
 Your Name	Таны нэр
 Name and Picture	Нэр ба зураг
-Done	Болсон
 Name of the Family or Group	Гэр бүл эсвэл бүлгийн нэр
 No Longer Admin	Админаас хасах
 Hand the Head Role to {}?	Ерөнхий эрхийг {}-д шилжүүлэх үү?
@@ -114,6 +144,15 @@ Scan with the Camera	Камераар уншуулах
 {} invites you to “{}”.	{} таныг “{}”-д урьж байна.
 There is no code in this picture.	Энэ зурагт код алга.
 An admin still has to confirm you.	Админ таныг батлах шаардлагатай хэвээр.
+No Comments Yet	Сэтгэгдэл алга
+Write a Comment	Сэтгэгдэл бичих
+Send	Илгээх
+React with {}	{}-р хариу үйлдэл үзүүлэх
+edited	зассан
+Reply to {}	{}-д хариулах
+Reply	Хариулах
+Edit	Засах
+Delete Comment?	Сэтгэгдлийг устгах уу?
 {} changed your text	{} таны бичвэрийг өөрчилсөн
 Edit Text	Бичвэр засах
 Text	Бичвэр
@@ -154,7 +193,6 @@ Family	Гэр бүл
 Album, month or person	Цомог, сар эсвэл хүн
 _New Album…	_Шинэ цомог…
 Add Pictures	Зураг нэмэх
-More	Бусад
 Main Menu	Үндсэн цэс
 Search	Хайх
 Families	Гэр бүлүүд

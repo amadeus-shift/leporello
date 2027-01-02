@@ -5,39 +5,72 @@ Scan Code	Scansiona codice
 Leporello is running already without a window.	Leporello è già in esecuzione senza finestra.
 The original has not arrived completely yet.	L'originale non è ancora arrivato per intero.
 This format cannot be read here.	Questo formato non si può leggere qui.
+Delete {} Picture for Everyone?	Eliminare {} immagine per tutti?
+Delete {} Pictures for Everyone?	Eliminare {} immagini per tutti?
+They disappear for everyone in the family.	Spariscono per tutta la famiglia.
+Bin	Cestino
+Gone for good in {} days	Perso per sempre tra {} giorni
+Delete for Everybody	Elimina per tutti
+Export	Esporta
+{0} of {1} pictures	{0} immagini su {1}
+Exported	Esportazione completata
+Move {} Picture	Sposta {} immagine
+Move {} Pictures	Sposta {} immagini
+New Album	Nuovo album
+Only Timeline	Solo cronologia
+Not in Any Album	Non mettere in nessun album
+Taken	Scattata
+Added By	Aggiunta da
+Album	Album
+None	Nessuno
+Size	Dimensione
+Arrived with {0} of {1}	Arrivata a {0} su {1}
+Has It	Ce l’ha
+On Its Way	In arrivo
+Info	Info
+Rename	Rinomina
+Take Off This Device	Togli da questo dispositivo
+This frees {0}. The family keeps “{1}”, and you can get it back.	Si liberano {0}. La famiglia tiene «{1}» e puoi ricaricarlo.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} immagine sparisce per tutti. Gli Admin possono recuperare l'album per 30 giorni.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} immagini spariscono per tutti. Gli Admin possono recuperare l'album per 30 giorni.
+Delete “{}” for Everybody?	Eliminare «{}» per tutti?
+More	Altro
+Done	Fine
+Name of the Album	Nome dell'album
+Get “{}” Back?	Ricaricare «{}»?
+Cancel	Annulla
+Get It	Carica
 %-d %B %Y	%-d %B %Y
 Still Empty	Ancora vuoto
 Drag pictures or videos here or open them with the plus.	Trascina qui immagini o video, oppure aprili con il più.
 No Results Found	Nessun risultato
 Search for an album, a month or a person.	Cerca un album, un mese o una persona.
+Select	Seleziona
+Into Album	Nell'album
+picture	immagine
+pictures	immagini
 %A, %-d %B %Y	%A %-d %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Testo per l'album
 Write Text	Scrivi un testo
-No Comments Yet	Ancora nessun commento
-Write a Comment	Scrivi un commento
-Send	Invia
 Cannot Be Shown Here	Non si può mostrare qui
 The original is here and can be saved.	L'originale è qui e si può salvare.
 Previous Picture	Immagine precedente
 Next Picture	Immagine successiva
 Save Original	Salva originale
+Other Album	Altro album
+Use as Cover	Usa come copertina
 Comments	Commenti
 Original saved	Originale salvato
 No Albums Yet	Ancora nessun album
-picture	immagine
-pictures	immagini
+Being Left	Uscita in corso
 Add Pictures to This Album	Aggiungi immagini a questo album
-New Album	Nuovo album
 Create	Crea
 Name	Nome
 The bin is empty.	Il cestino è vuoto.
-Gone for good in {} days	Perso per sempre tra {} giorni
 Bring Back	Recupera
-Bin	Cestino
 Your photos, only on your devices.	Le vostre foto, solo sui vostri dispositivi.
-Delete for Everybody	Elimina per tutti
 Invite	Invita
 Start	Crea
 Join	Partecipa
@@ -65,7 +98,6 @@ Later	Più tardi
 Decline	Rifiuta
 Add	Aggiungi
 Let In	Fai entrare
-Cancel	Annulla
 Delete “{}” from This Device?	Eliminare «{}» da questo dispositivo?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Non fai più parte di questa famiglia. Ciò che è qui sarà perso per sempre. Gli altri tengono tutto.
 Delete	Elimina
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	La 
 Leave “{}”?	Lasciare «{}»?
 Leave	Lascia
 New Head Admin	Nuovo Admin principale
-Delete “{}” for Everybody?	Eliminare «{}» per tutti?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	La famiglia sparisce subito da qui. Sui dispositivi degli altri, tutti gli album e le immagini vengono eliminati tra 30 giorni. Fino ad allora puoi ripensarci.
 Your Name	Il tuo nome
 Name and Picture	Nome e foto
-Done	Fine
 Name of the Family or Group	Nome della famiglia o del gruppo
 No Longer Admin	Non più Admin
 Hand the Head Role to {}?	Passare il ruolo principale a {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Scansiona con la fotocamera
 {} invites you to “{}”.	{} ti invita in «{}».
 There is no code in this picture.	In questa immagine non c'è nessun codice.
 An admin still has to confirm you.	Un Admin deve ancora confermarti.
+No Comments Yet	Ancora nessun commento
+Write a Comment	Scrivi un commento
+Send	Invia
+React with {}	Reagisci con {}
+edited	modificato
+Reply to {}	Risposta a {}
+Reply	Rispondi
+Edit	Modifica
+Delete Comment?	Eliminare il commento?
 {} changed your text	{} ha ritoccato il tuo testo
 Edit Text	Modifica testo
 Text	Testo
@@ -154,7 +193,6 @@ Family	Famiglia
 Album, month or person	Album, mese o persona
 _New Album…	_Nuovo album…
 Add Pictures	Aggiungi immagini
-More	Altro
 Main Menu	Menu principale
 Search	Cerca
 Families	Famiglie

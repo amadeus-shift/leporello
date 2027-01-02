@@ -5,39 +5,72 @@ Scan Code	குறியீட்டை ஸ்கேன் செய்
 Leporello is running already without a window.	Leporello ஏற்கெனவே சாளரம் இல்லாமல் இயங்குகிறது.
 The original has not arrived completely yet.	அசல் இன்னும் முழுமையாக வந்து சேரவில்லை.
 This format cannot be read here.	இந்த வடிவத்தை இங்கு படிக்க முடியாது.
+Delete {} Picture for Everyone?	{} படத்தை எல்லோருக்கும் நீக்கவா?
+Delete {} Pictures for Everyone?	{} படங்களை எல்லோருக்கும் நீக்கவா?
+They disappear for everyone in the family.	இவை குடும்பத்தில் எல்லோருக்கும் மறைந்துவிடும்.
+Bin	குப்பைத்தொட்டி
+Gone for good in {} days	{} நாட்களில் நிரந்தரமாக அழியும்
+Delete for Everybody	எல்லோருக்கும் நீக்கு
+Export	ஏற்றுமதி
+{0} of {1} pictures	{1}-இல் {0} படங்கள்
+Exported	ஏற்றுமதி ஆனது
+Move {} Picture	{} படத்தை நகர்த்து
+Move {} Pictures	{} படங்களை நகர்த்து
+New Album	புதிய ஆல்பம்
+Only Timeline	காலவரிசை மட்டும்
+Not in Any Album	எந்த ஆல்பத்திலும் இல்லை
+Taken	எடுத்தது
+Added By	சேர்த்தவர்
+Album	ஆல்பம்
+None	ஏதுமில்லை
+Size	அளவு
+Arrived with {0} of {1}	{1}-இல் {0} பேருக்குச் சேர்ந்தது
+Has It	வந்துவிட்டது
+On Its Way	வழியில் உள்ளது
+Info	விவரம்
+Rename	பெயர் மாற்று
+Take Off This Device	இந்தச் சாதனத்திலிருந்து எடு
+This frees {0}. The family keeps “{1}”, and you can get it back.	இதனால் {0} இடம் கிடைக்கும். “{1}” குடும்பத்திடம் இருக்கும், நீங்கள் திரும்பப் பெறலாம்.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} படம் எல்லோருக்கும் மறையும். நிர்வாகிகள் 30 நாட்களுக்குள் ஆல்பத்தை மீட்கலாம்.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} படங்கள் எல்லோருக்கும் மறையும். நிர்வாகிகள் 30 நாட்களுக்குள் ஆல்பத்தை மீட்கலாம்.
+Delete “{}” for Everybody?	“{}”-ஐ எல்லோருக்கும் நீக்கவா?
+More	மேலும்
+Done	முடிந்தது
+Name of the Album	ஆல்பத்தின் பெயர்
+Get “{}” Back?	“{}”-ஐத் திரும்பக் கொண்டுவரவா?
+Cancel	ரத்துசெய்
+Get It	கொண்டுவா
 %-d %B %Y	%-d %B %Y
 Still Empty	இன்னும் காலியாக உள்ளது
 Drag pictures or videos here or open them with the plus.	படங்களை அல்லது வீடியோக்களை இங்கே இழுத்துவிடுங்கள், அல்லது கூட்டல் குறியால் திறவுங்கள்.
 No Results Found	முடிவுகள் இல்லை
 Search for an album, a month or a person.	ஆல்பம், மாதம் அல்லது நபரைத் தேடுங்கள்.
+Select	தேர்ந்தெடு
+Into Album	ஆல்பத்தில் சேர்
+picture	படம்
+pictures	படங்கள்
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	வீடியோ
 Photo	படம்
 Text for the Album	ஆல்பத்துக்கான குறிப்பு
 Write Text	குறிப்பு எழுது
-No Comments Yet	இன்னும் கருத்துகள் இல்லை
-Write a Comment	கருத்து எழுது
-Send	அனுப்பு
 Cannot Be Shown Here	இங்கு காட்ட முடியாது
 The original is here and can be saved.	அசல் இங்கு உள்ளது, சேமிக்கலாம்.
 Previous Picture	முந்தைய படம்
 Next Picture	அடுத்த படம்
 Save Original	அசலைச் சேமி
+Other Album	வேறு ஆல்பம்
+Use as Cover	அட்டைப் படமாக்கு
 Comments	கருத்துகள்
 Original saved	அசல் சேமிக்கப்பட்டது
 No Albums Yet	இன்னும் ஆல்பங்கள் இல்லை
-picture	படம்
-pictures	படங்கள்
+Being Left	வெளியேறுகிறது
 Add Pictures to This Album	இந்த ஆல்பத்தில் படங்கள் சேர்
-New Album	புதிய ஆல்பம்
 Create	உருவாக்கு
 Name	பெயர்
 The bin is empty.	குப்பைத்தொட்டி காலியாக உள்ளது.
-Gone for good in {} days	{} நாட்களில் நிரந்தரமாக அழியும்
 Bring Back	மீட்டெடு
-Bin	குப்பைத்தொட்டி
 Your photos, only on your devices.	உங்கள் படங்கள், உங்கள் சாதனங்களில் மட்டும்.
-Delete for Everybody	எல்லோருக்கும் நீக்கு
 Invite	அழை
 Start	தொடங்கு
 Join	சேர்
@@ -65,7 +98,6 @@ Later	பிறகு
 Decline	நிராகரி
 Add	சேர்
 Let In	உள்ளே விடு
-Cancel	ரத்துசெய்
 Delete “{}” from This Device?	“{}”-ஐ இந்தச் சாதனத்திலிருந்து நீக்கவா?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	நீங்கள் இனி இந்தக் குடும்பத்தில் இல்லை. இங்கு உள்ளவை நிரந்தரமாக அழியும். மற்றவர்களிடம் எல்லாம் இருக்கும்.
 Delete	நீக்கு
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	க
 Leave “{}”?	“{}”-ஐ விட்டு வெளியேறவா?
 Leave	வெளியேறு
 New Head Admin	புதிய தலைமை நிர்வாகி
-Delete “{}” for Everybody?	“{}”-ஐ எல்லோருக்கும் நீக்கவா?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	குடும்பம் இங்கிருந்து உடனே மறையும். மற்றவர்களின் சாதனங்களில் எல்லா ஆல்பங்களும் படங்களும் 30 நாட்களில் நீக்கப்படும். அதுவரை நீங்கள் இதைத் திரும்பப் பெறலாம்.
 Your Name	உங்கள் பெயர்
 Name and Picture	பெயரும் படமும்
-Done	முடிந்தது
 Name of the Family or Group	குடும்பம் அல்லது குழுவின் பெயர்
 No Longer Admin	நிர்வாகிப் பொறுப்பை எடு
 Hand the Head Role to {}?	தலைமைப் பொறுப்பை {}-இடம் ஒப்படைக்கவா?
@@ -114,6 +144,15 @@ Scan with the Camera	கேமராவால் ஸ்கேன் செய்
 {} invites you to “{}”.	{} உங்களை “{}”-க்கு அழைக்கிறார்.
 There is no code in this picture.	இந்தப் படத்தில் குறியீடு இல்லை.
 An admin still has to confirm you.	ஒரு நிர்வாகி உங்களை இன்னும் உறுதிசெய்ய வேண்டும்.
+No Comments Yet	இன்னும் கருத்துகள் இல்லை
+Write a Comment	கருத்து எழுது
+Send	அனுப்பு
+React with {}	{} மூலம் உணர்வைத் தெரிவி
+edited	திருத்தப்பட்டது
+Reply to {}	{}-க்குப் பதிலளி
+Reply	பதிலளி
+Edit	திருத்து
+Delete Comment?	கருத்தை நீக்கவா?
 {} changed your text	{} உங்கள் குறிப்பை மாற்றினார்
 Edit Text	குறிப்பைத் திருத்து
 Text	குறிப்பு
@@ -154,7 +193,6 @@ Family	குடும்பம்
 Album, month or person	ஆல்பம், மாதம் அல்லது நபர்
 _New Album…	புதிய ஆல்பம்… (_N)
 Add Pictures	படங்கள் சேர்
-More	மேலும்
 Main Menu	முதன்மைப் பட்டி
 Search	தேடு
 Families	குடும்பங்கள்

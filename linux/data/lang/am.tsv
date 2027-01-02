@@ -5,39 +5,72 @@ Scan Code	ኮድ ቃኝ
 Leporello is running already without a window.	Leporello ያለ መስኮት አስቀድሞ እየሠራ ነው።
 The original has not arrived completely yet.	ዋናው ፋይል ገና ሙሉ በሙሉ አልደረሰም።
 This format cannot be read here.	ይህ ቅርጸት እዚህ ሊነበብ አይችልም።
+Delete {} Picture for Everyone?	{} ሥዕል ለሁሉም ይሰረዝ?
+Delete {} Pictures for Everyone?	{} ሥዕሎች ለሁሉም ይሰረዙ?
+They disappear for everyone in the family.	በቤተሰቡ ውስጥ ላሉ ሁሉ ይጠፋሉ።
+Bin	መጣያ
+Gone for good in {} days	በ{} ቀናት ውስጥ እስከ መጨረሻው ይጠፋል
+Delete for Everybody	ለሁሉም ሰርዝ
+Export	ወደ ውጭ ላክ
+{0} of {1} pictures	{0} ከ{1} ሥዕሎች
+Exported	ወደ ውጭ ተልኳል
+Move {} Picture	{} ሥዕል አዛውር
+Move {} Pictures	{} ሥዕሎች አዛውር
+New Album	አዲስ አልበም
+Only Timeline	የጊዜ መስመር ብቻ
+Not in Any Album	በምንም አልበም ውስጥ የለም
+Taken	የተነሳበት
+Added By	የጨመረው
+Album	አልበም
+None	የለም
+Size	መጠን
+Arrived with {0} of {1}	ደርሷል፦ {0} ከ{1}
+Has It	ደርሶታል
+On Its Way	በመንገድ ላይ
+Info	መረጃ
+Rename	ስም ቀይር
+Take Off This Device	ከዚህ መሣሪያ አንሳ
+This frees {0}. The family keeps “{1}”, and you can get it back.	ይህ {0} ነጻ ያደርጋል። ቤተሰቡ “{1}” ን ይይዛል፣ መልሰው ማምጣትም ይችላሉ።
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ሥዕል ለሁሉም ይጠፋል። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ሥዕሎች ለሁሉም ይጠፋሉ። አስተዳዳሪዎች አልበሙን በ30 ቀናት ውስጥ መመለስ ይችላሉ።
+Delete “{}” for Everybody?	“{}” ለሁሉም ይሰረዝ?
+More	ተጨማሪ
+Done	ተከናውኗል
+Name of the Album	የአልበሙ ስም
+Get “{}” Back?	“{}” ይመለስ?
+Cancel	ይቅር
+Get It	አምጣ
 %-d %B %Y	%-d %B %Y
 Still Empty	ገና ባዶ ነው
 Drag pictures or videos here or open them with the plus.	ሥዕሎችን ወይም ቪዲዮዎችን ወደዚህ ይጎትቱ ወይም በመደመር ምልክቱ ይክፈቱ።
 No Results Found	ምንም ውጤት አልተገኘም
 Search for an album, a month or a person.	አልበም፣ ወር ወይም ሰው ይፈልጉ።
+Select	ምረጥ
+Into Album	ወደ አልበም
+picture	ሥዕል
+pictures	ሥዕሎች
 %A, %-d %B %Y	%A፣ %-d %B %Y
 Video	ቪዲዮ
 Photo	ፎቶ
 Text for the Album	ለአልበሙ ጽሑፍ
 Write Text	ጽሑፍ ጻፍ
-No Comments Yet	እስካሁን አስተያየት የለም
-Write a Comment	አስተያየት ጻፍ
-Send	ላክ
 Cannot Be Shown Here	እዚህ ሊታይ አይችልም
 The original is here and can be saved.	ዋናው ፋይል እዚህ አለ፣ ማስቀመጥም ይቻላል።
 Previous Picture	ቀዳሚ ሥዕል
 Next Picture	ቀጣይ ሥዕል
 Save Original	ዋናውን ፋይል አስቀምጥ
+Other Album	ሌላ አልበም
+Use as Cover	እንደ ሽፋን ተጠቀም
 Comments	አስተያየቶች
 Original saved	ዋናው ፋይል ተቀምጧል
 No Albums Yet	እስካሁን አልበም የለም
-picture	ሥዕል
-pictures	ሥዕሎች
+Being Left	በመውጣት ላይ
 Add Pictures to This Album	ወደዚህ አልበም ሥዕሎች ጨምር
-New Album	አዲስ አልበም
 Create	ፍጠር
 Name	ስም
 The bin is empty.	መጣያው ባዶ ነው።
-Gone for good in {} days	በ{} ቀናት ውስጥ እስከ መጨረሻው ይጠፋል
 Bring Back	መልስ
-Bin	መጣያ
 Your photos, only on your devices.	ፎቶዎችዎ፣ በመሣሪያዎችዎ ላይ ብቻ።
-Delete for Everybody	ለሁሉም ሰርዝ
 Invite	ጋብዝ
 Start	ፍጠር
 Join	ተቀላቀል
@@ -65,7 +98,6 @@ Later	በኋላ
 Decline	አትቀበል
 Add	ጨምር
 Let In	አስገባ
-Cancel	ይቅር
 Delete “{}” from This Device?	“{}” ከዚህ መሣሪያ ይሰረዝ?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	ከአሁን በኋላ በዚህ ቤተሰብ ውስጥ አይደሉም። እዚህ ያለው ለዘላለም ይጠፋል። ሌሎቹ ሁሉንም ይይዛሉ።
 Delete	ሰርዝ
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ቤ
 Leave “{}”?	ከ“{}” ይውጡ?
 Leave	ውጣ
 New Head Admin	አዲስ ዋና አስተዳዳሪ
-Delete “{}” for Everybody?	“{}” ለሁሉም ይሰረዝ?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	ቤተሰቡ ከዚህ ወዲያውኑ ይጠፋል። በሌሎቹ መሣሪያዎች ላይ ሁሉም አልበሞችና ሥዕሎች በ30 ቀናት ውስጥ ይሰረዛሉ። እስከዚያ ድረስ መመለስ ይችላሉ።
 Your Name	ስምዎ
 Name and Picture	ስምና ሥዕል
-Done	ተከናውኗል
 Name of the Family or Group	የቤተሰቡ ወይም የቡድኑ ስም
 No Longer Admin	አስተዳዳሪነት አንሳ
 Hand the Head Role to {}?	ዋና ኃላፊነቱ ለ{} ይተላለፍ?
@@ -114,6 +144,15 @@ Scan with the Camera	በካሜራ ቃኝ
 {} invites you to “{}”.	{} ወደ “{}” ይጋብዝዎታል።
 There is no code in this picture.	በዚህ ሥዕል ውስጥ ኮድ የለም።
 An admin still has to confirm you.	አስተዳዳሪ አሁንም እርስዎን ማረጋገጥ አለበት።
+No Comments Yet	እስካሁን አስተያየት የለም
+Write a Comment	አስተያየት ጻፍ
+Send	ላክ
+React with {}	በ{} ምላሽ ስጥ
+edited	ተስተካክሏል
+Reply to {}	ለ{} መልስ ስጥ
+Reply	መልስ ስጥ
+Edit	አርትዕ
+Delete Comment?	አስተያየቱ ይሰረዝ?
 {} changed your text	{} ጽሑፍዎን ቀይሯል
 Edit Text	ጽሑፍ አርትዕ
 Text	ጽሑፍ
@@ -154,7 +193,6 @@ Family	ቤተሰብ
 Album, month or person	አልበም፣ ወር ወይም ሰው
 _New Album…	_አዲስ አልበም…
 Add Pictures	ሥዕሎች ጨምር
-More	ተጨማሪ
 Main Menu	ዋና ምናሌ
 Search	ፈልግ
 Families	ቤተሰቦች

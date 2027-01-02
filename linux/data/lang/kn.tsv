@@ -5,39 +5,72 @@ Scan Code	ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ
 Leporello is running already without a window.	Leporello ಈಗಾಗಲೇ ವಿಂಡೋ ಇಲ್ಲದೆ ಚಾಲನೆಯಲ್ಲಿದೆ.
 The original has not arrived completely yet.	ಮೂಲ ಫೈಲ್ ಇನ್ನೂ ಪೂರ್ತಿಯಾಗಿ ಬಂದಿಲ್ಲ.
 This format cannot be read here.	ಈ ಫಾರ್ಮ್ಯಾಟ್ ಅನ್ನು ಇಲ್ಲಿ ಓದಲಾಗದು.
+Delete {} Picture for Everyone?	{} ಚಿತ್ರವನ್ನು ಎಲ್ಲರಿಗೂ ಅಳಿಸಬೇಕೆ?
+Delete {} Pictures for Everyone?	{} ಚಿತ್ರಗಳನ್ನು ಎಲ್ಲರಿಗೂ ಅಳಿಸಬೇಕೆ?
+They disappear for everyone in the family.	ಇವು ಕುಟುಂಬದ ಎಲ್ಲರಿಗೂ ಮಾಯವಾಗುತ್ತವೆ.
+Bin	ಕಸದ ಬುಟ್ಟಿ
+Gone for good in {} days	{} ದಿನಗಳಲ್ಲಿ ಶಾಶ್ವತವಾಗಿ ಹೋಗುತ್ತದೆ
+Delete for Everybody	ಎಲ್ಲರಿಗೂ ಅಳಿಸಿ
+Export	ರಫ್ತು ಮಾಡಿ
+{0} of {1} pictures	{1} ರಲ್ಲಿ {0} ಚಿತ್ರಗಳು
+Exported	ರಫ್ತಾಗಿದೆ
+Move {} Picture	{} ಚಿತ್ರ ಸರಿಸಿ
+Move {} Pictures	{} ಚಿತ್ರಗಳನ್ನು ಸರಿಸಿ
+New Album	ಹೊಸ ಆಲ್ಬಮ್
+Only Timeline	ಟೈಮ್‌ಲೈನ್ ಮಾತ್ರ
+Not in Any Album	ಯಾವುದೇ ಆಲ್ಬಮ್‌ನಲ್ಲಿಲ್ಲ
+Taken	ತೆಗೆದದ್ದು
+Added By	ಸೇರಿಸಿದವರು
+Album	ಆಲ್ಬಮ್
+None	ಯಾವುದೂ ಇಲ್ಲ
+Size	ಗಾತ್ರ
+Arrived with {0} of {1}	{1} ರಲ್ಲಿ {0} ಜನರಿಗೆ ತಲುಪಿದೆ
+Has It	ಇದೆ
+On Its Way	ದಾರಿಯಲ್ಲಿದೆ
+Info	ಮಾಹಿತಿ
+Rename	ಮರುಹೆಸರಿಸಿ
+Take Off This Device	ಈ ಸಾಧನದಿಂದ ತೆಗೆಯಿರಿ
+This frees {0}. The family keeps “{1}”, and you can get it back.	ಇದರಿಂದ {0} ಜಾಗ ಖಾಲಿಯಾಗುತ್ತದೆ. “{1}” ಕುಟುಂಬದ ಬಳಿ ಇರುತ್ತದೆ, ನೀವು ಮರಳಿ ಪಡೆಯಬಹುದು.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ಚಿತ್ರ ಎಲ್ಲರಿಗೂ ಮಾಯವಾಗುತ್ತದೆ. ಅಡ್ಮಿನ್‌ಗಳು 30 ದಿನಗಳವರೆಗೆ ಆಲ್ಬಮ್ ಮರಳಿ ತರಬಹುದು.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ಚಿತ್ರಗಳು ಎಲ್ಲರಿಗೂ ಮಾಯವಾಗುತ್ತವೆ. ಅಡ್ಮಿನ್‌ಗಳು 30 ದಿನಗಳವರೆಗೆ ಆಲ್ಬಮ್ ಮರಳಿ ತರಬಹುದು.
+Delete “{}” for Everybody?	“{}” ಅನ್ನು ಎಲ್ಲರಿಗೂ ಅಳಿಸಬೇಕೆ?
+More	ಇನ್ನಷ್ಟು
+Done	ಆಯಿತು
+Name of the Album	ಆಲ್ಬಮ್‌ನ ಹೆಸರು
+Get “{}” Back?	“{}” ಅನ್ನು ಮರಳಿ ತರಬೇಕೆ?
+Cancel	ರದ್ದುಮಾಡಿ
+Get It	ತನ್ನಿ
 %-d %B %Y	%-d %B %Y
 Still Empty	ಇನ್ನೂ ಖಾಲಿ
 Drag pictures or videos here or open them with the plus.	ಚಿತ್ರ ಅಥವಾ ವೀಡಿಯೊಗಳನ್ನು ಇಲ್ಲಿಗೆ ಎಳೆಯಿರಿ, ಅಥವಾ ಪ್ಲಸ್ ಮೂಲಕ ತೆರೆಯಿರಿ.
 No Results Found	ಯಾವುದೇ ಫಲಿತಾಂಶಗಳಿಲ್ಲ
 Search for an album, a month or a person.	ಆಲ್ಬಮ್, ತಿಂಗಳು ಅಥವಾ ವ್ಯಕ್ತಿಯನ್ನು ಹುಡುಕಿ.
+Select	ಆಯ್ಕೆಮಾಡಿ
+Into Album	ಆಲ್ಬಮ್‌ಗೆ
+picture	ಚಿತ್ರ
+pictures	ಚಿತ್ರಗಳು
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	ವೀಡಿಯೊ
 Photo	ಫೋಟೋ
 Text for the Album	ಆಲ್ಬಮ್‌ಗಾಗಿ ಬರಹ
 Write Text	ಬರಹ ಬರೆಯಿರಿ
-No Comments Yet	ಇನ್ನೂ ಕಾಮೆಂಟ್‌ಗಳಿಲ್ಲ
-Write a Comment	ಕಾಮೆಂಟ್ ಬರೆಯಿರಿ
-Send	ಕಳುಹಿಸಿ
 Cannot Be Shown Here	ಇಲ್ಲಿ ತೋರಿಸಲಾಗದು
 The original is here and can be saved.	ಮೂಲ ಫೈಲ್ ಇಲ್ಲಿದೆ, ಉಳಿಸಬಹುದು.
 Previous Picture	ಹಿಂದಿನ ಚಿತ್ರ
 Next Picture	ಮುಂದಿನ ಚಿತ್ರ
 Save Original	ಮೂಲ ಫೈಲ್ ಉಳಿಸಿ
+Other Album	ಬೇರೆ ಆಲ್ಬಮ್
+Use as Cover	ಮುಖಪುಟವಾಗಿ ಬಳಸಿ
 Comments	ಕಾಮೆಂಟ್‌ಗಳು
 Original saved	ಮೂಲ ಫೈಲ್ ಉಳಿಸಲಾಗಿದೆ
 No Albums Yet	ಇನ್ನೂ ಆಲ್ಬಮ್‌ಗಳಿಲ್ಲ
-picture	ಚಿತ್ರ
-pictures	ಚಿತ್ರಗಳು
+Being Left	ತೊರೆಯಲಾಗುತ್ತಿದೆ
 Add Pictures to This Album	ಈ ಆಲ್ಬಮ್‌ಗೆ ಚಿತ್ರಗಳನ್ನು ಸೇರಿಸಿ
-New Album	ಹೊಸ ಆಲ್ಬಮ್
 Create	ರಚಿಸಿ
 Name	ಹೆಸರು
 The bin is empty.	ಕಸದ ಬುಟ್ಟಿ ಖಾಲಿಯಾಗಿದೆ.
-Gone for good in {} days	{} ದಿನಗಳಲ್ಲಿ ಶಾಶ್ವತವಾಗಿ ಹೋಗುತ್ತದೆ
 Bring Back	ಮರಳಿ ತನ್ನಿ
-Bin	ಕಸದ ಬುಟ್ಟಿ
 Your photos, only on your devices.	ನಿಮ್ಮ ಫೋಟೋಗಳು, ನಿಮ್ಮ ಸಾಧನಗಳಲ್ಲಿ ಮಾತ್ರ.
-Delete for Everybody	ಎಲ್ಲರಿಗೂ ಅಳಿಸಿ
 Invite	ಆಹ್ವಾನಿಸಿ
 Start	ಪ್ರಾರಂಭಿಸಿ
 Join	ಸೇರಿ
@@ -65,7 +98,6 @@ Later	ನಂತರ
 Decline	ನಿರಾಕರಿಸಿ
 Add	ಸೇರಿಸಿ
 Let In	ಒಳಗೆ ಬಿಡಿ
-Cancel	ರದ್ದುಮಾಡಿ
 Delete “{}” from This Device?	“{}” ಅನ್ನು ಈ ಸಾಧನದಿಂದ ಅಳಿಸಬೇಕೆ?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	ನೀವು ಇನ್ನು ಈ ಕುಟುಂಬದಲ್ಲಿಲ್ಲ. ಇಲ್ಲಿರುವುದು ಶಾಶ್ವತವಾಗಿ ಹೋಗುತ್ತದೆ. ಇತರರ ಬಳಿ ಎಲ್ಲವೂ ಉಳಿಯುತ್ತದೆ.
 Delete	ಅಳಿಸಿ
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ಕ
 Leave “{}”?	“{}” ತೊರೆಯಬೇಕೆ?
 Leave	ತೊರೆಯಿರಿ
 New Head Admin	ಹೊಸ ಮುಖ್ಯ ಅಡ್ಮಿನ್
-Delete “{}” for Everybody?	“{}” ಅನ್ನು ಎಲ್ಲರಿಗೂ ಅಳಿಸಬೇಕೆ?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	ಕುಟುಂಬ ಇಲ್ಲಿಂದ ತಕ್ಷಣ ಮಾಯವಾಗುತ್ತದೆ. ಇತರರ ಸಾಧನಗಳಲ್ಲಿ ಎಲ್ಲಾ ಆಲ್ಬಮ್ ಮತ್ತು ಚಿತ್ರಗಳು 30 ದಿನಗಳಲ್ಲಿ ಅಳಿಯುತ್ತವೆ. ಅಲ್ಲಿಯವರೆಗೆ ನೀವು ಇದನ್ನು ಹಿಂಪಡೆಯಬಹುದು.
 Your Name	ನಿಮ್ಮ ಹೆಸರು
 Name and Picture	ಹೆಸರು ಮತ್ತು ಚಿತ್ರ
-Done	ಆಯಿತು
 Name of the Family or Group	ಕುಟುಂಬ ಅಥವಾ ಗುಂಪಿನ ಹೆಸರು
 No Longer Admin	ಇನ್ನು ಅಡ್ಮಿನ್ ಅಲ್ಲ
 Hand the Head Role to {}?	ಮುಖ್ಯ ಹೊಣೆಯನ್ನು {} ಅವರಿಗೆ ಒಪ್ಪಿಸಬೇಕೆ?
@@ -114,6 +144,15 @@ Scan with the Camera	ಕ್ಯಾಮರಾದಿಂದ ಸ್ಕ್ಯಾನ್ 
 {} invites you to “{}”.	{} ನಿಮ್ಮನ್ನು “{}” ಗೆ ಆಹ್ವಾನಿಸಿದ್ದಾರೆ.
 There is no code in this picture.	ಈ ಚಿತ್ರದಲ್ಲಿ ಕೋಡ್ ಇಲ್ಲ.
 An admin still has to confirm you.	ಅಡ್ಮಿನ್ ನಿಮ್ಮನ್ನು ಇನ್ನೂ ದೃಢೀಕರಿಸಬೇಕು.
+No Comments Yet	ಇನ್ನೂ ಕಾಮೆಂಟ್‌ಗಳಿಲ್ಲ
+Write a Comment	ಕಾಮೆಂಟ್ ಬರೆಯಿರಿ
+Send	ಕಳುಹಿಸಿ
+React with {}	{} ಮೂಲಕ ಪ್ರತಿಕ್ರಿಯಿಸಿ
+edited	ತಿದ್ದಲಾಗಿದೆ
+Reply to {}	{} ಅವರಿಗೆ ಉತ್ತರಿಸಿ
+Reply	ಉತ್ತರಿಸಿ
+Edit	ತಿದ್ದಿ
+Delete Comment?	ಕಾಮೆಂಟ್ ಅಳಿಸಬೇಕೆ?
 {} changed your text	{} ನಿಮ್ಮ ಬರಹವನ್ನು ಬದಲಿಸಿದ್ದಾರೆ
 Edit Text	ಬರಹ ತಿದ್ದಿ
 Text	ಬರಹ
@@ -154,7 +193,6 @@ Family	ಕುಟುಂಬ
 Album, month or person	ಆಲ್ಬಮ್, ತಿಂಗಳು ಅಥವಾ ವ್ಯಕ್ತಿ
 _New Album…	ಹೊಸ ಆಲ್ಬಮ್… (_N)
 Add Pictures	ಚಿತ್ರಗಳನ್ನು ಸೇರಿಸಿ
-More	ಇನ್ನಷ್ಟು
 Main Menu	ಮುಖ್ಯ ಮೆನು
 Search	ಹುಡುಕಿ
 Families	ಕುಟುಂಬಗಳು

@@ -502,3 +502,4 @@ g_6e858c	Uusi versio on saatavilla
 g_c1c100	Päivitä
 g_10814f	Päivitetään. Leporello avautuu sitten uudelleen.
 g_6982fd	Päivitys ei onnistunut
+g_a61ab1	Poista tästä laitteesta

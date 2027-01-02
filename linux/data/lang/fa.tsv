@@ -5,39 +5,72 @@ Scan Code	اسکن کد
 Leporello is running already without a window.	Leporello از قبل بدون پنجره در حال اجراست.
 The original has not arrived completely yet.	فایل اصلی هنوز کامل نرسیده است.
 This format cannot be read here.	این قالب اینجا خوانده نمی‌شود.
+Delete {} Picture for Everyone?	{} عکس برای همه حذف شود؟
+Delete {} Pictures for Everyone?	{} عکس برای همه حذف شود؟
+They disappear for everyone in the family.	برای همهٔ اعضای خانواده ناپدید می‌شوند.
+Bin	سطل زباله
+Gone for good in {} days	تا {} روز دیگر برای همیشه حذف می‌شود
+Delete for Everybody	حذف برای همه
+Export	برون‌بری
+{0} of {1} pictures	{0} از {1} عکس
+Exported	برون‌بری شد
+Move {} Picture	جابه‌جایی {} عکس
+Move {} Pictures	جابه‌جایی {} عکس
+New Album	آلبوم تازه
+Only Timeline	فقط خط زمان
+Not in Any Album	در هیچ آلبومی نیست
+Taken	تاریخ ثبت
+Added By	افزوده‌شده توسط
+Album	آلبوم
+None	هیچ‌کدام
+Size	اندازه
+Arrived with {0} of {1}	به {0} از {1} رسیده است
+Has It	دارد
+On Its Way	در راه است
+Info	اطلاعات
+Rename	تغییر نام
+Take Off This Device	برداشتن از این دستگاه
+This frees {0}. The family keeps “{1}”, and you can get it back.	با این کار {0} آزاد می‌شود. خانواده «{1}» را نگه می‌دارد و می‌توانید دوباره دریافتش کنید.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} عکس برای همه ناپدید می‌شود. مدیران می‌توانند تا ۳۰ روز آلبوم را بازگردانند.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} عکس برای همه ناپدید می‌شود. مدیران می‌توانند تا ۳۰ روز آلبوم را بازگردانند.
+Delete “{}” for Everybody?	«{}» برای همه حذف شود؟
+More	بیشتر
+Done	انجام شد
+Name of the Album	نام آلبوم
+Get “{}” Back?	«{}» دوباره دریافت شود؟
+Cancel	لغو
+Get It	دریافت
 %-d %B %Y	%-d %B %Y
 Still Empty	هنوز خالی است
 Drag pictures or videos here or open them with the plus.	عکس‌ها یا ویدیوها را اینجا بکشید یا با دکمهٔ افزودن بازشان کنید.
 No Results Found	نتیجه‌ای پیدا نشد
 Search for an album, a month or a person.	دنبال آلبوم، ماه یا شخص بگردید.
+Select	انتخاب
+Into Album	به آلبوم
+picture	عکس
+pictures	عکس
 %A, %-d %B %Y	%A، %-d %B %Y
 Video	ویدیو
 Photo	عکس
 Text for the Album	متن برای آلبوم
 Write Text	نوشتن متن
-No Comments Yet	هنوز نظری نیست
-Write a Comment	نظری بنویسید
-Send	فرستادن
 Cannot Be Shown Here	اینجا قابل نمایش نیست
 The original is here and can be saved.	فایل اصلی اینجاست و می‌توان ذخیره‌اش کرد.
 Previous Picture	عکس قبلی
 Next Picture	عکس بعدی
 Save Original	ذخیرهٔ فایل اصلی
+Other Album	آلبوم دیگر
+Use as Cover	استفاده به‌عنوان جلد
 Comments	نظرها
 Original saved	فایل اصلی ذخیره شد
 No Albums Yet	هنوز آلبومی نیست
-picture	عکس
-pictures	عکس
+Being Left	در حال ترک
 Add Pictures to This Album	افزودن عکس به این آلبوم
-New Album	آلبوم تازه
 Create	ساختن
 Name	نام
 The bin is empty.	سطل زباله خالی است.
-Gone for good in {} days	تا {} روز دیگر برای همیشه حذف می‌شود
 Bring Back	بازگرداندن
-Bin	سطل زباله
 Your photos, only on your devices.	عکس‌های شما، فقط روی دستگاه‌های خودتان.
-Delete for Everybody	حذف برای همه
 Invite	دعوت
 Start	ساختن
 Join	پیوستن
@@ -65,7 +98,6 @@ Later	بعداً
 Decline	رد کردن
 Add	افزودن
 Let In	اجازهٔ ورود
-Cancel	لغو
 Delete “{}” from This Device?	«{}» از این دستگاه حذف شود؟
 You are no longer in this family. What is here will be gone for good. The others keep everything.	دیگر عضو این خانواده نیستید. آنچه اینجاست برای همیشه از بین می‌رود. دیگران همه‌چیز را نگه می‌دارند.
 Delete	حذف
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	خ�
 Leave “{}”?	«{}» را ترک می‌کنید؟
 Leave	ترک کردن
 New Head Admin	مدیر اصلی تازه
-Delete “{}” for Everybody?	«{}» برای همه حذف شود؟
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	خانواده فوراً از اینجا ناپدید می‌شود. روی دستگاه‌های دیگران، همهٔ آلبوم‌ها و عکس‌ها تا ۳۰ روز دیگر حذف می‌شوند. تا آن زمان می‌توانید پشیمان شوید.
 Your Name	نام شما
 Name and Picture	نام و تصویر
-Done	انجام شد
 Name of the Family or Group	نام خانواده یا گروه
 No Longer Admin	برداشتن مدیریت
 Hand the Head Role to {}?	نقش مدیر اصلی به {} واگذار شود؟
@@ -114,6 +144,15 @@ Scan with the Camera	اسکن با دوربین
 {} invites you to “{}”.	{} شما را به «{}» دعوت می‌کند.
 There is no code in this picture.	در این تصویر کدی نیست.
 An admin still has to confirm you.	یک مدیر هنوز باید شما را تأیید کند.
+No Comments Yet	هنوز نظری نیست
+Write a Comment	نظری بنویسید
+Send	فرستادن
+React with {}	واکنش با {}
+edited	ویرایش‌شده
+Reply to {}	پاسخ به {}
+Reply	پاسخ
+Edit	ویرایش
+Delete Comment?	نظر حذف شود؟
 {} changed your text	{} متن شما را تغییر داد
 Edit Text	ویرایش متن
 Text	متن
@@ -154,7 +193,6 @@ Family	خانواده
 Album, month or person	آلبوم، ماه یا شخص
 _New Album…	_آلبوم تازه…
 Add Pictures	افزودن عکس
-More	بیشتر
 Main Menu	منوی اصلی
 Search	جستجو
 Families	خانواده‌ها

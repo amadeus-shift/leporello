@@ -5,39 +5,72 @@ Scan Code	Сканировать код
 Leporello is running already without a window.	Leporello уже работает без окна.
 The original has not arrived completely yet.	Оригинал ещё не пришёл полностью.
 This format cannot be read here.	Этот формат здесь не читается.
+Delete {} Picture for Everyone?	Удалить {} снимок для всех?
+Delete {} Pictures for Everyone?	Удалить {} снимков для всех?
+They disappear for everyone in the family.	Они исчезнут у всех в семье.
+Bin	Корзина
+Gone for good in {} days	Исчезнет навсегда через {} дней
+Delete for Everybody	Удалить для всех
+Export	Экспорт
+{0} of {1} pictures	{0} из {1} снимков
+Exported	Экспортировано
+Move {} Picture	Переместить {} снимок
+Move {} Pictures	Переместить {} снимков
+New Album	Новый альбом
+Only Timeline	Только лента
+Not in Any Album	Без альбома
+Taken	Снято
+Added By	Добавлено от
+Album	Альбом
+None	Нет
+Size	Размер
+Arrived with {0} of {1}	Получено: {0} из {1}
+Has It	Уже есть
+On Its Way	В пути
+Info	Сведения
+Rename	Переименовать
+Take Off This Device	Убрать с этого устройства
+This frees {0}. The family keeps “{1}”, and you can get it back.	Это освободит {0}. В семье «{1}» останется, и его можно вернуть.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} снимок исчезнет у всех. Админы могут вернуть альбом в течение 30 дней.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} снимков исчезнут у всех. Админы могут вернуть альбом в течение 30 дней.
+Delete “{}” for Everybody?	Удалить «{}» для всех?
+More	Ещё
+Done	Готово
+Name of the Album	Название альбома
+Get “{}” Back?	Вернуть «{}»?
+Cancel	Отмена
+Get It	Вернуть
 %-d %B %Y	%-d %B %Y
 Still Empty	Пока пусто
 Drag pictures or videos here or open them with the plus.	Перетащите сюда фото или видео либо откройте их кнопкой «плюс».
 No Results Found	Ничего не найдено
 Search for an album, a month or a person.	Ищите альбом, месяц или человека.
+Select	Выбрать
+Into Album	В альбом
+picture	снимок
+pictures	снимков
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Видео
 Photo	Фото
 Text for the Album	Текст для альбома
 Write Text	Написать текст
-No Comments Yet	Комментариев пока нет
-Write a Comment	Написать комментарий
-Send	Отправить
 Cannot Be Shown Here	Здесь нельзя показать
 The original is here and can be saved.	Оригинал здесь, его можно сохранить.
 Previous Picture	Предыдущий снимок
 Next Picture	Следующий снимок
 Save Original	Сохранить оригинал
+Other Album	Другой альбом
+Use as Cover	Сделать обложкой
 Comments	Комментарии
 Original saved	Оригинал сохранён
 No Albums Yet	Альбомов пока нет
-picture	снимок
-pictures	снимков
+Being Left	Идёт выход
 Add Pictures to This Album	Добавить снимки в этот альбом
-New Album	Новый альбом
 Create	Создать
 Name	Название
 The bin is empty.	Корзина пуста.
-Gone for good in {} days	Исчезнет навсегда через {} дней
 Bring Back	Вернуть
-Bin	Корзина
 Your photos, only on your devices.	Ваши фото только на ваших устройствах.
-Delete for Everybody	Удалить для всех
 Invite	Пригласить
 Start	Создать
 Join	Присоединиться
@@ -65,7 +98,6 @@ Later	Позже
 Decline	Отклонить
 Add	Добавить
 Let In	Впустить
-Cancel	Отмена
 Delete “{}” from This Device?	Удалить «{}» с этого устройства?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Вы больше не в этой семье. То, что здесь есть, исчезнет навсегда. У других всё останется.
 Delete	Удалить
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	С�
 Leave “{}”?	Выйти из «{}»?
 Leave	Выйти
 New Head Admin	Новый главный админ
-Delete “{}” for Everybody?	Удалить «{}» для всех?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Семья сразу исчезнет отсюда. На устройствах остальных все альбомы и снимки удалятся через 30 дней. До этого можно отменить.
 Your Name	Ваше имя
 Name and Picture	Имя и фото
-Done	Готово
 Name of the Family or Group	Название семьи или группы
 No Longer Admin	Снять роль админа
 Hand the Head Role to {}?	Передать роль главного: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Сканировать камерой
 {} invites you to “{}”.	{} приглашает вас в «{}».
 There is no code in this picture.	На этом изображении нет кода.
 An admin still has to confirm you.	Админ ещё должен вас подтвердить.
+No Comments Yet	Комментариев пока нет
+Write a Comment	Написать комментарий
+Send	Отправить
+React with {}	Реакция {}
+edited	изменено
+Reply to {}	Ответ: {}
+Reply	Ответить
+Edit	Изменить
+Delete Comment?	Удалить комментарий?
 {} changed your text	{}: правки в вашем тексте
 Edit Text	Изменить текст
 Text	Текст
@@ -154,7 +193,6 @@ Family	Семья
 Album, month or person	Альбом, месяц или человек
 _New Album…	_Новый альбом…
 Add Pictures	Добавить снимки
-More	Ещё
 Main Menu	Главное меню
 Search	Поиск
 Families	Семьи

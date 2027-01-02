@@ -5,39 +5,72 @@ Scan Code	Skano kodin
 Leporello is running already without a window.	Leporello po funksionon tashmë pa dritare.
 The original has not arrived completely yet.	Origjinali nuk ka mbërritur ende plotësisht.
 This format cannot be read here.	Ky format nuk mund të lexohet këtu.
+Delete {} Picture for Everyone?	Të fshihet {} foto për të gjithë?
+Delete {} Pictures for Everyone?	Të fshihen {} foto për të gjithë?
+They disappear for everyone in the family.	Zhduken për të gjithë në familje.
+Bin	Koshi
+Gone for good in {} days	Zhduket përgjithmonë pas {} ditësh
+Delete for Everybody	Fshi për të gjithë
+Export	Eksporto
+{0} of {1} pictures	{0} nga {1} foto
+Exported	U eksportua
+Move {} Picture	Zhvendos {} foto
+Move {} Pictures	Zhvendos {} foto
+New Album	Album i ri
+Only Timeline	Vetëm kronologjia
+Not in Any Album	Në asnjë album
+Taken	Shkrepur
+Added By	Shtuar nga
+Album	Albumi
+None	Asnjë
+Size	Madhësia
+Arrived with {0} of {1}	Mbërritur: {0} nga {1}
+Has It	E ka
+On Its Way	Në rrugë
+Info	Informacion
+Rename	Riemërto
+Take Off This Device	Hiqe nga kjo pajisje
+This frees {0}. The family keeps “{1}”, and you can get it back.	Lirohen {0}. Familja e mban «{1}» dhe mund ta rikthesh.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} foto zhduket për të gjithë. Administratorët mund ta rikthejnë albumin për 30 ditë.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} foto zhduken për të gjithë. Administratorët mund ta rikthejnë albumin për 30 ditë.
+Delete “{}” for Everybody?	Të fshihet «{}» për të gjithë?
+More	Më shumë
+Done	U krye
+Name of the Album	Emri i albumit
+Get “{}” Back?	Të rikthehet «{}»?
+Cancel	Anulo
+Get It	Riktheje
 %-d %B %Y	%-d %B %Y
 Still Empty	Ende bosh
 Drag pictures or videos here or open them with the plus.	Tërhiq foto ose video këtu ose hapi me plusin.
 No Results Found	Nuk u gjet asnjë rezultat
 Search for an album, a month or a person.	Kërko një album, muaj ose person.
+Select	Zgjidh
+Into Album	Në album
+picture	foto
+pictures	foto
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Tekst për albumin
 Write Text	Shkruaj tekst
-No Comments Yet	Ende pa komente
-Write a Comment	Shkruaj një koment
-Send	Dërgo
 Cannot Be Shown Here	Nuk mund të shfaqet këtu
 The original is here and can be saved.	Origjinali është këtu dhe mund të ruhet.
 Previous Picture	Fotoja e mëparshme
 Next Picture	Fotoja tjetër
 Save Original	Ruaj origjinalin
+Other Album	Album tjetër
+Use as Cover	Përdor si kopertinë
 Comments	Komentet
 Original saved	Origjinali u ruajt
 No Albums Yet	Ende pa albume
-picture	foto
-pictures	foto
+Being Left	Po largohesh
 Add Pictures to This Album	Shto foto në këtë album
-New Album	Album i ri
 Create	Krijo
 Name	Emri
 The bin is empty.	Koshi është bosh.
-Gone for good in {} days	Zhduket përgjithmonë pas {} ditësh
 Bring Back	Rikthe
-Bin	Koshi
 Your photos, only on your devices.	Fotot e tua, vetëm në pajisjet e tua.
-Delete for Everybody	Fshi për të gjithë
 Invite	Fto
 Start	Krijo
 Join	Bashkohu
@@ -65,7 +98,6 @@ Later	Më vonë
 Decline	Refuzo
 Add	Shto
 Let In	Prano
-Cancel	Anulo
 Delete “{}” from This Device?	Të fshihet «{}» nga kjo pajisje?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Nuk je më në këtë familje. Ajo që është këtu do të zhduket përgjithmonë. Të tjerët mbajnë gjithçka.
 Delete	Fshi
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Fam
 Leave “{}”?	Të largohesh nga «{}»?
 Leave	Largohu
 New Head Admin	Administrator kryesor i ri
-Delete “{}” for Everybody?	Të fshihet «{}» për të gjithë?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Familja zhduket menjëherë nga këtu. Në pajisjet e të tjerëve, të gjitha albumet dhe fotot fshihen pas 30 ditësh. Deri atëherë mund ta zhbësh.
 Your Name	Emri yt
 Name and Picture	Emri dhe fotoja
-Done	U krye
 Name of the Family or Group	Emri i familjes ose grupit
 No Longer Admin	Hiqe si administrator
 Hand the Head Role to {}?	T’i dorëzohet roli kryesor {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skano me kamerë
 {} invites you to “{}”.	{} të fton te «{}».
 There is no code in this picture.	Nuk ka kod në këtë foto.
 An admin still has to confirm you.	Një administrator duhet ende të të konfirmojë.
+No Comments Yet	Ende pa komente
+Write a Comment	Shkruaj një koment
+Send	Dërgo
+React with {}	Reago me {}
+edited	ndryshuar
+Reply to {}	Përgjigje për {}
+Reply	Përgjigju
+Edit	Ndrysho
+Delete Comment?	Të fshihet komenti?
 {} changed your text	{} ndryshoi tekstin tënd
 Edit Text	Ndrysho tekstin
 Text	Tekst
@@ -154,7 +193,6 @@ Family	Familja
 Album, month or person	Album, muaj ose person
 _New Album…	Album i _ri…
 Add Pictures	Shto foto
-More	Më shumë
 Main Menu	Menyja kryesore
 Search	Kërko
 Families	Familjet

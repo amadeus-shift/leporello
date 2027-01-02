@@ -165,7 +165,7 @@ pub fn let_in(shown: &Rc<Shown>, asking: &AskingView, family: &str) {
 }
 
 /// Asks a question with one answer that changes something.
-async fn sure(shown: &Rc<Shown>, title: &str, why: &str, yes: &str) -> bool {
+pub async fn sure(shown: &Rc<Shown>, title: &str, why: &str, yes: &str) -> bool {
     let dialog = adw::AlertDialog::new(Some(title), Some(why));
     dialog.add_responses(&[("no", &tr("Abbrechen", "Cancel")), ("yes", yes)]);
     dialog.set_response_appearance("yes", adw::ResponseAppearance::Destructive);

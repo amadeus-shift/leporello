@@ -5,39 +5,72 @@ Scan Code	ကုဒ် စကင်ဖတ်ရန်
 Leporello is running already without a window.	Leporello သည် ဝင်းဒိုးမပါဘဲ အလုပ်လုပ်နေပြီးသားဖြစ်သည်။
 The original has not arrived completely yet.	မူရင်းဖိုင် အပြည့်အစုံ မရောက်သေးပါ။
 This format cannot be read here.	ဤဖော်မတ်ကို ဤနေရာတွင် ဖတ်၍မရပါ။
+Delete {} Picture for Everyone?	ပုံ {} ပုံကို အားလုံးအတွက် ဖျက်မလား။
+Delete {} Pictures for Everyone?	ပုံ {} ပုံကို အားလုံးအတွက် ဖျက်မလား။
+They disappear for everyone in the family.	မိသားစုဝင်အားလုံးထံမှ ပျောက်သွားပါမည်။
+Bin	အမှိုက်ပုံး
+Gone for good in {} days	{} ရက်အတွင်း အပြီးပျက်မည်
+Delete for Everybody	အားလုံးအတွက် ဖျက်ရန်
+Export	ထုတ်ယူရန်
+{0} of {1} pictures	ပုံ {1} ပုံအနက် {0} ပုံ
+Exported	ထုတ်ယူပြီးပြီ
+Move {} Picture	ပုံ {} ပုံ ရွှေ့ရန်
+Move {} Pictures	ပုံ {} ပုံ ရွှေ့ရန်
+New Album	အယ်လ်ဘမ်အသစ်
+Only Timeline	အချိန်စဉ်တွင်သာ
+Not in Any Album	မည်သည့်အယ်လ်ဘမ်တွင်မျှ မပါ
+Taken	ရိုက်ချိန်
+Added By	ထည့်သူ
+Album	အယ်လ်ဘမ်
+None	မရှိ
+Size	အရွယ်အစား
+Arrived with {0} of {1}	{1} ဦးအနက် {0} ဦးထံ ရောက်ပြီ
+Has It	ရပြီ
+On Its Way	လမ်းတွင်ရှိ
+Info	အချက်အလက်
+Rename	အမည်ပြောင်းရန်
+Take Off This Device	ဤစက်မှ ဖယ်ရန်
+This frees {0}. The family keeps “{1}”, and you can get it back.	{0} နေရာ ပြန်ရပါမည်။ “{1}” ကို မိသားစုက သိမ်းထားပြီး သင် ပြန်ယူနိုင်ပါသည်။
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	ပုံ {} ပုံ အားလုံးထံမှ ပျောက်ပါမည်။ အက်ဒမင်များက ရက် ၃၀ အတွင်း အယ်လ်ဘမ်ကို ပြန်ယူနိုင်သည်။
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	ပုံ {} ပုံ အားလုံးထံမှ ပျောက်ပါမည်။ အက်ဒမင်များက ရက် ၃၀ အတွင်း အယ်လ်ဘမ်ကို ပြန်ယူနိုင်သည်။
+Delete “{}” for Everybody?	“{}” ကို အားလုံးအတွက် ဖျက်မလား။
+More	နောက်ထပ်
+Done	ပြီးပြီ
+Name of the Album	အယ်လ်ဘမ်အမည်
+Get “{}” Back?	“{}” ကို ပြန်ယူမလား။
+Cancel	မလုပ်တော့ပါ
+Get It	ပြန်ယူရန်
 %-d %B %Y	%-d %B %Y
 Still Empty	ဗလာပဲ ရှိသေးသည်
 Drag pictures or videos here or open them with the plus.	ပုံ သို့မဟုတ် ဗီဒီယိုများကို ဤနေရာသို့ ဆွဲချပါ သို့မဟုတ် အပေါင်းခလုတ်ဖြင့် ဖွင့်ပါ။
 No Results Found	ရလဒ် မတွေ့ပါ
 Search for an album, a month or a person.	အယ်လ်ဘမ်၊ လ သို့မဟုတ် လူကို ရှာပါ။
+Select	ရွေးရန်
+Into Album	အယ်လ်ဘမ်ထဲသို့
+picture	ပုံ
+pictures	ပုံများ
 %A, %-d %B %Y	%A၊ %-d %B %Y
 Video	ဗီဒီယို
 Photo	ဓာတ်ပုံ
 Text for the Album	အယ်လ်ဘမ်အတွက် စာ
 Write Text	စာရေးရန်
-No Comments Yet	မှတ်ချက် မရှိသေးပါ
-Write a Comment	မှတ်ချက်ရေးရန်
-Send	ပို့ရန်
 Cannot Be Shown Here	ဤနေရာတွင် မပြနိုင်ပါ
 The original is here and can be saved.	မူရင်းဖိုင် ဤနေရာတွင်ရှိပြီး သိမ်းနိုင်ပါသည်။
 Previous Picture	ယခင်ပုံ
 Next Picture	နောက်ပုံ
 Save Original	မူရင်းဖိုင် သိမ်းရန်
+Other Album	အခြားအယ်လ်ဘမ်
+Use as Cover	မျက်နှာဖုံးအဖြစ်သုံးရန်
 Comments	မှတ်ချက်များ
 Original saved	မူရင်းဖိုင် သိမ်းပြီး
 No Albums Yet	အယ်လ်ဘမ် မရှိသေးပါ
-picture	ပုံ
-pictures	ပုံများ
+Being Left	ထွက်နေသည်
 Add Pictures to This Album	ဤအယ်လ်ဘမ်သို့ ပုံထည့်ရန်
-New Album	အယ်လ်ဘမ်အသစ်
 Create	ဖန်တီးရန်
 Name	အမည်
 The bin is empty.	အမှိုက်ပုံး ဗလာဖြစ်နေသည်။
-Gone for good in {} days	{} ရက်အတွင်း အပြီးပျက်မည်
 Bring Back	ပြန်ယူရန်
-Bin	အမှိုက်ပုံး
 Your photos, only on your devices.	သင့်ဓာတ်ပုံများ၊ သင့်စက်များတွင်သာ။
-Delete for Everybody	အားလုံးအတွက် ဖျက်ရန်
 Invite	ဖိတ်ရန်
 Start	စတင်ရန်
 Join	ဝင်ရန်
@@ -65,7 +98,6 @@ Later	နောက်မှ
 Decline	ငြင်းပယ်ရန်
 Add	ထည့်ရန်
 Let In	ဝင်ခွင့်ပြုရန်
-Cancel	မလုပ်တော့ပါ
 Delete “{}” from This Device?	“{}” ကို ဤစက်မှ ဖျက်မလား။
 You are no longer in this family. What is here will be gone for good. The others keep everything.	သင် ဤမိသားစုထဲတွင် မရှိတော့ပါ။ ဤနေရာရှိသမျှ အပြီးပျက်မည်။ အခြားသူများထံ အားလုံး ကျန်နေမည်။
 Delete	ဖျက်ရန်
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	မ
 Leave “{}”?	“{}” မှ ထွက်မလား။
 Leave	ထွက်ရန်
 New Head Admin	အက်ဒမင်ချုပ်အသစ်
-Delete “{}” for Everybody?	“{}” ကို အားလုံးအတွက် ဖျက်မလား။
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	မိသားစုသည် ဤနေရာမှ ချက်ချင်း ပျောက်သွားမည်။ အခြားသူများ၏ စက်များတွင် အယ်လ်ဘမ်နှင့် ပုံအားလုံး ရက် ၃၀ အတွင်း ဖျက်ခံရမည်။ ထိုအချိန်အထိ သင် ပြန်ရုပ်သိမ်းနိုင်သည်။
 Your Name	သင့်အမည်
 Name and Picture	အမည်နှင့် ပုံ
-Done	ပြီးပြီ
 Name of the Family or Group	မိသားစု သို့မဟုတ် အဖွဲ့အမည်
 No Longer Admin	အက်ဒမင်မှ ရုပ်သိမ်းရန်
 Hand the Head Role to {}?	ချုပ်တာဝန်ကို {} ထံ လွှဲပေးမလား။
@@ -114,6 +144,15 @@ Scan with the Camera	ကင်မရာဖြင့် စကင်ဖတ်ရ�
 {} invites you to “{}”.	{} က သင့်ကို “{}” သို့ ဖိတ်ထားသည်။
 There is no code in this picture.	ဤပုံတွင် ကုဒ်မပါပါ။
 An admin still has to confirm you.	အက်ဒမင်တစ်ဦးက သင့်ကို အတည်ပြုရန် ကျန်ပါသေးသည်။
+No Comments Yet	မှတ်ချက် မရှိသေးပါ
+Write a Comment	မှတ်ချက်ရေးရန်
+Send	ပို့ရန်
+React with {}	{} ဖြင့် တုံ့ပြန်ရန်
+edited	ပြင်ထားသည်
+Reply to {}	{} ကို ပြန်ဖြေရန်
+Reply	ပြန်ဖြေရန်
+Edit	ပြင်ရန်
+Delete Comment?	မှတ်ချက်ကို ဖျက်မလား။
 {} changed your text	{} က သင့်စာကို ပြင်လိုက်သည်
 Edit Text	စာပြင်ရန်
 Text	စာ
@@ -154,7 +193,6 @@ Family	မိသားစု
 Album, month or person	အယ်လ်ဘမ်၊ လ သို့မဟုတ် လူ
 _New Album…	အယ်လ်ဘမ်အသစ်… (_N)
 Add Pictures	ပုံများထည့်ရန်
-More	နောက်ထပ်
 Main Menu	ပင်မ မီနူး
 Search	ရှာရန်
 Families	မိသားစုများ

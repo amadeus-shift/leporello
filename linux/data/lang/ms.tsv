@@ -5,39 +5,72 @@ Scan Code	Imbas Kod
 Leporello is running already without a window.	Leporello sudah berjalan tanpa tetingkap.
 The original has not arrived completely yet.	Fail asal belum tiba sepenuhnya.
 This format cannot be read here.	Format ini tidak boleh dibaca di sini.
+Delete {} Picture for Everyone?	Padam {} gambar untuk semua?
+Delete {} Pictures for Everyone?	Padam {} gambar untuk semua?
+They disappear for everyone in the family.	Ia akan hilang untuk semua orang dalam keluarga.
+Bin	Tong sampah
+Gone for good in {} days	Hilang selamanya dalam {} hari
+Delete for Everybody	Padam untuk Semua
+Export	Eksport
+{0} of {1} pictures	{0} daripada {1} gambar
+Exported	Dieksport
+Move {} Picture	Alihkan {} gambar
+Move {} Pictures	Alihkan {} gambar
+New Album	Album Baharu
+Only Timeline	Garis masa sahaja
+Not in Any Album	Tidak dalam mana-mana album
+Taken	Diambil
+Added By	Ditambah oleh
+Album	Album
+None	Tiada
+Size	Saiz
+Arrived with {0} of {1}	Tiba pada {0} daripada {1}
+Has It	Sudah ada
+On Its Way	Dalam perjalanan
+Info	Maklumat
+Rename	Namakan semula
+Take Off This Device	Keluarkan daripada peranti ini
+This frees {0}. The family keeps “{1}”, and you can get it back.	Ini mengosongkan {0}. Keluarga kekal menyimpan “{1}”, dan anda boleh mendapatkannya semula.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} gambar akan hilang untuk semua orang. Pentadbir boleh mengembalikan album selama 30 hari.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} gambar akan hilang untuk semua orang. Pentadbir boleh mengembalikan album selama 30 hari.
+Delete “{}” for Everybody?	Padam “{}” untuk Semua?
+More	Lagi
+Done	Selesai
+Name of the Album	Nama album
+Get “{}” Back?	Dapatkan semula “{}”?
+Cancel	Batal
+Get It	Dapatkan
 %-d %B %Y	%-d %B %Y
 Still Empty	Masih Kosong
 Drag pictures or videos here or open them with the plus.	Seret gambar atau video ke sini, atau buka dengan butang tambah.
 No Results Found	Tiada Hasil Ditemui
 Search for an album, a month or a person.	Cari album, bulan atau orang.
+Select	Pilih
+Into Album	Ke dalam album
+picture	gambar
+pictures	gambar
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Teks untuk Album
 Write Text	Tulis Teks
-No Comments Yet	Belum Ada Komen
-Write a Comment	Tulis Komen
-Send	Hantar
 Cannot Be Shown Here	Tidak Boleh Dipaparkan di Sini
 The original is here and can be saved.	Fail asal ada di sini dan boleh disimpan.
 Previous Picture	Gambar Sebelumnya
 Next Picture	Gambar Seterusnya
 Save Original	Simpan Fail Asal
+Other Album	Album lain
+Use as Cover	Jadikan kulit album
 Comments	Komen
 Original saved	Fail asal disimpan
 No Albums Yet	Belum Ada Album
-picture	gambar
-pictures	gambar
+Being Left	Sedang ditinggalkan
 Add Pictures to This Album	Tambah Gambar ke Album Ini
-New Album	Album Baharu
 Create	Cipta
 Name	Nama
 The bin is empty.	Tong sampah kosong.
-Gone for good in {} days	Hilang selamanya dalam {} hari
 Bring Back	Kembalikan
-Bin	Tong sampah
 Your photos, only on your devices.	Foto anda, hanya pada peranti anda.
-Delete for Everybody	Padam untuk Semua
 Invite	Jemput
 Start	Mulakan
 Join	Sertai
@@ -65,7 +98,6 @@ Later	Nanti
 Decline	Tolak
 Add	Tambah
 Let In	Benarkan Masuk
-Cancel	Batal
 Delete “{}” from This Device?	Padam “{}” daripada Peranti Ini?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Anda tidak lagi dalam keluarga ini. Yang ada di sini akan hilang selamanya. Yang lain menyimpan semuanya.
 Delete	Padam
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Kel
 Leave “{}”?	Tinggalkan “{}”?
 Leave	Keluar
 New Head Admin	Ketua Pentadbir Baharu
-Delete “{}” for Everybody?	Padam “{}” untuk Semua?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Keluarga hilang dari sini serta-merta. Pada peranti orang lain, semua album dan gambar dipadam dalam 30 hari. Anda boleh menariknya balik sebelum itu.
 Your Name	Nama Anda
 Name and Picture	Nama dan Gambar
-Done	Selesai
 Name of the Family or Group	Nama Keluarga atau Kumpulan
 No Longer Admin	Bukan Pentadbir Lagi
 Hand the Head Role to {}?	Serahkan Peranan Ketua kepada {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Imbas dengan Kamera
 {} invites you to “{}”.	{} menjemput anda ke “{}”.
 There is no code in this picture.	Tiada kod dalam gambar ini.
 An admin still has to confirm you.	Seorang pentadbir masih perlu mengesahkan anda.
+No Comments Yet	Belum Ada Komen
+Write a Comment	Tulis Komen
+Send	Hantar
+React with {}	Beri reaksi {}
+edited	diedit
+Reply to {}	Balas {}
+Reply	Balas
+Edit	Edit
+Delete Comment?	Padam komen?
 {} changed your text	{} mengubah teks anda
 Edit Text	Edit Teks
 Text	Teks
@@ -154,7 +193,6 @@ Family	Keluarga
 Album, month or person	Album, bulan atau orang
 _New Album…	Album _Baharu…
 Add Pictures	Tambah Gambar
-More	Lagi
 Main Menu	Menu Utama
 Search	Cari
 Families	Keluarga

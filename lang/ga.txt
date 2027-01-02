@@ -568,3 +568,4 @@ g_6e858c	Tá leagan nua ann
 g_c1c100	Nuashonraigh
 g_10814f	Á nuashonrú. Osclóidh Leporello arís ina dhiaidh sin.
 g_6982fd	Níor éirigh leis an nuashonrú
+g_a61ab1	Bain den ghléas seo

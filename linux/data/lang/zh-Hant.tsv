@@ -5,39 +5,72 @@ Scan Code	掃描 QR 碼
 Leporello is running already without a window.	Leporello 已在沒有視窗的情況下執行。
 The original has not arrived completely yet.	原始檔尚未完整傳到。
 This format cannot be read here.	這裡無法讀取此格式。
+Delete {} Picture for Everyone?	要為所有人刪除{}張照片嗎？
+Delete {} Pictures for Everyone?	要為所有人刪除{}張照片嗎？
+They disappear for everyone in the family.	全家人那裡都會消失。
+Bin	垃圾桶
+Gone for good in {} days	{}天後永久刪除
+Delete for Everybody	為所有人刪除
+Export	匯出
+{0} of {1} pictures	{0}/{1}張照片
+Exported	已匯出
+Move {} Picture	移動{}張照片
+Move {} Pictures	移動{}張照片
+New Album	新增相簿
+Only Timeline	僅時間軸
+Not in Any Album	不放入任何相簿
+Taken	拍攝時間
+Added By	新增者
+Album	相簿
+None	無
+Size	大小
+Arrived with {0} of {1}	已送達 {0}/{1}
+Has It	已收到
+On Its Way	傳送中
+Info	詳細資訊
+Rename	重新命名
+Take Off This Device	從這部裝置移除
+This frees {0}. The family keeps “{1}”, and you can get it back.	將釋出{0}。家庭仍保留「{1}」，你可以隨時取回。
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{}張照片會在所有人那裡消失。管理員可在30天內還原相簿。
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{}張照片會在所有人那裡消失。管理員可在30天內還原相簿。
+Delete “{}” for Everybody?	要為所有人刪除「{}」嗎？
+More	更多
+Done	完成
+Name of the Album	相簿名稱
+Get “{}” Back?	要取回「{}」嗎？
+Cancel	取消
+Get It	取回
 %-d %B %Y	%Y年%-m月%-d日
 Still Empty	還是空的
 Drag pictures or videos here or open them with the plus.	將照片或影片拖曳到這裡，或用加號開啟。
 No Results Found	找不到結果
 Search for an album, a month or a person.	搜尋相簿、月份或人物。
+Select	選取
+Into Album	放入相簿
+picture	張照片
+pictures	張照片
 %A, %-d %B %Y	%Y年%-m月%-d日 %A
 Video	影片
 Photo	照片
 Text for the Album	相簿文字
 Write Text	寫文字
-No Comments Yet	還沒有留言
-Write a Comment	撰寫留言
-Send	傳送
 Cannot Be Shown Here	這裡無法顯示
 The original is here and can be saved.	原始檔在這裡，可以儲存。
 Previous Picture	上一張照片
 Next Picture	下一張照片
 Save Original	儲存原始檔
+Other Album	其他相簿
+Use as Cover	設為封面
 Comments	留言
 Original saved	原始檔已儲存
 No Albums Yet	還沒有相簿
-picture	張照片
-pictures	張照片
+Being Left	退出中
 Add Pictures to This Album	新增照片到此相簿
-New Album	新增相簿
 Create	建立
 Name	名稱
 The bin is empty.	垃圾桶是空的。
-Gone for good in {} days	{}天後永久刪除
 Bring Back	還原
-Bin	垃圾桶
 Your photos, only on your devices.	你的照片，只在你們的裝置上。
-Delete for Everybody	為所有人刪除
 Invite	邀請
 Start	建立
 Join	加入
@@ -65,7 +98,6 @@ Later	稍後
 Decline	拒絕
 Add	新增
 Let In	讓他加入
-Cancel	取消
 Delete “{}” from This Device?	要從這部裝置刪除「{}」嗎？
 You are no longer in this family. What is here will be gone for good. The others keep everything.	你已不在這個家庭中。這裡的內容將永久消失，其他人仍保留全部內容。
 Delete	刪除
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	這
 Leave “{}”?	要退出「{}」嗎？
 Leave	退出
 New Head Admin	新的主要管理員
-Delete “{}” for Everybody?	要為所有人刪除「{}」嗎？
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	這個家庭會立即從這裡消失。其他人裝置上的所有相簿和照片將在30天後刪除。在那之前你可以反悔。
 Your Name	你的名字
 Name and Picture	名字和大頭照
-Done	完成
 Name of the Family or Group	家庭或群組名稱
 No Longer Admin	取消管理員
 Hand the Head Role to {}?	要將主要管理員身分移交給{}嗎？
@@ -114,6 +144,15 @@ Scan with the Camera	用相機掃描
 {} invites you to “{}”.	{}邀請你加入「{}」。
 There is no code in this picture.	這張圖片裡沒有 QR 碼。
 An admin still has to confirm you.	還需要一位管理員確認你。
+No Comments Yet	還沒有留言
+Write a Comment	撰寫留言
+Send	傳送
+React with {}	用{}回應
+edited	已編輯
+Reply to {}	回覆{}
+Reply	回覆
+Edit	編輯
+Delete Comment?	要刪除留言嗎？
 {} changed your text	{}修改了你的文字
 Edit Text	編輯文字
 Text	文字
@@ -154,7 +193,6 @@ Family	家庭
 Album, month or person	相簿、月份或人物
 _New Album…	新增相簿(_N)…
 Add Pictures	新增照片
-More	更多
 Main Menu	主選單
 Search	搜尋
 Families	家庭

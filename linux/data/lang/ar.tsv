@@ -5,39 +5,72 @@ Scan Code	مسح الرمز
 Leporello is running already without a window.	Leporello يعمل بالفعل من دون نافذة.
 The original has not arrived completely yet.	لم يصل الأصل كاملًا بعد.
 This format cannot be read here.	تتعذّر قراءة هذا التنسيق هنا.
+Delete {} Picture for Everyone?	حذف صورة واحدة للجميع؟
+Delete {} Pictures for Everyone?	حذف {} صورة للجميع؟
+They disappear for everyone in the family.	ستختفي لدى كل أفراد العائلة.
+Bin	المهملات
+Gone for good in {} days	يُحذف نهائيًا خلال {} يوم
+Delete for Everybody	حذف للجميع
+Export	تصدير
+{0} of {1} pictures	{0} من {1} صورة
+Exported	تم التصدير
+Move {} Picture	نقل صورة واحدة
+Move {} Pictures	نقل {} صورة
+New Album	ألبوم جديد
+Only Timeline	الخط الزمني فقط
+Not in Any Album	ليست في أي ألبوم
+Taken	تاريخ الالتقاط
+Added By	أضافها
+Album	الألبوم
+None	بلا
+Size	الحجم
+Arrived with {0} of {1}	وصلت إلى {0} من {1}
+Has It	وصلته
+On Its Way	في الطريق
+Info	معلومات
+Rename	إعادة التسمية
+Take Off This Device	إزالة من هذا الجهاز
+This frees {0}. The family keeps “{1}”, and you can get it back.	سيتحرّر {0}. تحتفظ العائلة بـ«{1}»، ويمكنك استرجاعه.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	ستختفي صورة واحدة لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	ستختفي {} صورة لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.
+Delete “{}” for Everybody?	حذف «{}» للجميع؟
+More	المزيد
+Done	تم
+Name of the Album	اسم الألبوم
+Get “{}” Back?	استرجاع «{}»؟
+Cancel	إلغاء
+Get It	استرجاع
 %-d %B %Y	%-d %B %Y
 Still Empty	ما زال فارغًا
 Drag pictures or videos here or open them with the plus.	اسحب الصور أو الفيديوهات إلى هنا أو افتحها بزر الإضافة.
 No Results Found	لا توجد نتائج
 Search for an album, a month or a person.	ابحث عن ألبوم أو شهر أو شخص.
+Select	تحديد
+Into Album	إلى ألبوم
+picture	صورة
+pictures	صور
 %A, %-d %B %Y	%A، %-d %B %Y
 Video	فيديو
 Photo	صورة
 Text for the Album	نص للألبوم
 Write Text	كتابة نص
-No Comments Yet	لا تعليقات بعد
-Write a Comment	اكتب تعليقًا
-Send	إرسال
 Cannot Be Shown Here	يتعذّر العرض هنا
 The original is here and can be saved.	الأصل هنا ويمكن حفظه.
 Previous Picture	الصورة السابقة
 Next Picture	الصورة التالية
 Save Original	حفظ الأصل
+Other Album	ألبوم آخر
+Use as Cover	تعيين غلافًا
 Comments	التعليقات
 Original saved	حُفظ الأصل
 No Albums Yet	لا ألبومات بعد
-picture	صورة
-pictures	صور
+Being Left	جارٍ المغادرة
 Add Pictures to This Album	إضافة صور إلى هذا الألبوم
-New Album	ألبوم جديد
 Create	إنشاء
 Name	الاسم
 The bin is empty.	سلة المهملات فارغة.
-Gone for good in {} days	يُحذف نهائيًا خلال {} يوم
 Bring Back	استعادة
-Bin	المهملات
 Your photos, only on your devices.	صوركم، على أجهزتكم فقط.
-Delete for Everybody	حذف للجميع
 Invite	دعوة
 Start	إنشاء
 Join	انضمام
@@ -65,7 +98,6 @@ Later	لاحقًا
 Decline	رفض
 Add	إضافة
 Let In	السماح بالدخول
-Cancel	إلغاء
 Delete “{}” from This Device?	حذف «{}» من هذا الجهاز؟
 You are no longer in this family. What is here will be gone for good. The others keep everything.	لم تعد في هذه العائلة. سيختفي ما هو هنا نهائيًا، ويحتفظ الآخرون بكل شيء.
 Delete	حذف
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ت�
 Leave “{}”?	مغادرة «{}»؟
 Leave	مغادرة
 New Head Admin	المشرف الرئيسي الجديد
-Delete “{}” for Everybody?	حذف «{}» للجميع؟
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	تختفي العائلة من هنا فورًا. وعلى أجهزة الآخرين تُحذف كل الألبومات والصور خلال 30 يومًا. يمكنك التراجع حتى ذلك الحين.
 Your Name	اسمك
 Name and Picture	الاسم والصورة
-Done	تم
 Name of the Family or Group	اسم العائلة أو المجموعة
 No Longer Admin	إلغاء الإشراف
 Hand the Head Role to {}?	تسليم دور المشرف الرئيسي إلى {}؟
@@ -114,6 +144,15 @@ Scan with the Camera	المسح بالكاميرا
 {} invites you to “{}”.	يدعوك {} إلى «{}».
 There is no code in this picture.	لا يوجد رمز في هذه الصورة.
 An admin still has to confirm you.	ما زال على أحد المشرفين تأكيدك.
+No Comments Yet	لا تعليقات بعد
+Write a Comment	اكتب تعليقًا
+Send	إرسال
+React with {}	التفاعل بـ{}
+edited	معدَّل
+Reply to {}	رد على {}
+Reply	رد
+Edit	تعديل
+Delete Comment?	حذف التعليق؟
 {} changed your text	غيّر {} نصك
 Edit Text	تعديل النص
 Text	النص
@@ -154,7 +193,6 @@ Family	العائلة
 Album, month or person	ألبوم أو شهر أو شخص
 _New Album…	_ألبوم جديد…
 Add Pictures	إضافة صور
-More	المزيد
 Main Menu	القائمة الرئيسية
 Search	بحث
 Families	العائلات

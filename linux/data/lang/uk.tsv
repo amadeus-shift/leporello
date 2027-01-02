@@ -5,39 +5,72 @@ Scan Code	Сканувати код
 Leporello is running already without a window.	Leporello вже працює без вікна.
 The original has not arrived completely yet.	Оригінал ще не надійшов повністю.
 This format cannot be read here.	Цей формат тут не читається.
+Delete {} Picture for Everyone?	Видалити {} знімок для всіх?
+Delete {} Pictures for Everyone?	Видалити {} знімків для всіх?
+They disappear for everyone in the family.	Вони зникнуть у всіх у сім’ї.
+Bin	Кошик
+Gone for good in {} days	Зникне назавжди через {} днів
+Delete for Everybody	Видалити для всіх
+Export	Експортувати
+{0} of {1} pictures	{0} з {1} знімків
+Exported	Експортовано
+Move {} Picture	Перемістити {} знімок
+Move {} Pictures	Перемістити {} знімків
+New Album	Новий альбом
+Only Timeline	Лише стрічка
+Not in Any Album	Без альбому
+Taken	Знято
+Added By	Додано від
+Album	Альбом
+None	Немає
+Size	Розмір
+Arrived with {0} of {1}	Отримано: {0} з {1}
+Has It	Уже є
+On Its Way	У дорозі
+Info	Відомості
+Rename	Перейменувати
+Take Off This Device	Прибрати з цього пристрою
+This frees {0}. The family keeps “{1}”, and you can get it back.	Це звільнить {0}. У сім’ї «{1}» залишиться, і ви зможете повернути.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} знімок зникне в усіх. Адміни можуть повернути альбом протягом 30 днів.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} знімків зникне в усіх. Адміни можуть повернути альбом протягом 30 днів.
+Delete “{}” for Everybody?	Видалити «{}» для всіх?
+More	Більше
+Done	Готово
+Name of the Album	Назва альбому
+Get “{}” Back?	Повернути «{}»?
+Cancel	Скасувати
+Get It	Повернути
 %-d %B %Y	%-d %B %Y
 Still Empty	Ще порожньо
 Drag pictures or videos here or open them with the plus.	Перетягніть сюди фото чи відео або відкрийте їх кнопкою «плюс».
 No Results Found	Нічого не знайдено
 Search for an album, a month or a person.	Шукайте альбом, місяць чи людину.
+Select	Вибрати
+Into Album	В альбом
+picture	знімок
+pictures	знімків
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Відео
 Photo	Фото
 Text for the Album	Текст для альбому
 Write Text	Написати текст
-No Comments Yet	Коментарів ще немає
-Write a Comment	Написати коментар
-Send	Надіслати
 Cannot Be Shown Here	Тут не можна показати
 The original is here and can be saved.	Оригінал тут, його можна зберегти.
 Previous Picture	Попередній знімок
 Next Picture	Наступний знімок
 Save Original	Зберегти оригінал
+Other Album	Інший альбом
+Use as Cover	Зробити обкладинкою
 Comments	Коментарі
 Original saved	Оригінал збережено
 No Albums Yet	Альбомів ще немає
-picture	знімок
-pictures	знімків
+Being Left	Вихід триває
 Add Pictures to This Album	Додати знімки в цей альбом
-New Album	Новий альбом
 Create	Створити
 Name	Назва
 The bin is empty.	Кошик порожній.
-Gone for good in {} days	Зникне назавжди через {} днів
 Bring Back	Повернути
-Bin	Кошик
 Your photos, only on your devices.	Ваші фото лише на ваших пристроях.
-Delete for Everybody	Видалити для всіх
 Invite	Запросити
 Start	Створити
 Join	Приєднатися
@@ -65,7 +98,6 @@ Later	Пізніше
 Decline	Відхилити
 Add	Додати
 Let In	Впустити
-Cancel	Скасувати
 Delete “{}” from This Device?	Видалити «{}» з цього пристрою?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Ви вже не в цій сім’ї. Те, що тут є, зникне назавжди. В інших усе залишиться.
 Delete	Видалити
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	С�
 Leave “{}”?	Вийти з «{}»?
 Leave	Вийти
 New Head Admin	Новий головний адмін
-Delete “{}” for Everybody?	Видалити «{}» для всіх?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Сім’я одразу зникне звідси. На пристроях інших усі альбоми та знімки буде видалено через 30 днів. До того часу це можна скасувати.
 Your Name	Ваше ім’я
 Name and Picture	Ім’я та фото
-Done	Готово
 Name of the Family or Group	Назва сім’ї чи групи
 No Longer Admin	Забрати роль адміна
 Hand the Head Role to {}?	Передати роль головного: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Сканувати камерою
 {} invites you to “{}”.	{} запрошує вас у «{}».
 There is no code in this picture.	На цьому зображенні немає коду.
 An admin still has to confirm you.	Адмін ще має вас підтвердити.
+No Comments Yet	Коментарів ще немає
+Write a Comment	Написати коментар
+Send	Надіслати
+React with {}	Реакція {}
+edited	змінено
+Reply to {}	Відповідь: {}
+Reply	Відповісти
+Edit	Змінити
+Delete Comment?	Видалити коментар?
 {} changed your text	{}: зміни у вашому тексті
 Edit Text	Змінити текст
 Text	Текст
@@ -154,7 +193,6 @@ Family	Сім’я
 Album, month or person	Альбом, місяць чи людина
 _New Album…	_Новий альбом…
 Add Pictures	Додати знімки
-More	Більше
 Main Menu	Головне меню
 Search	Пошук
 Families	Сім’ї

@@ -5,39 +5,72 @@ Scan Code	ক’ড স্কেন কৰক
 Leporello is running already without a window.	Leporello ইতিমধ্যে উইণ্ড’ অবিহনে চলি আছে।
 The original has not arrived completely yet.	মূল ফাইলটো এতিয়াও সম্পূৰ্ণকৈ আহি পোৱা নাই।
 This format cannot be read here.	এই ফৰ্মেটটো ইয়াত পঢ়িব নোৱাৰি।
+Delete {} Picture for Everyone?	সকলোৰে বাবে {}খন ছবি মচিবনে?
+Delete {} Pictures for Everyone?	সকলোৰে বাবে {}খন ছবি মচিবনে?
+They disappear for everyone in the family.	পৰিয়ালৰ সকলোৰে পৰা এইবোৰ নোহোৱা হ’ব।
+Bin	ট্ৰেশ্ব
+Gone for good in {} days	{} দিনত চিৰদিনৰ বাবে মচি যাব
+Delete for Everybody	সকলোৰে বাবে মচক
+Export	এক্সপ’ৰ্ট কৰক
+{0} of {1} pictures	{1}খনৰ ভিতৰত {0}খন ছবি
+Exported	এক্সপ’ৰ্ট হ’ল
+Move {} Picture	{}খন ছবি স্থানান্তৰ কৰক
+Move {} Pictures	{}খন ছবি স্থানান্তৰ কৰক
+New Album	নতুন এলবাম
+Only Timeline	কেৱল টাইমলাইন
+Not in Any Album	কোনো এলবামত নাই
+Taken	তোলা হৈছিল
+Added By	যোগ কৰোঁতা
+Album	এলবাম
+None	একো নাই
+Size	আকাৰ
+Arrived with {0} of {1}	{1}খনৰ ভিতৰত {0}খন লৈ আহি পালে
+Has It	পালে
+On Its Way	বাটত আছে
+Info	তথ্য
+Rename	নাম সলনি কৰক
+Take Off This Device	এই ডিভাইচৰ পৰা আঁতৰাওক
+This frees {0}. The family keeps “{1}”, and you can get it back.	ইয়াৰ ফলত {0} ঠাই খালী হ’ব। পৰিয়ালৰ ওচৰত “{1}” থাকিব, আপুনি আকৌ ঘূৰাই আনিব পাৰিব।
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{}খন ছবি সকলোৰে পৰা নোহোৱা হ’ব। এডমিনসকলে ৩০ দিনলৈ এলবামটো ঘূৰাই আনিব পাৰিব।
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{}খন ছবি সকলোৰে পৰা নোহোৱা হ’ব। এডমিনসকলে ৩০ দিনলৈ এলবামটো ঘূৰাই আনিব পাৰিব।
+Delete “{}” for Everybody?	সকলোৰে বাবে “{}” মচিবনে?
+More	অধিক
+Done	হৈ গ’ল
+Name of the Album	এলবামৰ নাম
+Get “{}” Back?	“{}” ঘূৰাই আনিবনে?
+Cancel	বাতিল কৰক
+Get It	লৈ আনক
 %-d %B %Y	%-d %B %Y
 Still Empty	এতিয়াও খালী
 Drag pictures or videos here or open them with the plus.	ছবি বা ভিডিঅ’ ইয়ালৈ টানি আনক, বা প্লাছেৰে খোলক।
 No Results Found	কোনো ফলাফল নাই
 Search for an album, a month or a person.	এলবাম, মাহ বা ব্যক্তি সন্ধান কৰক।
+Select	বাছনি কৰক
+Into Album	এলবামত ৰাখক
+picture	ছবি
+pictures	ছবি
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	ভিডিঅ’
 Photo	ফটো
 Text for the Album	এলবামৰ লেখা
 Write Text	কিবা লিখক
-No Comments Yet	এতিয়ালৈ কোনো মন্তব্য নাই
-Write a Comment	মন্তব্য লিখক
-Send	পঠিয়াওক
 Cannot Be Shown Here	ইয়াত দেখুৱাব নোৱাৰি
 The original is here and can be saved.	মূল ফাইলটো ইয়াত আছে, ছেভ কৰিব পাৰি।
 Previous Picture	আগৰ ছবি
 Next Picture	পৰৱৰ্তী ছবি
 Save Original	মূল ফাইল ছেভ কৰক
+Other Album	আন এলবাম
+Use as Cover	বেটুপাত হিচাপে ৰাখক
 Comments	মন্তব্য
 Original saved	মূল ফাইল ছেভ হ’ল
 No Albums Yet	এতিয়ালৈ কোনো এলবাম নাই
-picture	ছবি
-pictures	ছবি
+Being Left	এৰা হৈ আছে
 Add Pictures to This Album	এই এলবামত ছবি যোগ কৰক
-New Album	নতুন এলবাম
 Create	বনাওক
 Name	নাম
 The bin is empty.	ট্ৰেশ্ব খালী।
-Gone for good in {} days	{} দিনত চিৰদিনৰ বাবে মচি যাব
 Bring Back	ঘূৰাই আনক
-Bin	ট্ৰেশ্ব
 Your photos, only on your devices.	আপোনাৰ ফটো, কেৱল আপোনালোকৰ ডিভাইচত।
-Delete for Everybody	সকলোৰে বাবে মচক
 Invite	আমন্ত্ৰণ জনাওক
 Start	আৰম্ভ কৰক
 Join	যোগ দিয়ক
@@ -65,7 +98,6 @@ Later	পিছত
 Decline	প্ৰত্যাখ্যান কৰক
 Add	যোগ কৰক
 Let In	আহিবলৈ দিয়ক
-Cancel	বাতিল কৰক
 Delete “{}” from This Device?	এই ডিভাইচৰ পৰা “{}” মচিবনে?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	আপুনি আৰু এই পৰিয়ালত নাই। ইয়াত যি আছে সেয়া চিৰদিনৰ বাবে মচি যাব। আনৰ ওচৰত সকলো থাকিব।
 Delete	মচক
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	প
 Leave “{}”?	“{}” এৰিবনে?
 Leave	এৰক
 New Head Admin	নতুন মুখ্য এডমিন
-Delete “{}” for Everybody?	সকলোৰে বাবে “{}” মচিবনে?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	পৰিয়ালটো ইয়াৰ পৰা লগে লগে আঁতৰি যাব। আনৰ ডিভাইচত সকলো এলবাম আৰু ছবি ৩০ দিনৰ পিছত মচি যাব। তেতিয়ালৈকে আপুনি ইয়াক উভতাই ল’ব পাৰিব।
 Your Name	আপোনাৰ নাম
 Name and Picture	নাম আৰু ছবি
-Done	হৈ গ’ল
 Name of the Family or Group	পৰিয়াল বা গোটৰ নাম
 No Longer Admin	এডমিন হৈ থকা নাই
 Hand the Head Role to {}?	{}ক মুখ্য দায়িত্ব গতাই দিবনে?
@@ -114,6 +144,15 @@ Scan with the Camera	কেমেৰাৰে স্কেন কৰক
 {} invites you to “{}”.	{}এ আপোনাক “{}”লৈ আমন্ত্ৰণ জনাইছে।
 There is no code in this picture.	এই ছবিত কোনো ক’ড নাই।
 An admin still has to confirm you.	এজন এডমিনে আপোনাক এতিয়াও নিশ্চিত কৰিব লাগিব।
+No Comments Yet	এতিয়ালৈ কোনো মন্তব্য নাই
+Write a Comment	মন্তব্য লিখক
+Send	পঠিয়াওক
+React with {}	{}ৰে প্ৰতিক্ৰিয়া দিয়ক
+edited	সম্পাদিত
+Reply to {}	{}ক উত্তৰ দিয়ক
+Reply	উত্তৰ দিয়ক
+Edit	সম্পাদনা কৰক
+Delete Comment?	মন্তব্য মচিবনে?
 {} changed your text	{}এ আপোনাৰ লেখা সলনি কৰিছে
 Edit Text	লেখা সম্পাদনা কৰক
 Text	লেখা
@@ -154,7 +193,6 @@ Family	পৰিয়াল
 Album, month or person	এলবাম, মাহ বা ব্যক্তি
 _New Album…	নতুন এলবাম… (_N)
 Add Pictures	ছবি যোগ কৰক
-More	অধিক
 Main Menu	মুখ্য মেনু
 Search	সন্ধান কৰক
 Families	পৰিয়াল

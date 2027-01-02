@@ -5,39 +5,72 @@ Scan Code	Кодны сканерлау
 Leporello is running already without a window.	Leporello тәрәзәсез эшләп тора инде.
 The original has not arrived completely yet.	Оригинал әле тулысынча килмәгән.
 This format cannot be read here.	Бу форматны монда укып булмый.
+Delete {} Picture for Everyone?	{} рәсем һәркем өчен бетерелсенме?
+Delete {} Pictures for Everyone?	{} рәсем һәркем өчен бетерелсенме?
+They disappear for everyone in the family.	Алар гаиләдәге һәркем өчен юкка чыга.
+Bin	Кәрҗин
+Gone for good in {} days	{} көннән бөтенләйгә юкка чыга
+Delete for Everybody	Һәркем өчен бетерү
+Export	Экспорт
+{0} of {1} pictures	{0} / {1} рәсем
+Exported	Экспортланды
+Move {} Picture	{} рәсемне күчерү
+Move {} Pictures	{} рәсемне күчерү
+New Album	Яңа альбом
+Only Timeline	Вакыт тасмасында гына
+Not in Any Album	Бер альбомда да юк
+Taken	Төшерелгән
+Added By	Өстәүче
+Album	Альбом
+None	Юк
+Size	Зурлыгы
+Arrived with {0} of {1}	Барып җитте: {0} / {1}
+Has It	Аңарда бар
+On Its Way	Юлда
+Info	Мәгълүмат
+Rename	Исемен үзгәртү
+Take Off This Device	Бу җайланмадан алу
+This frees {0}. The family keeps “{1}”, and you can get it back.	Бу {0} урын бушата. Гаилә “{1}” альбомын саклый, син аны кире ала аласың.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} рәсем һәркем өчен юкка чыга. Идарәчеләр альбомны 30 көн эчендә кире кайтара ала.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} рәсем һәркем өчен юкка чыга. Идарәчеләр альбомны 30 көн эчендә кире кайтара ала.
+Delete “{}” for Everybody?	“{}” һәркем өчен бетерелсенме?
+More	Тагын
+Done	Әзер
+Name of the Album	Альбом исеме
+Get “{}” Back?	“{}” кире алынсынмы?
+Cancel	Баш тарту
+Get It	Кире алу
 %-d %B %Y	%-d %B %Y
 Still Empty	Әлегә буш
 Drag pictures or videos here or open them with the plus.	Рәсем яки видеоларны монда сөйрәп китер яки плюс белән ач.
 No Results Found	Нәтиҗәләр табылмады
 Search for an album, a month or a person.	Альбом, ай яки кеше эзлә.
+Select	Сайлау
+Into Album	Альбомга
+picture	рәсем
+pictures	рәсем
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Видео
 Photo	Фото
 Text for the Album	Альбом өчен текст
 Write Text	Текст язу
-No Comments Yet	Әлегә фикерләр юк
-Write a Comment	Фикер язу
-Send	Җибәрү
 Cannot Be Shown Here	Монда күрсәтеп булмый
 The original is here and can be saved.	Оригинал монда, аны саклап була.
 Previous Picture	Алдагы рәсем
 Next Picture	Киләсе рәсем
 Save Original	Оригиналны саклау
+Other Album	Башка альбом
+Use as Cover	Тышлык итү
 Comments	Фикерләр
 Original saved	Оригинал сакланды
 No Albums Yet	Әлегә альбомнар юк
-picture	рәсем
-pictures	рәсем
+Being Left	Чыгыла
 Add Pictures to This Album	Бу альбомга рәсемнәр өстәү
-New Album	Яңа альбом
 Create	Булдыру
 Name	Исем
 The bin is empty.	Кәрҗин буш.
-Gone for good in {} days	{} көннән бөтенләйгә юкка чыга
 Bring Back	Кире кайтару
-Bin	Кәрҗин
 Your photos, only on your devices.	Фотоларың бары синең җайланмаларда гына.
-Delete for Everybody	Һәркем өчен бетерү
 Invite	Чакыру
 Start	Төзү
 Join	Кушылу
@@ -65,7 +98,6 @@ Later	Соңрак
 Decline	Кире кагу
 Add	Өстәү
 Let In	Кертү
-Cancel	Баш тарту
 Delete “{}” from This Device?	“{}” бу җайланмадан бетерелсенме?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Син инде бу гаиләдә түгел. Монда булганы бөтенләйгә юкка чыгачак. Башкалар барысын да саклый.
 Delete	Бетерү
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Г�
 Leave “{}”?	“{}” төркеменнән чыгаргамы?
 Leave	Чыгу
 New Head Admin	Яңа баш идарәче
-Delete “{}” for Everybody?	“{}” һәркем өчен бетерелсенме?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Гаилә моннан шунда ук юкка чыга. Башкаларның җайланмаларында барлык альбом һәм рәсемнәр 30 көннән бетерелә. Шуңа кадәр кире кайтара аласың.
 Your Name	Исемең
 Name and Picture	Исем һәм рәсем
-Done	Әзер
 Name of the Family or Group	Гаилә яки төркем исеме
 No Longer Admin	Идарәчелектән алу
 Hand the Head Role to {}?	Баш вазифа {} исемле әгъзага тапшырылсынмы?
@@ -114,6 +144,15 @@ Scan with the Camera	Камера белән сканерлау
 {} invites you to “{}”.	{} сине “{}” төркеменә чакыра.
 There is no code in this picture.	Бу рәсемдә код юк.
 An admin still has to confirm you.	Идарәче әле сине расларга тиеш.
+No Comments Yet	Әлегә фикерләр юк
+Write a Comment	Фикер язу
+Send	Җибәрү
+React with {}	{} белән реакция
+edited	үзгәртелгән
+Reply to {}	{} өчен җавап
+Reply	Җавап бирү
+Edit	Үзгәртү
+Delete Comment?	Фикер бетерелсенме?
 {} changed your text	{} синең текстыңны үзгәртте
 Edit Text	Текстны үзгәртү
 Text	Текст
@@ -154,7 +193,6 @@ Family	Гаилә
 Album, month or person	Альбом, ай яки кеше
 _New Album…	_Яңа альбом…
 Add Pictures	Рәсемнәр өстәү
-More	Тагын
 Main Menu	Төп меню
 Search	Эзләү
 Families	Гаиләләр

@@ -5,39 +5,72 @@ Scan Code	Scannar il code
 Leporello is running already without a window.	Leporello va gia senza fanestra.
 The original has not arrived completely yet.	L'original n'è anc betg arrivà cumplettamain.
 This format cannot be read here.	Quest format na sa lascha betg leger qua.
+Delete {} Picture for Everyone?	Stizzar {} maletg per tuts?
+Delete {} Pictures for Everyone?	Stizzar {} maletgs per tuts?
+They disappear for everyone in the family.	Els svaneschan tar tut la famiglia.
+Bin	Chanaster
+Gone for good in {} days	Pers per adina en {} dis
+Delete for Everybody	Stizzar per tuts
+Export	Exportar
+{0} of {1} pictures	{0} da {1} maletgs
+Exported	Export terminà
+Move {} Picture	Spustar {} maletg
+Move {} Pictures	Spustar {} maletgs
+New Album	Nov album
+Only Timeline	Mo cronologia
+Not in Any Album	Betg metter en in album
+Taken	Fotografà
+Added By	Agiuntà da
+Album	Album
+None	Nagin
+Size	Grondezza
+Arrived with {0} of {1}	Arrivà tar {0} da {1}
+Has It	Ha survegnì
+On Its Way	Sin via
+Info	Infos
+Rename	Renumnar
+Take Off This Device	Prender da quest apparat
+This frees {0}. The family keeps “{1}”, and you can get it back.	{0} vegnan libers. La famiglia mantegna «{1}» e ti pos chargiar el danovamain.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} maletg svanescha tar tuts. Ils Admin pon recuperar l'album durant 30 dis.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} maletgs svaneschan tar tuts. Ils Admin pon recuperar l'album durant 30 dis.
+Delete “{}” for Everybody?	Stizzar «{}» per tuts?
+More	Dapli
+Done	Fatg
+Name of the Album	Num da l'album
+Get “{}” Back?	Chargiar danovamain «{}»?
+Cancel	Interrumper
+Get It	Chargiar
 %-d %B %Y	%-d %B %Y
 Still Empty	Anc vid
 Drag pictures or videos here or open them with the plus.	Trai maletgs u videos nà qua u als avra cun il plus.
 No Results Found	Chattà nagut
 Search for an album, a month or a person.	Tschertga in album, in mais u ina persuna.
+Select	Selecziunar
+Into Album	En l'album
+picture	maletg
+pictures	maletgs
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Text per l'album
 Write Text	Scriver in text
-No Comments Yet	Anc nagins commentaris
-Write a Comment	Scriver in commentari
-Send	Trametter
 Cannot Be Shown Here	Na po betg vegnir mussà qua
 The original is here and can be saved.	L'original è qua e po vegnir memorisà.
 Previous Picture	Maletg precedent
 Next Picture	Proxim maletg
 Save Original	Memorisar l'original
+Other Album	Auter album
+Use as Cover	Sco maletg da titel
 Comments	Commentaris
 Original saved	Original memorisà
 No Albums Yet	Anc nagins albums
-picture	maletg
-pictures	maletgs
+Being Left	Vegn bandunada
 Add Pictures to This Album	Agiuntar maletgs a quest album
-New Album	Nov album
 Create	Crear
 Name	Num
 The bin is empty.	Il chanaster è vid.
-Gone for good in {} days	Pers per adina en {} dis
 Bring Back	Recuperar
-Bin	Chanaster
 Your photos, only on your devices.	Vossas fotos, mo sin voss apparats.
-Delete for Everybody	Stizzar per tuts
 Invite	Envidar
 Start	Fundar
 Join	Sa participar
@@ -65,7 +98,6 @@ Later	Pli tard
 Decline	Refusar
 Add	Agiuntar
 Let In	Laschar entrar
-Cancel	Interrumper
 Delete “{}” from This Device?	Stizzar «{}» da quest apparat?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Ti n'es betg pli en questa famiglia. Quai ch'è qua è silsuenter pers per adina. Ils auters mantegnan tut.
 Delete	Stizzar
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	La 
 Leave “{}”?	Bandunar «{}»?
 Leave	Bandunar
 New Head Admin	Nov Admin principal
-Delete “{}” for Everybody?	Stizzar «{}» per tuts?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	La famiglia svanescha qua immediat. Sin ils apparats dals auters vegnan tut ils albums e maletgs stizzads en 30 dis. Fin lura pos ti revocar quai.
 Your Name	Tes num
 Name and Picture	Num e maletg
-Done	Fatg
 Name of the Family or Group	Num da la famiglia u gruppa
 No Longer Admin	Betg pli Admin
 Hand the Head Role to {}?	Surdar la rolla principala a {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Scannar cun la camera
 {} invites you to “{}”.	{} envida tai en «{}».
 There is no code in this picture.	En quest maletg n'è nagin code.
 An admin still has to confirm you.	In Admin sto anc confermar tai.
+No Comments Yet	Anc nagins commentaris
+Write a Comment	Scriver in commentari
+Send	Trametter
+React with {}	Reagir cun {}
+edited	modifitgà
+Reply to {}	Resposta a {}
+Reply	Respunder
+Edit	Modifitgar
+Delete Comment?	Stizzar il commentari?
 {} changed your text	{} ha adattà tes text
 Edit Text	Modifitgar il text
 Text	Text
@@ -154,7 +193,6 @@ Family	Famiglia
 Album, month or person	Album, mais u persuna
 _New Album…	_Nov album…
 Add Pictures	Agiuntar maletgs
-More	Dapli
 Main Menu	Menu principal
 Search	Tschertgar
 Families	Famiglias

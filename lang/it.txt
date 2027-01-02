@@ -163,3 +163,4 @@ g_6e858c	È arrivata una nuova versione
 g_c1c100	Aggiorna
 g_10814f	Aggiornamento in corso. Poi Leporello si riapre.
 g_6982fd	L’aggiornamento non è riuscito
+g_a61ab1	Togli da questo dispositivo

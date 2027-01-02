@@ -5,39 +5,72 @@ Scan Code	Kody skanirle
 Leporello is running already without a window.	Leporello eýýäm penjiresiz işleýär.
 The original has not arrived completely yet.	Asyl nusga entek doly gelmedi.
 This format cannot be read here.	Bu formaty bu ýerde okap bolmaýar.
+Delete {} Picture for Everyone?	{} surat hemmeler üçin pozulsynmy?
+Delete {} Pictures for Everyone?	{} surat hemmeler üçin pozulsynmy?
+They disappear for everyone in the family.	Olar maşgaladaky hemmeler üçin ýitýär.
+Bin	Sebet
+Gone for good in {} days	{} günden hemişelik ýitýär
+Delete for Everybody	Hemmeler üçin poz
+Export	Eksport
+{0} of {1} pictures	{0} / {1} surat
+Exported	Eksport edildi
+Move {} Picture	{} suraty geçir
+Move {} Pictures	{} suraty geçir
+New Album	Täze albom
+Only Timeline	Diňe wagt zolagynda
+Not in Any Album	Hiç bir albomda däl
+Taken	Düşürilen
+Added By	Goşan
+Album	Albom
+None	Ýok
+Size	Ölçegi
+Arrived with {0} of {1}	Gelip ýetdi: {0} / {1}
+Has It	Onda bar
+On Its Way	Ýolda
+Info	Maglumat
+Rename	Adyny üýtget
+Take Off This Device	Bu enjamdan aýyr
+This frees {0}. The family keeps “{1}”, and you can get it back.	Bu {0} ýer açýar. Maşgala “{1}” albomyny saklaýar, sen ony yzyna alyp bilersiň.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} surat hemmeler üçin ýitýär. Dolandyryjylar albomy 30 günüň dowamynda yzyna gaýtaryp biler.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} surat hemmeler üçin ýitýär. Dolandyryjylar albomy 30 günüň dowamynda yzyna gaýtaryp biler.
+Delete “{}” for Everybody?	“{}” hemmeler üçin pozulsynmy?
+More	Ýene
+Done	Taýýar
+Name of the Album	Albomyň ady
+Get “{}” Back?	“{}” yzyna alynsynmy?
+Cancel	Ýatyr
+Get It	Yzyna al
 %-d %B %Y	%-d %B %Y
 Still Empty	Entek boş
 Drag pictures or videos here or open them with the plus.	Suratlary ýa-da wideolary bu ýere süýräp getir ýa-da goşmak belgisi bilen aç.
 No Results Found	Netije tapylmady
 Search for an album, a month or a person.	Albom, aý ýa-da adam gözle.
+Select	Saýla
+Into Album	Alboma
+picture	surat
+pictures	surat
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Wideo
 Photo	Surat
 Text for the Album	Albom üçin ýazgy
 Write Text	Ýazgy ýaz
-No Comments Yet	Entek teswir ýok
-Write a Comment	Teswir ýaz
-Send	Iber
 Cannot Be Shown Here	Bu ýerde görkezip bolmaýar
 The original is here and can be saved.	Asyl nusga bu ýerde, ony saklap bolýar.
 Previous Picture	Öňki surat
 Next Picture	Indiki surat
 Save Original	Asyl nusgany sakla
+Other Album	Başga albom
+Use as Cover	Daşlyk hökmünde ulan
 Comments	Teswirler
 Original saved	Asyl nusga saklandy
 No Albums Yet	Entek albom ýok
-picture	surat
-pictures	surat
+Being Left	Çykylýar
 Add Pictures to This Album	Bu alboma surat goş
-New Album	Täze albom
 Create	Döret
 Name	Ady
 The bin is empty.	Sebet boş.
-Gone for good in {} days	{} günden hemişelik ýitýär
 Bring Back	Yzyna gaýtar
-Bin	Sebet
 Your photos, only on your devices.	Suratlaryň diňe seniň enjamlaryňda.
-Delete for Everybody	Hemmeler üçin poz
 Invite	Çagyr
 Start	Döret
 Join	Goşul
@@ -65,7 +98,6 @@ Later	Soňra
 Decline	Ret et
 Add	Goş
 Let In	Kabul et
-Cancel	Ýatyr
 Delete “{}” from This Device?	“{}” bu enjamdan pozulsynmy?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Sen indi bu maşgalada däl. Bu ýerdäki zatlar hemişelik ýiter. Beýlekiler hemmesini saklaýar.
 Delete	Poz
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Ma�
 Leave “{}”?	“{}” toparyndan çykjakmy?
 Leave	Çyk
 New Head Admin	Täze baş dolandyryjy
-Delete “{}” for Everybody?	“{}” hemmeler üçin pozulsynmy?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Maşgala bu ýerden derrew ýitýär. Beýlekileriň enjamlarynda ähli albomlar we suratlar 30 günden pozulýar. Şoňa çenli yzyna alyp bilersiň.
 Your Name	Adyň
 Name and Picture	At we surat
-Done	Taýýar
 Name of the Family or Group	Maşgalanyň ýa-da toparyň ady
 No Longer Admin	Indi dolandyryjy däl
 Hand the Head Role to {}?	Baş wezipe {} atly agza tabşyrylsynmy?
@@ -114,6 +144,15 @@ Scan with the Camera	Kamera bilen skanirle
 {} invites you to “{}”.	{} seni “{}” toparyna çagyrýar.
 There is no code in this picture.	Bu suratda kod ýok.
 An admin still has to confirm you.	Dolandyryjy seni entek tassyklamaly.
+No Comments Yet	Entek teswir ýok
+Write a Comment	Teswir ýaz
+Send	Iber
+React with {}	{} bilen seslen
+edited	üýtgedildi
+Reply to {}	{} üçin jogap
+Reply	Jogap ber
+Edit	Üýtget
+Delete Comment?	Teswir pozulsynmy?
 {} changed your text	{} seniň ýazgyňy üýtgetdi
 Edit Text	Ýazgyny üýtget
 Text	Ýazgy
@@ -154,7 +193,6 @@ Family	Maşgala
 Album, month or person	Albom, aý ýa-da adam
 _New Album…	_Täze albom…
 Add Pictures	Surat goş
-More	Ýene
 Main Menu	Esasy menýu
 Search	Gözle
 Families	Maşgalalar

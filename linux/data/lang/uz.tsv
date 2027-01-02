@@ -5,39 +5,72 @@ Scan Code	Kodni skanerlash
 Leporello is running already without a window.	Leporello oynasiz ishlab turibdi.
 The original has not arrived completely yet.	Asl nusxa hali toʻliq kelmagan.
 This format cannot be read here.	Bu formatni bu yerda oʻqib boʻlmaydi.
+Delete {} Picture for Everyone?	{} ta rasm hamma uchun oʻchirilsinmi?
+Delete {} Pictures for Everyone?	{} ta rasm hamma uchun oʻchirilsinmi?
+They disappear for everyone in the family.	Ular oiladagi hamma uchun yoʻqoladi.
+Bin	Savatcha
+Gone for good in {} days	{} kundan keyin butunlay oʻchadi
+Delete for Everybody	Hamma uchun oʻchirish
+Export	Eksport qilish
+{0} of {1} pictures	{1} ta rasmdan {0} tasi
+Exported	Eksport qilindi
+Move {} Picture	{} ta rasmni koʻchirish
+Move {} Pictures	{} ta rasmni koʻchirish
+New Album	Yangi albom
+Only Timeline	Faqat vaqt tasmasida
+Not in Any Album	Hech qaysi albomda emas
+Taken	Olingan
+Added By	Qoʻshgan
+Album	Albom
+None	Yoʻq
+Size	Hajmi
+Arrived with {0} of {1}	Yetib bordi: {0} / {1}
+Has It	Bor
+On Its Way	Yoʻlda
+Info	Maʼlumot
+Rename	Nomini oʻzgartirish
+Take Off This Device	Bu qurilmadan olib tashlash
+This frees {0}. The family keeps “{1}”, and you can get it back.	Bu {0} joy boʻshatadi. “{1}” oilada qoladi va uni qaytarib olishingiz mumkin.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ta rasm hamma uchun yoʻqoladi. Administratorlar albomni 30 kun ichida qaytarishi mumkin.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ta rasm hamma uchun yoʻqoladi. Administratorlar albomni 30 kun ichida qaytarishi mumkin.
+Delete “{}” for Everybody?	“{}” hamma uchun oʻchirilsinmi?
+More	Yana
+Done	Tayyor
+Name of the Album	Albom nomi
+Get “{}” Back?	“{}” qaytarilsinmi?
+Cancel	Bekor qilish
+Get It	Yuklab olish
 %-d %B %Y	%Y-yil %-d-%B
 Still Empty	Hozircha boʻsh
 Drag pictures or videos here or open them with the plus.	Rasm yoki videolarni bu yerga sudrab keling yoki plyus orqali oching.
 No Results Found	Hech narsa topilmadi
 Search for an album, a month or a person.	Albom, oy yoki odamni qidiring.
+Select	Tanlash
+Into Album	Albomga
+picture	rasm
+pictures	rasm
 %A, %-d %B %Y	%A, %Y-yil %-d-%B
 Video	Video
 Photo	Surat
 Text for the Album	Albom uchun matn
 Write Text	Matn yozish
-No Comments Yet	Hozircha izoh yoʻq
-Write a Comment	Izoh yozish
-Send	Yuborish
 Cannot Be Shown Here	Bu yerda koʻrsatib boʻlmaydi
 The original is here and can be saved.	Asl nusxa shu yerda, uni saqlash mumkin.
 Previous Picture	Oldingi rasm
 Next Picture	Keyingi rasm
 Save Original	Asl nusxani saqlash
+Other Album	Boshqa albom
+Use as Cover	Muqova qilish
 Comments	Izohlar
 Original saved	Asl nusxa saqlandi
 No Albums Yet	Hozircha albom yoʻq
-picture	rasm
-pictures	rasm
+Being Left	Chiqilmoqda
 Add Pictures to This Album	Bu albomga rasm qoʻshish
-New Album	Yangi albom
 Create	Yaratish
 Name	Nomi
 The bin is empty.	Savatcha boʻsh.
-Gone for good in {} days	{} kundan keyin butunlay oʻchadi
 Bring Back	Tiklash
-Bin	Savatcha
 Your photos, only on your devices.	Suratlaringiz faqat oʻz qurilmalaringizda.
-Delete for Everybody	Hamma uchun oʻchirish
 Invite	Taklif qilish
 Start	Tuzish
 Join	Qoʻshilish
@@ -65,7 +98,6 @@ Later	Keyinroq
 Decline	Rad etish
 Add	Qoʻshish
 Let In	Kiritish
-Cancel	Bekor qilish
 Delete “{}” from This Device?	“{}” bu qurilmadan oʻchirilsinmi?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Siz endi bu oilada emassiz. Bu yerdagilar butunlay oʻchadi. Boshqalarda hammasi qoladi.
 Delete	Oʻchirish
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Oil
 Leave “{}”?	“{}”dan chiqasizmi?
 Leave	Chiqish
 New Head Admin	Yangi bosh administrator
-Delete “{}” for Everybody?	“{}” hamma uchun oʻchirilsinmi?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Oila bu yerdan darhol yoʻqoladi. Boshqalarning qurilmalarida barcha albom va rasmlar 30 kundan keyin oʻchadi. Ungacha bekor qilishingiz mumkin.
 Your Name	Ismingiz
 Name and Picture	Ism va rasm
-Done	Tayyor
 Name of the Family or Group	Oila yoki guruh nomi
 No Longer Admin	Endi administrator emas
 Hand the Head Role to {}?	Bosh administrator roli {} foydalanuvchisiga topshirilsinmi?
@@ -114,6 +144,15 @@ Scan with the Camera	Kamera bilan skanerlash
 {} invites you to “{}”.	{} sizni “{}” guruhiga taklif qilmoqda.
 There is no code in this picture.	Bu rasmda kod yoʻq.
 An admin still has to confirm you.	Administrator sizni hali tasdiqlashi kerak.
+No Comments Yet	Hozircha izoh yoʻq
+Write a Comment	Izoh yozish
+Send	Yuborish
+React with {}	{} reaksiyasini bildirish
+edited	tahrirlangan
+Reply to {}	{} uchun javob
+Reply	Javob berish
+Edit	Tahrirlash
+Delete Comment?	Izoh oʻchirilsinmi?
 {} changed your text	{} matningizni oʻzgartirdi
 Edit Text	Matnni tahrirlash
 Text	Matn
@@ -154,7 +193,6 @@ Family	Oila
 Album, month or person	Albom, oy yoki odam
 _New Album…	_Yangi albom…
 Add Pictures	Rasm qoʻshish
-More	Yana
 Main Menu	Asosiy menyu
 Search	Qidirish
 Families	Oilalar

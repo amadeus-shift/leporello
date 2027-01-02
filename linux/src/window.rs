@@ -108,7 +108,7 @@ impl Shown {
             self.ending.set_title(&tr("«{0}» wird in {1} Tagen für alle gelöscht. Sichere, was du behalten willst.", "“{0}” will be deleted for everybody in {1} days. Save what you want to keep.").replace("{0}", &glib::markup_escape_text(&view.family)).replace("{1}", &days.to_string()));
         }
         if let Some(action) = self.window.lookup_action("bin").and_downcast::<gio::SimpleAction>() {
-            action.set_enabled(!view.bin.is_empty());
+            action.set_enabled(!view.bin.is_empty() || view.albums.iter().any(|a| a.deleted.is_some()));
         }
         let menu = gio::Menu::new();
         let mut news = false;
@@ -261,6 +261,16 @@ async fn fill(window: adw::ApplicationWindow, core: Core, rings: async_channel::
     let look = gtk::ToggleButton::builder().icon_name("system-search-symbolic").tooltip_text(tr("Suchen", "Search")).build();
     look.bind_property("active", &search, "search-mode-enabled").bidirectional().sync_create().build();
     header.pack_end(&look);
+    // Only beside the pictures is there something to choose.
+    header.pack_end(&photos.choose);
+    let only = photos.choose.clone();
+    stack.connect_visible_child_name_notify(move |s| {
+        let here = s.visible_child_name().is_some_and(|n| n == "photos");
+        only.set_visible(here);
+        if !here {
+            only.set_active(false);
+        }
+    });
     let others = gtk::MenuButton::builder().tooltip_text(tr("Familien", "Families")).always_show_arrow(true).visible(false).valign(gtk::Align::Center).build();
     others.add_css_class("family");
     // A long name gives way on a narrow window.
@@ -310,7 +320,7 @@ async fn fill(window: adw::ApplicationWindow, core: Core, rings: async_channel::
     })).build();
     let bin = gio::ActionEntry::builder("bin").activate(glib::clone!(#[strong] shown, move |_: &adw::ApplicationWindow, _, _| gallery::bin(&shown))).build();
     let keys = gio::ActionEntry::builder("shortcuts").activate(|window: &adw::ApplicationWindow, _, _| shortcuts().present(Some(window))).build();
-    let album = gio::ActionEntry::builder("album").activate(glib::clone!(#[strong] shown, move |_: &adw::ApplicationWindow, _, _| gallery::new_album(&shown))).build();
+    let album = gio::ActionEntry::builder("album").activate(glib::clone!(#[strong] shown, move |_: &adw::ApplicationWindow, _, _| gallery::new_album(&shown, |_| {}))).build();
     let family = gio::ActionEntry::builder("family").parameter_type(Some(glib::VariantTy::INT64)).state(0i64.to_variant()).activate(glib::clone!(#[strong] shown, move |_: &adw::ApplicationWindow, _, id| {
         if let Some(id) = id.and_then(|i| i.get()) {
             shown.switch(id);
@@ -433,6 +443,7 @@ fn shortcuts() -> adw::ShortcutsDialog {
         (tr("Nächstes Bild", "Next Picture"), "Right"),
         (tr("Voriges Bild", "Previous Picture"), "Left"),
         (tr("Vollbild", "Fullscreen"), "F11"),
+        (tr("Für alle löschen", "Delete for Everybody"), "Delete"),
         (tr("Tastenkürzel", "Keyboard Shortcuts"), "<Control>question"),
         (tr("Beenden", "Quit"), "<Control>q"),
     ] {

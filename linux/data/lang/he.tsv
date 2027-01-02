@@ -5,39 +5,72 @@ Scan Code	סריקת קוד
 Leporello is running already without a window.	Leporello כבר פועלת בלי חלון.
 The original has not arrived completely yet.	קובץ המקור עדיין לא הגיע במלואו.
 This format cannot be read here.	אי אפשר לקרוא כאן את הפורמט הזה.
+Delete {} Picture for Everyone?	למחוק תמונה אחת עבור כולם?
+Delete {} Pictures for Everyone?	למחוק {} תמונות עבור כולם?
+They disappear for everyone in the family.	הן ייעלמו אצל כל המשפחה.
+Bin	אשפה
+Gone for good in {} days	יימחק לתמיד בעוד {} ימים
+Delete for Everybody	מחיקה עבור כולם
+Export	ייצוא
+{0} of {1} pictures	{0} מתוך {1} תמונות
+Exported	הייצוא הושלם
+Move {} Picture	העברת תמונה אחת
+Move {} Pictures	העברת {} תמונות
+New Album	אלבום חדש
+Only Timeline	רק ציר הזמן
+Not in Any Album	לא באף אלבום
+Taken	צולמה
+Added By	נוספה על ידי
+Album	אלבום
+None	ללא
+Size	גודל
+Arrived with {0} of {1}	הגיע ל־{0} מתוך {1}
+Has It	התקבל
+On Its Way	בדרך
+Info	פרטים
+Rename	שינוי שם
+Take Off This Device	הסרה מהמכשיר הזה
+This frees {0}. The family keeps “{1}”, and you can get it back.	זה יפנה {0}. המשפחה שומרת את ”{1}”, ואפשר להחזיר אותו.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	תמונה אחת תיעלם אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} תמונות ייעלמו אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.
+Delete “{}” for Everybody?	למחוק את ”{}” עבור כולם?
+More	עוד
+Done	סיום
+Name of the Album	שם האלבום
+Get “{}” Back?	להחזיר את ”{}”?
+Cancel	ביטול
+Get It	החזרה
 %-d %B %Y	%-d ב%B %Y
 Still Empty	עדיין ריק
 Drag pictures or videos here or open them with the plus.	אפשר לגרור לכאן תמונות או סרטונים, או לפתוח אותם בעזרת הפלוס.
 No Results Found	לא נמצאו תוצאות
 Search for an album, a month or a person.	אפשר לחפש אלבום, חודש או אדם.
+Select	בחירה
+Into Album	לאלבום
+picture	תמונה
+pictures	תמונות
 %A, %-d %B %Y	%A, %-d ב%B %Y
 Video	סרטון
 Photo	תמונה
 Text for the Album	טקסט לאלבום
 Write Text	כתיבת טקסט
-No Comments Yet	אין עדיין תגובות
-Write a Comment	כתיבת תגובה
-Send	שליחה
 Cannot Be Shown Here	אי אפשר להציג כאן
 The original is here and can be saved.	קובץ המקור כאן ואפשר לשמור אותו.
 Previous Picture	התמונה הקודמת
 Next Picture	התמונה הבאה
 Save Original	שמירת קובץ המקור
+Other Album	אלבום אחר
+Use as Cover	הגדרה כעטיפה
 Comments	תגובות
 Original saved	קובץ המקור נשמר
 No Albums Yet	אין עדיין אלבומים
-picture	תמונה
-pictures	תמונות
+Being Left	בתהליך עזיבה
 Add Pictures to This Album	הוספת תמונות לאלבום הזה
-New Album	אלבום חדש
 Create	יצירה
 Name	שם
 The bin is empty.	האשפה ריקה.
-Gone for good in {} days	יימחק לתמיד בעוד {} ימים
 Bring Back	החזרה
-Bin	אשפה
 Your photos, only on your devices.	התמונות שלכם, רק במכשירים שלכם.
-Delete for Everybody	מחיקה עבור כולם
 Invite	הזמנה
 Start	יצירה
 Join	הצטרפות
@@ -65,7 +98,6 @@ Later	אחר כך
 Decline	דחייה
 Add	הוספה
 Let In	להכניס
-Cancel	ביטול
 Delete “{}” from This Device?	למחוק את ”{}” מהמכשיר הזה?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	כבר אין לך חברות במשפחה הזו. מה שכאן יימחק לתמיד. אצל האחרים הכול נשאר.
 Delete	מחיקה
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ה�
 Leave “{}”?	לעזוב את ”{}”?
 Leave	עזיבה
 New Head Admin	מנהל ראשי חדש
-Delete “{}” for Everybody?	למחוק את ”{}” עבור כולם?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	המשפחה תיעלם מכאן מיד. במכשירים של האחרים כל האלבומים והתמונות יימחקו בעוד 30 יום. עד אז אפשר לבטל.
 Your Name	השם שלך
 Name and Picture	שם ותמונה
-Done	סיום
 Name of the Family or Group	שם המשפחה או הקבוצה
 No Longer Admin	ביטול הניהול
 Hand the Head Role to {}?	להעביר את תפקיד המנהל הראשי ל{}?
@@ -114,6 +144,15 @@ Scan with the Camera	סריקה במצלמה
 {} invites you to “{}”.	{} מזמין אותך אל ”{}”.
 There is no code in this picture.	אין קוד בתמונה הזו.
 An admin still has to confirm you.	מנהל עדיין צריך לאשר אותך.
+No Comments Yet	אין עדיין תגובות
+Write a Comment	כתיבת תגובה
+Send	שליחה
+React with {}	להגיב עם {}
+edited	נערך
+Reply to {}	תשובה ל{}
+Reply	תשובה
+Edit	עריכה
+Delete Comment?	למחוק את התגובה?
 {} changed your text	{} שינה את הטקסט שלך
 Edit Text	עריכת טקסט
 Text	טקסט
@@ -154,7 +193,6 @@ Family	משפחה
 Album, month or person	אלבום, חודש או אדם
 _New Album…	_אלבום חדש…
 Add Pictures	הוספת תמונות
-More	עוד
 Main Menu	תפריט ראשי
 Search	חיפוש
 Families	משפחות

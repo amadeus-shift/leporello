@@ -5,39 +5,72 @@ Scan Code	Кодты сканерлау
 Leporello is running already without a window.	Leporello тәҙрәһеҙ эшләп тора инде.
 The original has not arrived completely yet.	Оригинал әле тулыһынса килмәгән.
 This format cannot be read here.	Был форматты бында уҡып булмай.
+Delete {} Picture for Everyone?	{} һүрәт һәр кем өсөн юйылһынмы?
+Delete {} Pictures for Everyone?	{} һүрәт һәр кем өсөн юйылһынмы?
+They disappear for everyone in the family.	Улар ғаиләләге һәр кем өсөн юҡҡа сыға.
+Bin	Кәрзин
+Gone for good in {} days	{} көндән бөтөнләйгә юҡҡа сыға
+Delete for Everybody	Һәр кем өсөн юйыу
+Export	Экспорт
+{0} of {1} pictures	{0} / {1} һүрәт
+Exported	Экспортланды
+Move {} Picture	{} һүрәтте күсереү
+Move {} Pictures	{} һүрәтте күсереү
+New Album	Яңы альбом
+Only Timeline	Ваҡыт таҫмаһында ғына
+Not in Any Album	Бер альбомда ла юҡ
+Taken	Төшөрөлгән
+Added By	Өҫтәүсе
+Album	Альбом
+None	Юҡ
+Size	Ҙурлығы
+Arrived with {0} of {1}	Барып етте: {0} / {1}
+Has It	Унда бар
+On Its Way	Юлда
+Info	Мәғлүмәт
+Rename	Исемен үҙгәртеү
+Take Off This Device	Был ҡоролманан алыу
+This frees {0}. The family keeps “{1}”, and you can get it back.	Был {0} урын бушата. Ғаилә “{1}” альбомын һаҡлай, һин уны кире ала алаһың.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} һүрәт һәр кем өсөн юҡҡа сыға. Идарәселәр альбомды 30 көн эсендә кире ҡайтара ала.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} һүрәт һәр кем өсөн юҡҡа сыға. Идарәселәр альбомды 30 көн эсендә кире ҡайтара ала.
+Delete “{}” for Everybody?	“{}” һәр кем өсөн юйылһынмы?
+More	Тағы
+Done	Әҙер
+Name of the Album	Альбом исеме
+Get “{}” Back?	“{}” кире алынһынмы?
+Cancel	Баш тартыу
+Get It	Кире алыу
 %-d %B %Y	%-d %B %Y
 Still Empty	Әлегә буш
 Drag pictures or videos here or open them with the plus.	Һүрәт йәки видеоларҙы бында һөйрәп килтер йәки плюс менән ас.
 No Results Found	Һөҙөмтәләр табылманы
 Search for an album, a month or a person.	Альбом, ай йәки кеше эҙлә.
+Select	Һайлау
+Into Album	Альбомға
+picture	һүрәт
+pictures	һүрәт
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Видео
 Photo	Фото
 Text for the Album	Альбом өсөн текст
 Write Text	Текст яҙыу
-No Comments Yet	Әлегә фекерҙәр юҡ
-Write a Comment	Фекер яҙыу
-Send	Ебәреү
 Cannot Be Shown Here	Бында күрһәтеп булмай
 The original is here and can be saved.	Оригинал бында, уны һаҡлап була.
 Previous Picture	Алдағы һүрәт
 Next Picture	Киләһе һүрәт
 Save Original	Оригиналды һаҡлау
+Other Album	Башҡа альбом
+Use as Cover	Тышлыҡ итеү
 Comments	Фекерҙәр
 Original saved	Оригинал һаҡланды
 No Albums Yet	Әлегә альбомдар юҡ
-picture	һүрәт
-pictures	һүрәт
+Being Left	Сығыла
 Add Pictures to This Album	Был альбомға һүрәттәр өҫтәү
-New Album	Яңы альбом
 Create	Булдырыу
 Name	Исем
 The bin is empty.	Кәрзин буш.
-Gone for good in {} days	{} көндән бөтөнләйгә юҡҡа сыға
 Bring Back	Кире ҡайтарыу
-Bin	Кәрзин
 Your photos, only on your devices.	Фотоларың тик һинең ҡоролмаларыңда ғына.
-Delete for Everybody	Һәр кем өсөн юйыу
 Invite	Саҡырыу
 Start	Төҙөү
 Join	Ҡушылыу
@@ -65,7 +98,6 @@ Later	Һуңыраҡ
 Decline	Кире ҡағыу
 Add	Өҫтәү
 Let In	Индереү
-Cancel	Баш тартыу
 Delete “{}” from This Device?	“{}” был ҡоролманан юйылһынмы?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Һин инде был ғаиләлә түгел. Бында булғаны бөтөнләйгә юҡҡа сығасаҡ. Башҡалар бөтәһен дә һаҡлай.
 Delete	Юйыу
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Ғ�
 Leave “{}”?	“{}” төркөмөнән сығырғамы?
 Leave	Сығыу
 New Head Admin	Яңы баш идарәсе
-Delete “{}” for Everybody?	“{}” һәр кем өсөн юйылһынмы?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Ғаилә бынан шунда уҡ юҡҡа сыға. Башҡаларҙың ҡоролмаларында бөтә альбом һәм һүрәттәр 30 көндән юйыла. Шуға тиклем кире ҡайтара алаһың.
 Your Name	Исемең
 Name and Picture	Исем һәм һүрәт
-Done	Әҙер
 Name of the Family or Group	Ғаилә йәки төркөм исеме
 No Longer Admin	Идарәселектән алыу
 Hand the Head Role to {}?	Баш вазифа {} исемле ағзаға тапшырылһынмы?
@@ -114,6 +144,15 @@ Scan with the Camera	Камера менән сканерлау
 {} invites you to “{}”.	{} һине “{}” төркөмөнә саҡыра.
 There is no code in this picture.	Был һүрәттә код юҡ.
 An admin still has to confirm you.	Идарәсе әле һине раҫларға тейеш.
+No Comments Yet	Әлегә фекерҙәр юҡ
+Write a Comment	Фекер яҙыу
+Send	Ебәреү
+React with {}	{} менән реакция
+edited	үҙгәртелгән
+Reply to {}	{} өсөн яуап
+Reply	Яуап биреү
+Edit	Үҙгәртеү
+Delete Comment?	Фекер юйылһынмы?
 {} changed your text	{} һинең текстыңды үҙгәртте
 Edit Text	Текстты үҙгәртеү
 Text	Текст
@@ -154,7 +193,6 @@ Family	Ғаилә
 Album, month or person	Альбом, ай йәки кеше
 _New Album…	_Яңы альбом…
 Add Pictures	Һүрәттәр өҫтәү
-More	Тағы
 Main Menu	Төп меню
 Search	Эҙләү
 Families	Ғаиләләр

@@ -5,39 +5,72 @@ Scan Code	Σάρωση κωδικού
 Leporello is running already without a window.	Το Leporello εκτελείται ήδη χωρίς παράθυρο.
 The original has not arrived completely yet.	Το πρωτότυπο δεν έχει φτάσει ακόμη ολόκληρο.
 This format cannot be read here.	Αυτή η μορφή δεν διαβάζεται εδώ.
+Delete {} Picture for Everyone?	Διαγραφή {} εικόνας για όλους;
+Delete {} Pictures for Everyone?	Διαγραφή {} εικόνων για όλους;
+They disappear for everyone in the family.	Εξαφανίζονται για όλους στην οικογένεια.
+Bin	Κάδος
+Gone for good in {} days	Χάνεται οριστικά σε {} ημέρες
+Delete for Everybody	Διαγραφή για όλους
+Export	Εξαγωγή
+{0} of {1} pictures	{0} από {1} εικόνες
+Exported	Έγινε εξαγωγή
+Move {} Picture	Μετακίνηση {} εικόνας
+Move {} Pictures	Μετακίνηση {} εικόνων
+New Album	Νέο άλμπουμ
+Only Timeline	Μόνο χρονολόγιο
+Not in Any Album	Σε κανένα άλμπουμ
+Taken	Λήψη
+Added By	Προστέθηκε από
+Album	Άλμπουμ
+None	Κανένα
+Size	Μέγεθος
+Arrived with {0} of {1}	Έφτασαν: {0} από {1}
+Has It	Το έχει
+On Its Way	Καθ’ οδόν
+Info	Πληροφορίες
+Rename	Μετονομασία
+Take Off This Device	Αφαίρεση από αυτή τη συσκευή
+This frees {0}. The family keeps “{1}”, and you can get it back.	Ελευθερώνονται {0}. Η οικογένεια κρατά το «{1}» και μπορείτε να το επαναφέρετε.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} εικόνα εξαφανίζεται για όλους. Οι διαχειριστές μπορούν να επαναφέρουν το άλμπουμ για 30 ημέρες.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} εικόνες εξαφανίζονται για όλους. Οι διαχειριστές μπορούν να επαναφέρουν το άλμπουμ για 30 ημέρες.
+Delete “{}” for Everybody?	Διαγραφή «{}» για όλους;
+More	Περισσότερα
+Done	Τέλος
+Name of the Album	Όνομα άλμπουμ
+Get “{}” Back?	Να επανέλθει το «{}»;
+Cancel	Ακύρωση
+Get It	Επαναφορά
 %-d %B %Y	%-d %B %Y
 Still Empty	Ακόμη κενό
 Drag pictures or videos here or open them with the plus.	Σύρετε εδώ εικόνες ή βίντεο ή ανοίξτε τα με το συν.
 No Results Found	Κανένα αποτέλεσμα
 Search for an album, a month or a person.	Αναζητήστε άλμπουμ, μήνα ή άτομο.
+Select	Επιλογή
+Into Album	Σε άλμπουμ
+picture	εικόνα
+pictures	εικόνες
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Βίντεο
 Photo	Φωτογραφία
 Text for the Album	Κείμενο για το άλμπουμ
 Write Text	Σύνταξη κειμένου
-No Comments Yet	Δεν υπάρχουν σχόλια ακόμη
-Write a Comment	Γράψτε σχόλιο
-Send	Αποστολή
 Cannot Be Shown Here	Δεν εμφανίζεται εδώ
 The original is here and can be saved.	Το πρωτότυπο είναι εδώ και μπορεί να αποθηκευτεί.
 Previous Picture	Προηγούμενη εικόνα
 Next Picture	Επόμενη εικόνα
 Save Original	Αποθήκευση πρωτοτύπου
+Other Album	Άλλο άλμπουμ
+Use as Cover	Ως εξώφυλλο
 Comments	Σχόλια
 Original saved	Το πρωτότυπο αποθηκεύτηκε
 No Albums Yet	Δεν υπάρχουν άλμπουμ ακόμη
-picture	εικόνα
-pictures	εικόνες
+Being Left	Γίνεται αποχώρηση
 Add Pictures to This Album	Προσθήκη εικόνων στο άλμπουμ
-New Album	Νέο άλμπουμ
 Create	Δημιουργία
 Name	Όνομα
 The bin is empty.	Ο κάδος είναι άδειος.
-Gone for good in {} days	Χάνεται οριστικά σε {} ημέρες
 Bring Back	Επαναφορά
-Bin	Κάδος
 Your photos, only on your devices.	Οι φωτογραφίες σας, μόνο στις συσκευές σας.
-Delete for Everybody	Διαγραφή για όλους
 Invite	Πρόσκληση
 Start	Δημιουργία
 Join	Συμμετοχή
@@ -65,7 +98,6 @@ Later	Αργότερα
 Decline	Απόρριψη
 Add	Προσθήκη
 Let In	Αποδοχή
-Cancel	Ακύρωση
 Delete “{}” from This Device?	Διαγραφή «{}» από αυτή τη συσκευή;
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Δεν είστε πια σε αυτή την οικογένεια. Ό,τι είναι εδώ θα χαθεί οριστικά. Οι άλλοι τα κρατούν όλα.
 Delete	Διαγραφή
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Η 
 Leave “{}”?	Αποχώρηση από «{}»;
 Leave	Αποχώρηση
 New Head Admin	Νέος κύριος διαχειριστής
-Delete “{}” for Everybody?	Διαγραφή «{}» για όλους;
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Η οικογένεια εξαφανίζεται αμέσως από εδώ. Στις συσκευές των άλλων, όλα τα άλμπουμ και οι εικόνες διαγράφονται σε 30 ημέρες. Ως τότε μπορείτε να το αναιρέσετε.
 Your Name	Το όνομά σας
 Name and Picture	Όνομα και εικόνα
-Done	Τέλος
 Name of the Family or Group	Όνομα οικογένειας ή ομάδας
 No Longer Admin	Αφαίρεση ρόλου διαχειριστή
 Hand the Head Role to {}?	Παράδοση του κύριου ρόλου σε: {};
@@ -114,6 +144,15 @@ Scan with the Camera	Σάρωση με την κάμερα
 {} invites you to “{}”.	{}: πρόσκληση στην «{}».
 There is no code in this picture.	Δεν υπάρχει κωδικός σε αυτή την εικόνα.
 An admin still has to confirm you.	Ένας διαχειριστής πρέπει ακόμη να σας επιβεβαιώσει.
+No Comments Yet	Δεν υπάρχουν σχόλια ακόμη
+Write a Comment	Γράψτε σχόλιο
+Send	Αποστολή
+React with {}	Αντίδραση με {}
+edited	επεξεργασμένο
+Reply to {}	Απάντηση σε: {}
+Reply	Απάντηση
+Edit	Επεξεργασία
+Delete Comment?	Διαγραφή σχολίου;
 {} changed your text	{}: αλλαγές στο κείμενό σας
 Edit Text	Επεξεργασία κειμένου
 Text	Κείμενο
@@ -154,7 +193,6 @@ Family	Οικογένεια
 Album, month or person	Άλμπουμ, μήνας ή άτομο
 _New Album…	_Νέο άλμπουμ…
 Add Pictures	Προσθήκη εικόνων
-More	Περισσότερα
 Main Menu	Κύριο μενού
 Search	Αναζήτηση
 Families	Οικογένειες

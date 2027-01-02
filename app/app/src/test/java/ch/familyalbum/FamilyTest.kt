@@ -4,6 +4,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.time.Instant
 
 class FamilyTest {
     private val mama = Person(1, "Mama", null, Role.Founder)
@@ -41,5 +42,17 @@ class FamilyTest {
         assertEquals(Role.Member, seenBy(mama).setAdmin(papa, false).members[1].role)
         assertEquals(seenBy(papa), seenBy(papa).setAdmin(lina, true))
         assertFalse(seenBy(mama).canSetAdmin(mama))
+    }
+
+    @Test fun `an empty album alone does not promise pictures`() {
+        val now = Instant.parse("2027-01-02T12:00:00Z")
+        fun devices(hours: Long) = listOf(Device(1, true, now.minusSeconds(hours * 3600)), Device(2, false, now.minusSeconds(900_000)))
+        val alone = Family("Muster", 1, listOf(mama), devices = devices(1).take(1))
+        assertFalse(alone.expects(now))
+        assertTrue(alone.copy(devices = devices(1)).expects(now))
+        assertFalse(alone.copy(devices = devices(48)).expects(now))
+        assertTrue(alone.copy(members = listOf(mama.copy(missing = 3))).expects(now))
+        assertTrue(alone.copy(members = listOf(mama, papa.copy(online = true, busy = true))).expects(now))
+        assertFalse(alone.copy(members = listOf(mama, papa.copy(online = true)), devices = devices(48)).expects(now))
     }
 }

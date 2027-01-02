@@ -502,3 +502,4 @@ g_6e858c	Er is een nieuwe versie
 g_c1c100	Bijwerken
 g_10814f	Wordt bijgewerkt. Daarna opent Leporello opnieuw.
 g_6982fd	Bijwerken is niet gelukt
+g_a61ab1	Van dit apparaat halen

@@ -5,39 +5,72 @@ Scan Code	Skanni kood
 Leporello is running already without a window.	Leporello juba töötab ilma aknata.
 The original has not arrived completely yet.	Originaal pole veel täielikult kohale jõudnud.
 This format cannot be read here.	Seda vormingut siin lugeda ei saa.
+Delete {} Picture for Everyone?	Kas kustutada {} pilt kõigi jaoks?
+Delete {} Pictures for Everyone?	Kas kustutada {} pilti kõigi jaoks?
+They disappear for everyone in the family.	Need kaovad kogu pere jaoks.
+Bin	Prügikast
+Gone for good in {} days	Kaob jäädavalt {} päeva pärast
+Delete for Everybody	Kustuta kõigi jaoks
+Export	Ekspordi
+{0} of {1} pictures	{0} / {1} pilti
+Exported	Eksporditud
+Move {} Picture	Teisalda {} pilt
+Move {} Pictures	Teisalda {} pilti
+New Album	Uus album
+Only Timeline	Ainult ajajoonel
+Not in Any Album	Üheski albumis mitte
+Taken	Tehtud
+Added By	Lisas
+Album	Album
+None	Puudub
+Size	Suurus
+Arrived with {0} of {1}	Kohale jõudnud: {0} / {1}
+Has It	On olemas
+On Its Way	Teel
+Info	Teave
+Rename	Nimeta ümber
+Take Off This Device	Eemalda sellest seadmest
+This frees {0}. The family keeps “{1}”, and you can get it back.	See vabastab {0}. Perele jääb „{1}“ alles ja saad selle tagasi tuua.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} pilt kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} pilti kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.
+Delete “{}” for Everybody?	Kas kustutada „{}“ kõigi jaoks?
+More	Veel
+Done	Valmis
+Name of the Album	Albumi nimi
+Get “{}” Back?	Kas tuua „{}“ tagasi?
+Cancel	Loobu
+Get It	Too tagasi
 %-d %B %Y	%-d. %B %Y
 Still Empty	Veel tühi
 Drag pictures or videos here or open them with the plus.	Lohista pildid või videod siia või ava need plussnupuga.
 No Results Found	Tulemusi ei leitud
 Search for an album, a month or a person.	Otsi albumit, kuud või inimest.
+Select	Vali
+Into Album	Albumisse
+picture	pilt
+pictures	pilti
 %A, %-d %B %Y	%A, %-d. %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Albumi tekst
 Write Text	Kirjuta tekst
-No Comments Yet	Kommentaare veel pole
-Write a Comment	Kirjuta kommentaar
-Send	Saada
 Cannot Be Shown Here	Siin ei saa näidata
 The original is here and can be saved.	Originaal on siin ja selle saab salvestada.
 Previous Picture	Eelmine pilt
 Next Picture	Järgmine pilt
 Save Original	Salvesta originaal
+Other Album	Muu album
+Use as Cover	Kasuta kaanepildina
 Comments	Kommentaarid
 Original saved	Originaal salvestatud
 No Albums Yet	Albumeid veel pole
-picture	pilt
-pictures	pilti
+Being Left	Lahkumine pooleli
 Add Pictures to This Album	Lisa sellesse albumisse pilte
-New Album	Uus album
 Create	Loo
 Name	Nimi
 The bin is empty.	Prügikast on tühi.
-Gone for good in {} days	Kaob jäädavalt {} päeva pärast
 Bring Back	Taasta
-Bin	Prügikast
 Your photos, only on your devices.	Sinu fotod, ainult sinu seadmetes.
-Delete for Everybody	Kustuta kõigi jaoks
 Invite	Kutsu
 Start	Loo
 Join	Liitu
@@ -65,7 +98,6 @@ Later	Hiljem
 Decline	Keeldu
 Add	Lisa
 Let In	Luba sisse
-Cancel	Loobu
 Delete “{}” from This Device?	Kas kustutada „{}“ sellest seadmest?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Sa pole enam selles peres. See, mis siin on, kaob jäädavalt. Teistele jääb kõik alles.
 Delete	Kustuta
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Per
 Leave “{}”?	Kas lahkuda perest „{}“?
 Leave	Lahku
 New Head Admin	Uus peaadministraator
-Delete “{}” for Everybody?	Kas kustutada „{}“ kõigi jaoks?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Pere kaob siit kohe. Teiste seadmetes kustutatakse kõik albumid ja pildid 30 päeva pärast. Seni saad selle tagasi võtta.
 Your Name	Sinu nimi
 Name and Picture	Nimi ja pilt
-Done	Valmis
 Name of the Family or Group	Pere või rühma nimi
 No Longer Admin	Pole enam administraator
 Hand the Head Role to {}?	Kas anda peaadministraatori roll üle: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skanni kaameraga
 {} invites you to “{}”.	{} kutsub sind perre „{}“.
 There is no code in this picture.	Selles pildis pole koodi.
 An admin still has to confirm you.	Administraator peab sind veel kinnitama.
+No Comments Yet	Kommentaare veel pole
+Write a Comment	Kirjuta kommentaar
+Send	Saada
+React with {}	Reageeri: {}
+edited	muudetud
+Reply to {}	Vastus: {}
+Reply	Vasta
+Edit	Muuda
+Delete Comment?	Kas kustutada kommentaar?
 {} changed your text	{} muutis sinu teksti
 Edit Text	Muuda teksti
 Text	Tekst
@@ -154,7 +193,6 @@ Family	Pere
 Album, month or person	Album, kuu või inimene
 _New Album…	_Uus album…
 Add Pictures	Lisa pilte
-More	Veel
 Main Menu	Peamenüü
 Search	Otsi
 Families	Pered

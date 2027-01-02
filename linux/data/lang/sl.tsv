@@ -5,39 +5,72 @@ Scan Code	Skeniraj kodo
 Leporello is running already without a window.	Leporello že teče brez okna.
 The original has not arrived completely yet.	Izvirnik še ni v celoti prispel.
 This format cannot be read here.	Te oblike tu ni mogoče prebrati.
+Delete {} Picture for Everyone?	Izbrišem {} sliko za vse?
+Delete {} Pictures for Everyone?	Izbrišem {} slik za vse?
+They disappear for everyone in the family.	Izginejo vsem v družini.
+Bin	Koš
+Gone for good in {} days	Dokončno izgine čez {} dni
+Delete for Everybody	Izbriši za vse
+Export	Izvozi
+{0} of {1} pictures	{0} od {1} slik
+Exported	Izvoženo
+Move {} Picture	Premakni {} sliko
+Move {} Pictures	Premakni {} slik
+New Album	Nov album
+Only Timeline	Samo časovnica
+Not in Any Album	Brez albuma
+Taken	Posneto
+Added By	Dodal(a)
+Album	Album
+None	Brez
+Size	Velikost
+Arrived with {0} of {1}	Prispelo: {0} od {1}
+Has It	Že ima
+On Its Way	Na poti
+Info	Podatki
+Rename	Preimenuj
+Take Off This Device	Odstrani s te naprave
+This frees {0}. The family keeps “{1}”, and you can get it back.	To sprosti {0}. Družina obdrži »{1}« in lahko ga dobiš nazaj.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} slika izgine vsem. Skrbniki lahko album obnovijo še 30 dni.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} slik izgine vsem. Skrbniki lahko album obnovijo še 30 dni.
+Delete “{}” for Everybody?	Izbrišem »{}« za vse?
+More	Več
+Done	Končano
+Name of the Album	Ime albuma
+Get “{}” Back?	Pridobim »{}« nazaj?
+Cancel	Prekliči
+Get It	Pridobi
 %-d %B %Y	%-d. %B %Y
 Still Empty	Še prazno
 Drag pictures or videos here or open them with the plus.	Povleci slike ali videe sem ali jih odpri s plusom.
 No Results Found	Ni zadetkov
 Search for an album, a month or a person.	Poišči album, mesec ali osebo.
+Select	Izberi
+Into Album	V album
+picture	slika
+pictures	slike
 %A, %-d %B %Y	%A, %-d. %B %Y
 Video	Videoposnetek
 Photo	Fotografija
 Text for the Album	Besedilo za album
 Write Text	Napiši besedilo
-No Comments Yet	Ni še komentarjev
-Write a Comment	Napiši komentar
-Send	Pošlji
 Cannot Be Shown Here	Tu ni mogoče prikazati
 The original is here and can be saved.	Izvirnik je tu in ga je mogoče shraniti.
 Previous Picture	Prejšnja slika
 Next Picture	Naslednja slika
 Save Original	Shrani izvirnik
+Other Album	Drug album
+Use as Cover	Uporabi za naslovnico
 Comments	Komentarji
 Original saved	Izvirnik shranjen
 No Albums Yet	Ni še albumov
-picture	slika
-pictures	slike
+Being Left	Zapuščanje
 Add Pictures to This Album	Dodaj slike v ta album
-New Album	Nov album
 Create	Ustvari
 Name	Ime
 The bin is empty.	Koš je prazen.
-Gone for good in {} days	Dokončno izgine čez {} dni
 Bring Back	Obnovi
-Bin	Koš
 Your photos, only on your devices.	Tvoje fotografije, samo na tvojih napravah.
-Delete for Everybody	Izbriši za vse
 Invite	Povabi
 Start	Ustanovi
 Join	Pridruži se
@@ -65,7 +98,6 @@ Later	Pozneje
 Decline	Zavrni
 Add	Dodaj
 Let In	Spusti noter
-Cancel	Prekliči
 Delete “{}” from This Device?	Izbrišem »{}« s te naprave?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Nisi več v tej družini. Kar je tu, bo za vedno izginilo. Drugi obdržijo vse.
 Delete	Izbriši
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Dru
 Leave “{}”?	Zapustim »{}«?
 Leave	Zapusti
 New Head Admin	Nov glavni skrbnik
-Delete “{}” for Everybody?	Izbrišem »{}« za vse?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Družina takoj izgine od tukaj. Na napravah drugih se vsi albumi in slike izbrišejo čez 30 dni. Do takrat lahko to prekličeš.
 Your Name	Tvoje ime
 Name and Picture	Ime in slika
-Done	Končano
 Name of the Family or Group	Ime družine ali skupine
 No Longer Admin	Odvzemi vlogo skrbnika
 Hand the Head Role to {}?	Predam glavno vlogo: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skeniraj s kamero
 {} invites you to “{}”.	{} te vabi v »{}«.
 There is no code in this picture.	Na tej sliki ni kode.
 An admin still has to confirm you.	Skrbnik te mora še potrditi.
+No Comments Yet	Ni še komentarjev
+Write a Comment	Napiši komentar
+Send	Pošlji
+React with {}	Odzovi se z {}
+edited	urejeno
+Reply to {}	Odgovori: {}
+Reply	Odgovori
+Edit	Uredi
+Delete Comment?	Izbrišem komentar?
 {} changed your text	{} – sprememba tvojega besedila
 Edit Text	Uredi besedilo
 Text	Besedilo
@@ -154,7 +193,6 @@ Family	Družina
 Album, month or person	Album, mesec ali oseba
 _New Album…	_Nov album…
 Add Pictures	Dodaj slike
-More	Več
 Main Menu	Glavni meni
 Search	Išči
 Families	Družine

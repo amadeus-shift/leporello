@@ -5,39 +5,72 @@ Scan Code	Сканаваць код
 Leporello is running already without a window.	Leporello ўжо працуе без акна.
 The original has not arrived completely yet.	Арыгінал яшчэ не дайшоў цалкам.
 This format cannot be read here.	Гэты фармат тут не чытаецца.
+Delete {} Picture for Everyone?	Выдаліць {} здымак для ўсіх?
+Delete {} Pictures for Everyone?	Выдаліць {} здымкаў для ўсіх?
+They disappear for everyone in the family.	Яны знікнуць для ўсіх у сям’і.
+Bin	Сметніца
+Gone for good in {} days	Знікне назаўсёды праз {} дзён
+Delete for Everybody	Выдаліць для ўсіх
+Export	Экспартаваць
+{0} of {1} pictures	{0} з {1} здымкаў
+Exported	Экспартавана
+Move {} Picture	Перамясціць {} здымак
+Move {} Pictures	Перамясціць {} здымкаў
+New Album	Новы альбом
+Only Timeline	Толькі ў стужцы
+Not in Any Album	Не ў альбоме
+Taken	Знята
+Added By	Дадана
+Album	Альбом
+None	Без альбома
+Size	Памер
+Arrived with {0} of {1}	Дайшло да: {0} з {1}
+Has It	Ужо атрымана
+On Its Way	У дарозе
+Info	Звесткі
+Rename	Перайменаваць
+Take Off This Device	Прыбраць з гэтай прылады
+This frees {0}. The family keeps “{1}”, and you can get it back.	Гэта вызваліць {0}. «{1}» застанецца ў сям’і, і яго можна вярнуць.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} здымак знікне для ўсіх. Адміністратары могуць вярнуць альбом на працягу 30 дзён.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} здымкаў знікнуць для ўсіх. Адміністратары могуць вярнуць альбом на працягу 30 дзён.
+Delete “{}” for Everybody?	Выдаліць «{}» для ўсіх?
+More	Яшчэ
+Done	Гатова
+Name of the Album	Назва альбома
+Get “{}” Back?	Вярнуць «{}»?
+Cancel	Скасаваць
+Get It	Спампаваць
 %-d %B %Y	%-d %B %Y
 Still Empty	Пакуль пуста
 Drag pictures or videos here or open them with the plus.	Перацягні сюды здымкі ці відэа або адкрый іх праз плюс.
 No Results Found	Нічога не знойдзена
 Search for an album, a month or a person.	Шукай альбом, месяц ці чалавека.
+Select	Выбраць
+Into Album	У альбом
+picture	здымак
+pictures	здымкаў
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Відэа
 Photo	Фота
 Text for the Album	Тэкст да альбома
 Write Text	Напісаць тэкст
-No Comments Yet	Пакуль няма каментарыяў
-Write a Comment	Напісаць каментарый
-Send	Адправіць
 Cannot Be Shown Here	Тут нельга паказаць
 The original is here and can be saved.	Арыгінал тут, і яго можна захаваць.
 Previous Picture	Папярэдні здымак
 Next Picture	Наступны здымак
 Save Original	Захаваць арыгінал
+Other Album	Іншы альбом
+Use as Cover	Зрабіць вокладкай
 Comments	Каментарыі
 Original saved	Арыгінал захаваны
 No Albums Yet	Пакуль няма альбомаў
-picture	здымак
-pictures	здымкаў
+Being Left	Выхад з сям’і
 Add Pictures to This Album	Дадаць здымкі ў гэты альбом
-New Album	Новы альбом
 Create	Стварыць
 Name	Назва
 The bin is empty.	Сметніца пустая.
-Gone for good in {} days	Знікне назаўсёды праз {} дзён
 Bring Back	Вярнуць
-Bin	Сметніца
 Your photos, only on your devices.	Твае фота — толькі на вашых прыладах.
-Delete for Everybody	Выдаліць для ўсіх
 Invite	Запрасіць
 Start	Стварыць
 Join	Далучыцца
@@ -65,7 +98,6 @@ Later	Пазней
 Decline	Адхіліць
 Add	Дадаць
 Let In	Прыняць
-Cancel	Скасаваць
 Delete “{}” from This Device?	Выдаліць «{}» з гэтай прылады?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Цябе больш няма ў гэтай сям’і. Тое, што тут, знікне назаўсёды. У іншых усё застанецца.
 Delete	Выдаліць
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	С�
 Leave “{}”?	Выйсці з «{}»?
 Leave	Выйсці
 New Head Admin	Новы галоўны адміністратар
-Delete “{}” for Everybody?	Выдаліць «{}» для ўсіх?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Сям’я адразу знікне адсюль. На прыладах іншых усе альбомы і здымкі выдаляцца праз 30 дзён. Да таго часу гэта можна скасаваць.
 Your Name	Тваё імя
 Name and Picture	Імя і фота
-Done	Гатова
 Name of the Family or Group	Назва сям’і ці групы
 No Longer Admin	Больш не адміністратар
 Hand the Head Role to {}?	Перадаць ролю галоўнага {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Сканаваць камерай
 {} invites you to “{}”.	{} запрашае цябе ў «{}».
 There is no code in this picture.	На гэтай выяве няма кода.
 An admin still has to confirm you.	Адміністратар яшчэ павінен цябе пацвердзіць.
+No Comments Yet	Пакуль няма каментарыяў
+Write a Comment	Напісаць каментарый
+Send	Адправіць
+React with {}	Рэакцыя {}
+edited	зменена
+Reply to {}	Адказ: {}
+Reply	Адказаць
+Edit	Змяніць
+Delete Comment?	Выдаліць каментарый?
 {} changed your text	{} змяняе твой тэкст
 Edit Text	Змяніць тэкст
 Text	Тэкст
@@ -154,7 +193,6 @@ Family	Сям’я
 Album, month or person	Альбом, месяц ці чалавек
 _New Album…	_Новы альбом…
 Add Pictures	Дадаць здымкі
-More	Яшчэ
 Main Menu	Галоўнае меню
 Search	Пошук
 Families	Сем’і

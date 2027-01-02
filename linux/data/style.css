@@ -2,6 +2,10 @@
 .rows > row:first-child { padding-top: 12px; }
 button.tile { padding: 0; border-radius: 12px; }
 .length { padding: 1px 8px; border-radius: 99px; background: rgb(0 0 0 / 60%); color: white; }
+.sign { min-width: 24px; min-height: 24px; border-radius: 99px; background: rgb(0 0 0 / 45%); box-shadow: inset 0 0 0 2px white; color: white; }
+.sign.chosen { background: var(--accent-bg-color); color: var(--accent-fg-color); }
+.away { filter: grayscale(1); opacity: 0.55; }
+button.emoji { padding: 2px 6px; min-height: 28px; min-width: 24px; }
 
 /* Each family has a colour of its own, as soon as there are several. */
 .family-0 { --family: var(--accent-bg-color); }

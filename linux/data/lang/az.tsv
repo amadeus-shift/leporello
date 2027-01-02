@@ -5,39 +5,72 @@ Scan Code	Kodu skan et
 Leporello is running already without a window.	Leporello artıq pəncərəsiz işləyir.
 The original has not arrived completely yet.	Orijinal hələ tam gəlməyib.
 This format cannot be read here.	Bu format burada oxunmur.
+Delete {} Picture for Everyone?	{} şəkil hamı üçün silinsin?
+Delete {} Pictures for Everyone?	{} şəkil hamı üçün silinsin?
+They disappear for everyone in the family.	Onlar ailədəki hər kəs üçün yox olacaq.
+Bin	Zibil qutusu
+Gone for good in {} days	{} gün sonra həmişəlik silinəcək
+Delete for Everybody	Hamı üçün sil
+Export	İxrac et
+{0} of {1} pictures	{1} şəkildən {0}
+Exported	İxrac edildi
+Move {} Picture	{} şəkli köçür
+Move {} Pictures	{} şəkli köçür
+New Album	Yeni albom
+Only Timeline	Yalnız zaman xətti
+Not in Any Album	Heç bir albomda deyil
+Taken	Çəkilib
+Added By	Əlavə edib
+Album	Albom
+None	Yoxdur
+Size	Ölçü
+Arrived with {0} of {1}	Çatdı: {0} / {1}
+Has It	Onda var
+On Its Way	Yoldadır
+Info	Məlumat
+Rename	Adını dəyiş
+Take Off This Device	Bu cihazdan çıxar
+This frees {0}. The family keeps “{1}”, and you can get it back.	Bu, {0} yer açır. “{1}” ailədə qalır və geri gətirə bilərsiniz.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} şəkil hamı üçün yox olacaq. Adminlər albomu 30 gün ərzində geri gətirə bilər.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} şəkil hamı üçün yox olacaq. Adminlər albomu 30 gün ərzində geri gətirə bilər.
+Delete “{}” for Everybody?	“{}” hamı üçün silinsin?
+More	Daha çox
+Done	Hazırdır
+Name of the Album	Albomun adı
+Get “{}” Back?	“{}” geri gətirilsin?
+Cancel	Ləğv et
+Get It	Endir
 %-d %B %Y	%-d %B %Y
 Still Empty	Hələ boşdur
 Drag pictures or videos here or open them with the plus.	Şəkil və ya videoları bura dartın, yaxud artı ilə açın.
 No Results Found	Nəticə tapılmadı
 Search for an album, a month or a person.	Albom, ay və ya adam axtarın.
+Select	Seç
+Into Album	Alboma
+picture	şəkil
+pictures	şəkil
 %A, %-d %B %Y	%-d %B %Y, %A
 Video	Video
 Photo	Foto
 Text for the Album	Albom üçün mətn
 Write Text	Mətn yaz
-No Comments Yet	Hələ şərh yoxdur
-Write a Comment	Şərh yaz
-Send	Göndər
 Cannot Be Shown Here	Burada göstərmək olmur
 The original is here and can be saved.	Orijinal buradadır və saxlanıla bilər.
 Previous Picture	Əvvəlki şəkil
 Next Picture	Növbəti şəkil
 Save Original	Orijinalı saxla
+Other Album	Başqa albom
+Use as Cover	Üz qabığı et
 Comments	Şərhlər
 Original saved	Orijinal saxlanıldı
 No Albums Yet	Hələ albom yoxdur
-picture	şəkil
-pictures	şəkil
+Being Left	Çıxılır
 Add Pictures to This Album	Bu alboma şəkil əlavə et
-New Album	Yeni albom
 Create	Yarat
 Name	Ad
 The bin is empty.	Zibil qutusu boşdur.
-Gone for good in {} days	{} gün sonra həmişəlik silinəcək
 Bring Back	Bərpa et
-Bin	Zibil qutusu
 Your photos, only on your devices.	Fotolarınız yalnız öz cihazlarınızda.
-Delete for Everybody	Hamı üçün sil
 Invite	Dəvət et
 Start	Yarat
 Join	Qoşul
@@ -65,7 +98,6 @@ Later	Sonra
 Decline	Rədd et
 Add	Əlavə et
 Let In	Qəbul et
-Cancel	Ləğv et
 Delete “{}” from This Device?	“{}” bu cihazdan silinsin?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Siz artıq bu ailədə deyilsiniz. Burada olanlar həmişəlik silinəcək. Başqalarında hər şey qalır.
 Delete	Sil
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Ail
 Leave “{}”?	“{}” ailəsindən çıxılsın?
 Leave	Çıx
 New Head Admin	Yeni baş admin
-Delete “{}” for Everybody?	“{}” hamı üçün silinsin?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Ailə buradan dərhal yox olacaq. Başqalarının cihazlarında bütün albom və şəkillər 30 gün sonra silinəcək. O vaxta qədər ləğv edə bilərsiniz.
 Your Name	Adınız
 Name and Picture	Ad və şəkil
-Done	Hazırdır
 Name of the Family or Group	Ailənin və ya qrupun adı
 No Longer Admin	Artıq admin deyil
 Hand the Head Role to {}?	Baş admin rolu {} istifadəçisinə ötürülsün?
@@ -114,6 +144,15 @@ Scan with the Camera	Kamera ilə skan et
 {} invites you to “{}”.	{} sizi “{}” ailəsinə dəvət edir.
 There is no code in this picture.	Bu şəkildə kod yoxdur.
 An admin still has to confirm you.	Admin sizi hələ təsdiqləməlidir.
+No Comments Yet	Hələ şərh yoxdur
+Write a Comment	Şərh yaz
+Send	Göndər
+React with {}	{} ilə reaksiya ver
+edited	redaktə edilib
+Reply to {}	{} üçün cavab
+Reply	Cavabla
+Edit	Redaktə et
+Delete Comment?	Şərh silinsin?
 {} changed your text	{} mətninizi dəyişib
 Edit Text	Mətni redaktə et
 Text	Mətn
@@ -154,7 +193,6 @@ Family	Ailə
 Album, month or person	Albom, ay və ya adam
 _New Album…	_Yeni albom…
 Add Pictures	Şəkil əlavə et
-More	Daha çox
 Main Menu	Əsas menyu
 Search	Axtar
 Families	Ailələr

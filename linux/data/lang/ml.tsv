@@ -5,39 +5,72 @@ Scan Code	കോഡ് സ്കാൻ ചെയ്യുക
 Leporello is running already without a window.	Leporello ഇപ്പോൾത്തന്നെ വിൻഡോ ഇല്ലാതെ പ്രവർത്തിക്കുന്നുണ്ട്.
 The original has not arrived completely yet.	ഒറിജിനൽ ഇനിയും പൂർണ്ണമായി എത്തിയിട്ടില്ല.
 This format cannot be read here.	ഈ ഫോർമാറ്റ് ഇവിടെ വായിക്കാനാവില്ല.
+Delete {} Picture for Everyone?	{} ചിത്രം എല്ലാവർക്കുമായി ഇല്ലാതാക്കണോ?
+Delete {} Pictures for Everyone?	{} ചിത്രങ്ങൾ എല്ലാവർക്കുമായി ഇല്ലാതാക്കണോ?
+They disappear for everyone in the family.	ഇവ കുടുംബത്തിലെ എല്ലാവർക്കും അപ്രത്യക്ഷമാകും.
+Bin	ട്രാഷ്
+Gone for good in {} days	{} ദിവസത്തിൽ എന്നെന്നേക്കുമായി പോകും
+Delete for Everybody	എല്ലാവർക്കുമായി ഇല്ലാതാക്കുക
+Export	എക്സ്പോർട്ട് ചെയ്യുക
+{0} of {1} pictures	{1}-ൽ {0} ചിത്രങ്ങൾ
+Exported	എക്സ്പോർട്ട് ചെയ്തു
+Move {} Picture	{} ചിത്രം നീക്കുക
+Move {} Pictures	{} ചിത്രങ്ങൾ നീക്കുക
+New Album	പുതിയ ആൽബം
+Only Timeline	ടൈംലൈൻ മാത്രം
+Not in Any Album	ഒരു ആൽബത്തിലുമില്ല
+Taken	എടുത്തത്
+Added By	ചേർത്തത്
+Album	ആൽബം
+None	ഒന്നുമില്ല
+Size	വലുപ്പം
+Arrived with {0} of {1}	{1}-ൽ {0} പേർക്ക് എത്തി
+Has It	കിട്ടി
+On Its Way	വഴിയിലാണ്
+Info	വിവരങ്ങൾ
+Rename	പേര് മാറ്റുക
+Take Off This Device	ഈ ഉപകരണത്തിൽ നിന്ന് എടുത്തുമാറ്റുക
+This frees {0}. The family keeps “{1}”, and you can get it back.	ഇതോടെ {0} ഒഴിവാകും. “{1}” കുടുംബത്തിന്റെ കയ്യിലുണ്ടാകും, നിങ്ങൾക്ക് തിരികെ എടുക്കാം.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ചിത്രം എല്ലാവർക്കും അപ്രത്യക്ഷമാകും. അഡ്മിൻമാർക്ക് 30 ദിവസത്തേക്ക് ആൽബം തിരികെ കൊണ്ടുവരാം.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ചിത്രങ്ങൾ എല്ലാവർക്കും അപ്രത്യക്ഷമാകും. അഡ്മിൻമാർക്ക് 30 ദിവസത്തേക്ക് ആൽബം തിരികെ കൊണ്ടുവരാം.
+Delete “{}” for Everybody?	“{}” എല്ലാവർക്കുമായി ഇല്ലാതാക്കണോ?
+More	കൂടുതൽ
+Done	കഴിഞ്ഞു
+Name of the Album	ആൽബത്തിന്റെ പേര്
+Get “{}” Back?	“{}” തിരികെ കൊണ്ടുവരണോ?
+Cancel	റദ്ദാക്കുക
+Get It	കൊണ്ടുവരുക
 %-d %B %Y	%-d %B %Y
 Still Empty	ഇപ്പോഴും ശൂന്യം
 Drag pictures or videos here or open them with the plus.	ചിത്രങ്ങളോ വീഡിയോകളോ ഇവിടേക്ക് വലിച്ചിടൂ, അല്ലെങ്കിൽ പ്ലസ് ഉപയോഗിച്ച് തുറക്കൂ.
 No Results Found	ഫലങ്ങളൊന്നുമില്ല
 Search for an album, a month or a person.	ഒരു ആൽബമോ മാസമോ ആളെയോ തിരയൂ.
+Select	തിരഞ്ഞെടുക്കുക
+Into Album	ആൽബത്തിലേക്ക്
+picture	ചിത്രം
+pictures	ചിത്രങ്ങൾ
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	വീഡിയോ
 Photo	ഫോട്ടോ
 Text for the Album	ആൽബത്തിനുള്ള കുറിപ്പ്
 Write Text	കുറിപ്പ് എഴുതുക
-No Comments Yet	ഇതുവരെ കമന്റുകളില്ല
-Write a Comment	കമന്റ് എഴുതുക
-Send	അയയ്ക്കുക
 Cannot Be Shown Here	ഇവിടെ കാണിക്കാനാവില്ല
 The original is here and can be saved.	ഒറിജിനൽ ഇവിടെയുണ്ട്, സേവ് ചെയ്യാം.
 Previous Picture	മുമ്പത്തെ ചിത്രം
 Next Picture	അടുത്ത ചിത്രം
 Save Original	ഒറിജിനൽ സേവ് ചെയ്യുക
+Other Album	മറ്റൊരു ആൽബം
+Use as Cover	കവർ ആക്കുക
 Comments	കമന്റുകൾ
 Original saved	ഒറിജിനൽ സേവ് ചെയ്തു
 No Albums Yet	ഇതുവരെ ആൽബങ്ങളില്ല
-picture	ചിത്രം
-pictures	ചിത്രങ്ങൾ
+Being Left	വിട്ടുപോകുന്നു
 Add Pictures to This Album	ഈ ആൽബത്തിൽ ചിത്രങ്ങൾ ചേർക്കുക
-New Album	പുതിയ ആൽബം
 Create	ഉണ്ടാക്കുക
 Name	പേര്
 The bin is empty.	ട്രാഷ് ശൂന്യമാണ്.
-Gone for good in {} days	{} ദിവസത്തിൽ എന്നെന്നേക്കുമായി പോകും
 Bring Back	തിരികെ കൊണ്ടുവരുക
-Bin	ട്രാഷ്
 Your photos, only on your devices.	നിങ്ങളുടെ ഫോട്ടോകൾ, നിങ്ങളുടെ ഉപകരണങ്ങളിൽ മാത്രം.
-Delete for Everybody	എല്ലാവർക്കുമായി ഇല്ലാതാക്കുക
 Invite	ക്ഷണിക്കുക
 Start	തുടങ്ങുക
 Join	ചേരുക
@@ -65,7 +98,6 @@ Later	പിന്നീട്
 Decline	നിരസിക്കുക
 Add	ചേർക്കുക
 Let In	അകത്തുകടത്തുക
-Cancel	റദ്ദാക്കുക
 Delete “{}” from This Device?	“{}” ഈ ഉപകരണത്തിൽ നിന്ന് ഇല്ലാതാക്കണോ?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	നിങ്ങൾ ഇനി ഈ കുടുംബത്തിൽ ഇല്ല. ഇവിടെ ഉള്ളത് എന്നെന്നേക്കുമായി പോകും. മറ്റുള്ളവരുടെ കയ്യിൽ എല്ലാം ഉണ്ടാകും.
 Delete	ഇല്ലാതാക്കുക
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	ക
 Leave “{}”?	“{}” വിടണോ?
 Leave	വിടുക
 New Head Admin	പുതിയ പ്രധാന അഡ്മിൻ
-Delete “{}” for Everybody?	“{}” എല്ലാവർക്കുമായി ഇല്ലാതാക്കണോ?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	കുടുംബം ഇവിടെ നിന്ന് ഉടനെ അപ്രത്യക്ഷമാകും. മറ്റുള്ളവരുടെ ഉപകരണങ്ങളിൽ എല്ലാ ആൽബങ്ങളും ചിത്രങ്ങളും 30 ദിവസത്തിൽ ഇല്ലാതാകും. അതുവരെ നിങ്ങൾക്ക് ഇത് പിൻവലിക്കാം.
 Your Name	നിങ്ങളുടെ പേര്
 Name and Picture	പേരും ചിത്രവും
-Done	കഴിഞ്ഞു
 Name of the Family or Group	കുടുംബത്തിന്റെയോ ഗ്രൂപ്പിന്റെയോ പേര്
 No Longer Admin	ഇനി അഡ്മിൻ അല്ല
 Hand the Head Role to {}?	പ്രധാന ചുമതല {}-ന് കൈമാറണോ?
@@ -114,6 +144,15 @@ Scan with the Camera	ക്യാമറ കൊണ്ട് സ്കാൻ ച�
 {} invites you to “{}”.	{} നിങ്ങളെ “{}”-ലേക്ക് ക്ഷണിക്കുന്നു.
 There is no code in this picture.	ഈ ചിത്രത്തിൽ കോഡ് ഇല്ല.
 An admin still has to confirm you.	ഒരു അഡ്മിൻ നിങ്ങളെ ഇനിയും സ്ഥിരീകരിക്കണം.
+No Comments Yet	ഇതുവരെ കമന്റുകളില്ല
+Write a Comment	കമന്റ് എഴുതുക
+Send	അയയ്ക്കുക
+React with {}	{} കൊണ്ട് പ്രതികരിക്കുക
+edited	തിരുത്തി
+Reply to {}	{}-ന് മറുപടി
+Reply	മറുപടി
+Edit	തിരുത്തുക
+Delete Comment?	കമന്റ് ഇല്ലാതാക്കണോ?
 {} changed your text	{} നിങ്ങളുടെ കുറിപ്പ് മാറ്റി
 Edit Text	കുറിപ്പ് തിരുത്തുക
 Text	കുറിപ്പ്
@@ -154,7 +193,6 @@ Family	കുടുംബം
 Album, month or person	ആൽബം, മാസം അല്ലെങ്കിൽ ആൾ
 _New Album…	പുതിയ ആൽബം… (_N)
 Add Pictures	ചിത്രങ്ങൾ ചേർക്കുക
-More	കൂടുതൽ
 Main Menu	പ്രധാന മെനു
 Search	തിരയുക
 Families	കുടുംബങ്ങൾ

@@ -5,39 +5,72 @@ Scan Code	ស្កេនកូដ
 Leporello is running already without a window.	Leporello កំពុងដំណើរការរួចហើយដោយគ្មានបង្អួច។
 The original has not arrived completely yet.	ឯកសារដើមមិនទាន់មកដល់ពេញលេញទេ។
 This format cannot be read here.	មិនអាចអានទម្រង់នេះនៅទីនេះបានទេ។
+Delete {} Picture for Everyone?	លុបរូបភាព {} សម្រាប់គ្រប់គ្នា?
+Delete {} Pictures for Everyone?	លុបរូបភាព {} សម្រាប់គ្រប់គ្នា?
+They disappear for everyone in the family.	វានឹងបាត់ពីគ្រប់គ្នាក្នុងគ្រួសារ។
+Bin	ធុងសំរាម
+Gone for good in {} days	បាត់ជាអចិន្ត្រៃយ៍ក្នុង {} ថ្ងៃ
+Delete for Everybody	លុបសម្រាប់គ្រប់គ្នា
+Export	នាំចេញ
+{0} of {1} pictures	រូបភាព {0} ក្នុង {1}
+Exported	បាននាំចេញ
+Move {} Picture	ផ្លាស់ទីរូបភាព {}
+Move {} Pictures	ផ្លាស់ទីរូបភាព {}
+New Album	អាល់ប៊ុមថ្មី
+Only Timeline	តែបន្ទាត់ពេលវេលា
+Not in Any Album	មិននៅក្នុងអាល់ប៊ុមណាទេ
+Taken	ថតនៅ
+Added By	បន្ថែមដោយ
+Album	អាល់ប៊ុម
+None	គ្មាន
+Size	ទំហំ
+Arrived with {0} of {1}	ទៅដល់ {0} ក្នុង {1} នាក់
+Has It	មានហើយ
+On Its Way	កំពុងផ្ញើ
+Info	ព័ត៌មាន
+Rename	ប្ដូរឈ្មោះ
+Take Off This Device	ដកចេញពីឧបករណ៍នេះ
+This frees {0}. The family keeps “{1}”, and you can get it back.	វាធ្វើឱ្យទំនេរ {0}។ គ្រួសាររក្សា «{1}» ហើយអ្នកអាចយកវាមកវិញបាន។
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	រូបភាព {} បាត់ពីគ្រប់គ្នា។ អ្នកគ្រប់គ្រងអាចយកអាល់ប៊ុមមកវិញក្នុង 30 ថ្ងៃ។
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	រូបភាព {} បាត់ពីគ្រប់គ្នា។ អ្នកគ្រប់គ្រងអាចយកអាល់ប៊ុមមកវិញក្នុង 30 ថ្ងៃ។
+Delete “{}” for Everybody?	លុប «{}» សម្រាប់គ្រប់គ្នា?
+More	ច្រើនទៀត
+Done	រួចរាល់
+Name of the Album	ឈ្មោះអាល់ប៊ុម
+Get “{}” Back?	យក «{}» មកវិញ?
+Cancel	បោះបង់
+Get It	យកមក
 %-d %B %Y	%-d %B %Y
 Still Empty	នៅទទេ
 Drag pictures or videos here or open them with the plus.	អូសរូបភាព ឬវីដេអូមកទីនេះ ឬបើកដោយសញ្ញាបូក។
 No Results Found	រកមិនឃើញលទ្ធផល
 Search for an album, a month or a person.	ស្វែងរកអាល់ប៊ុម ខែ ឬមនុស្ស។
+Select	ជ្រើស
+Into Album	ដាក់ក្នុងអាល់ប៊ុម
+picture	រូបភាព
+pictures	រូបភាព
 %A, %-d %B %Y	%A %-d %B %Y
 Video	វីដេអូ
 Photo	រូបថត
 Text for the Album	អត្ថបទសម្រាប់អាល់ប៊ុម
 Write Text	សរសេរអត្ថបទ
-No Comments Yet	មិនទាន់មានមតិ
-Write a Comment	សរសេរមតិ
-Send	ផ្ញើ
 Cannot Be Shown Here	មិនអាចបង្ហាញនៅទីនេះ
 The original is here and can be saved.	ឯកសារដើមនៅទីនេះ ហើយអាចរក្សាទុកបាន។
 Previous Picture	រូបភាពមុន
 Next Picture	រូបភាពបន្ទាប់
 Save Original	រក្សាទុកឯកសារដើម
+Other Album	អាល់ប៊ុមផ្សេង
+Use as Cover	ប្រើជាគម្រប
 Comments	មតិ
 Original saved	បានរក្សាទុកឯកសារដើម
 No Albums Yet	មិនទាន់មានអាល់ប៊ុម
-picture	រូបភាព
-pictures	រូបភាព
+Being Left	កំពុងចាកចេញ
 Add Pictures to This Album	បន្ថែមរូបភាពទៅអាល់ប៊ុមនេះ
-New Album	អាល់ប៊ុមថ្មី
 Create	បង្កើត
 Name	ឈ្មោះ
 The bin is empty.	ធុងសំរាមទទេ។
-Gone for good in {} days	បាត់ជាអចិន្ត្រៃយ៍ក្នុង {} ថ្ងៃ
 Bring Back	យកមកវិញ
-Bin	ធុងសំរាម
 Your photos, only on your devices.	រូបថតរបស់អ្នក នៅតែលើឧបករណ៍របស់អ្នក។
-Delete for Everybody	លុបសម្រាប់គ្រប់គ្នា
 Invite	អញ្ជើញ
 Start	បង្កើត
 Join	ចូលរួម
@@ -65,7 +98,6 @@ Later	ពេលក្រោយ
 Decline	បដិសេធ
 Add	បន្ថែម
 Let In	ឱ្យចូល
-Cancel	បោះបង់
 Delete “{}” from This Device?	លុប «{}» ពីឧបករណ៍នេះ?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	អ្នកលែងនៅក្នុងគ្រួសារនេះទៀតហើយ។ អ្វីដែលមាននៅទីនេះនឹងបាត់ជាអចិន្ត្រៃយ៍។ អ្នកផ្សេងរក្សាអ្វីៗទាំងអស់។
 Delete	លុប
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	គ
 Leave “{}”?	ចាកចេញពី «{}»?
 Leave	ចាកចេញ
 New Head Admin	អ្នកគ្រប់គ្រងចម្បងថ្មី
-Delete “{}” for Everybody?	លុប «{}» សម្រាប់គ្រប់គ្នា?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	គ្រួសារបាត់ពីទីនេះភ្លាម។ លើឧបករណ៍អ្នកផ្សេង អាល់ប៊ុម និងរូបភាពទាំងអស់នឹងត្រូវលុបក្នុង 30 ថ្ងៃ។ អ្នកអាចដកវិញបានរហូតដល់ពេលនោះ។
 Your Name	ឈ្មោះរបស់អ្នក
 Name and Picture	ឈ្មោះ និងរូប
-Done	រួចរាល់
 Name of the Family or Group	ឈ្មោះគ្រួសារ ឬក្រុម
 No Longer Admin	ដកពីអ្នកគ្រប់គ្រង
 Hand the Head Role to {}?	ប្រគល់តួនាទីចម្បងទៅ {}?
@@ -114,6 +144,15 @@ Scan with the Camera	ស្កេនដោយកាមេរ៉ា
 {} invites you to “{}”.	{} អញ្ជើញអ្នកចូល «{}»។
 There is no code in this picture.	គ្មានកូដក្នុងរូបភាពនេះទេ។
 An admin still has to confirm you.	អ្នកគ្រប់គ្រងម្នាក់នៅត្រូវបញ្ជាក់អ្នក។
+No Comments Yet	មិនទាន់មានមតិ
+Write a Comment	សរសេរមតិ
+Send	ផ្ញើ
+React with {}	ប្រតិកម្មដោយ {}
+edited	បានកែ
+Reply to {}	ឆ្លើយតបទៅ {}
+Reply	ឆ្លើយតប
+Edit	កែ
+Delete Comment?	លុបមតិ?
 {} changed your text	{} បានកែអត្ថបទរបស់អ្នក
 Edit Text	កែអត្ថបទ
 Text	អត្ថបទ
@@ -154,7 +193,6 @@ Family	គ្រួសារ
 Album, month or person	អាល់ប៊ុម ខែ ឬមនុស្ស
 _New Album…	អាល់ប៊ុមថ្មី… (_N)
 Add Pictures	បន្ថែមរូបភាព
-More	ច្រើនទៀត
 Main Menu	ម៉ឺនុយមេ
 Search	ស្វែងរក
 Families	គ្រួសារ

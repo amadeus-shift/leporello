@@ -524,3 +524,4 @@ g_6e858c	Hay una versión nueva
 g_c1c100	Actualizar
 g_10814f	Actualizando. Después, Leporello se abrirá de nuevo.
 g_6982fd	La actualización ha fallado
+g_a61ab1	Quitar de este dispositivo

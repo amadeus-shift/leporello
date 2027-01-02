@@ -5,39 +5,72 @@ Scan Code	Скан кардани код
 Leporello is running already without a window.	Leporello аллакай бе тиреза кор мекунад.
 The original has not arrived completely yet.	Нусхаи аслӣ ҳанӯз пурра нарасидааст.
 This format cannot be read here.	Ин форматро дар ин ҷо хондан намешавад.
+Delete {} Picture for Everyone?	{} расм барои ҳама нест карда шавад?
+Delete {} Pictures for Everyone?	{} расм барои ҳама нест карда шавад?
+They disappear for everyone in the family.	Онҳо барои ҳамаи аъзои оила нест мешаванд.
+Bin	Сабад
+Gone for good in {} days	Пас аз {} рӯз комилан нест мешавад
+Delete for Everybody	Барои ҳама нест кардан
+Export	Содирот
+{0} of {1} pictures	{0} аз {1} расм
+Exported	Содир шуд
+Move {} Picture	Кӯчондани {} расм
+Move {} Pictures	Кӯчондани {} расм
+New Album	Албоми нав
+Only Timeline	Танҳо дар хати вақт
+Not in Any Album	Дар ҳеҷ албом нест
+Taken	Гирифта шуд
+Added By	Илова кард
+Album	Албом
+None	Нест
+Size	Андоза
+Arrived with {0} of {1}	Расид: {0} аз {1}
+Has It	Дорад
+On Its Way	Дар роҳ
+Info	Маълумот
+Rename	Ивази ном
+Take Off This Device	Аз ин дастгоҳ бардоштан
+This frees {0}. The family keeps “{1}”, and you can get it back.	Ин {0} холӣ мекунад. «{1}» дар оила мемонад ва онро баргардонда метавонед.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} расм барои ҳама нест мешавад. Маъмурон метавонанд албомро дар давоми 30 рӯз баргардонанд.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} расм барои ҳама нест мешавад. Маъмурон метавонанд албомро дар давоми 30 рӯз баргардонанд.
+Delete “{}” for Everybody?	«{}» барои ҳама нест карда шавад?
+More	Боз
+Done	Тайёр
+Name of the Album	Номи албом
+Get “{}” Back?	«{}» баргардонда шавад?
+Cancel	Бекор кардан
+Get It	Боргирӣ кардан
 %-d %B %Y	%-d %B %Y
 Still Empty	Ҳанӯз холӣ аст
 Drag pictures or videos here or open them with the plus.	Расмҳо ё видеоҳоро ба ин ҷо кашед ё тавассути аломати ҷамъ кушоед.
 No Results Found	Натиҷа ёфт нашуд
 Search for an album, a month or a person.	Албом, моҳ ё шахсро ҷӯед.
+Select	Интихоб
+Into Album	Ба албом
+picture	расм
+pictures	расм
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Видео
 Photo	Сурат
 Text for the Album	Матн барои албом
 Write Text	Навиштани матн
-No Comments Yet	Ҳанӯз шарҳ нест
-Write a Comment	Навиштани шарҳ
-Send	Фиристодан
 Cannot Be Shown Here	Дар ин ҷо нишон дода намешавад
 The original is here and can be saved.	Нусхаи аслӣ дар ин ҷост ва онро нигоҳ доштан мумкин аст.
 Previous Picture	Расми пешина
 Next Picture	Расми навбатӣ
 Save Original	Нигоҳ доштани нусхаи аслӣ
+Other Album	Албоми дигар
+Use as Cover	Муқова кардан
 Comments	Шарҳҳо
 Original saved	Нусхаи аслӣ нигоҳ дошта шуд
 No Albums Yet	Ҳанӯз албом нест
-picture	расм
-pictures	расм
+Being Left	Баромадан идома дорад
 Add Pictures to This Album	Ба ин албом расм илова кардан
-New Album	Албоми нав
 Create	Сохтан
 Name	Ном
 The bin is empty.	Сабад холӣ аст.
-Gone for good in {} days	Пас аз {} рӯз комилан нест мешавад
 Bring Back	Барқарор кардан
-Bin	Сабад
 Your photos, only on your devices.	Суратҳои шумо танҳо дар дастгоҳҳои худатон.
-Delete for Everybody	Барои ҳама нест кардан
 Invite	Даъват кардан
 Start	Таъсис додан
 Join	Ҳамроҳ шудан
@@ -65,7 +98,6 @@ Later	Дертар
 Decline	Рад кардан
 Add	Илова кардан
 Let In	Роҳ додан
-Cancel	Бекор кардан
 Delete “{}” from This Device?	«{}» аз ин дастгоҳ нест карда шавад?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Шумо дигар дар ин оила нестед. Он чи дар ин ҷост, комилан нест мешавад. Назди дигарон ҳама чиз мемонад.
 Delete	Нест кардан
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	О�
 Leave “{}”?	Аз «{}» мебароед?
 Leave	Баромадан
 New Head Admin	Сармаъмури нав
-Delete “{}” for Everybody?	«{}» барои ҳама нест карда шавад?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Оила аз ин ҷо фавран нест мешавад. Дар дастгоҳҳои дигарон ҳамаи албомҳо ва расмҳо пас аз 30 рӯз нест мешаванд. То он вақт бекор карда метавонед.
 Your Name	Номи шумо
 Name and Picture	Ном ва расм
-Done	Тайёр
 Name of the Family or Group	Номи оила ё гурӯҳ
 No Longer Admin	Дигар маъмур нест
 Hand the Head Role to {}?	Нақши сармаъмур ба {} супорида шавад?
@@ -114,6 +144,15 @@ Scan with the Camera	Бо камера скан кардан
 {} invites you to “{}”.	{} шуморо ба «{}» даъват мекунад.
 There is no code in this picture.	Дар ин расм код нест.
 An admin still has to confirm you.	Маъмур бояд шуморо ҳанӯз тасдиқ кунад.
+No Comments Yet	Ҳанӯз шарҳ нест
+Write a Comment	Навиштани шарҳ
+Send	Фиристодан
+React with {}	Вокуниш бо {}
+edited	таҳриршуда
+Reply to {}	Ҷавоб ба {}
+Reply	Ҷавоб додан
+Edit	Таҳрир кардан
+Delete Comment?	Шарҳ нест карда шавад?
 {} changed your text	{} матни шуморо тағйир дод
 Edit Text	Таҳрири матн
 Text	Матн
@@ -154,7 +193,6 @@ Family	Оила
 Album, month or person	Албом, моҳ ё шахс
 _New Album…	Албоми _нав…
 Add Pictures	Илова кардани расмҳо
-More	Боз
 Main Menu	Менюи асосӣ
 Search	Ҷустуҷӯ
 Families	Оилаҳо

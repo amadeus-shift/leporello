@@ -5,39 +5,72 @@ Scan Code	Skandeer kode
 Leporello is running already without a window.	Leporello loop reeds sonder ’n venster.
 The original has not arrived completely yet.	Die oorspronklike het nog nie heeltemal aangekom nie.
 This format cannot be read here.	Hierdie formaat kan nie hier gelees word nie.
+Delete {} Picture for Everyone?	Vee {} prent vir almal uit?
+Delete {} Pictures for Everyone?	Vee {} prente vir almal uit?
+They disappear for everyone in the family.	Hulle verdwyn vir almal in die familie.
+Bin	Asblik
+Gone for good in {} days	Oor {} dae vir goed weg
+Delete for Everybody	Vee vir almal uit
+Export	Voer uit
+{0} of {1} pictures	{0} van {1} prente
+Exported	Uitgevoer
+Move {} Picture	Skuif {} prent
+Move {} Pictures	Skuif {} prente
+New Album	Nuwe album
+Only Timeline	Net tydlyn
+Not in Any Album	In geen album nie
+Taken	Geneem
+Added By	Bygevoeg deur
+Album	Album
+None	Geen
+Size	Grootte
+Arrived with {0} of {1}	Aangekom by {0} van {1}
+Has It	Het dit
+On Its Way	Op pad
+Info	Inligting
+Rename	Hernoem
+Take Off This Device	Haal van hierdie toestel af
+This frees {0}. The family keeps “{1}”, and you can get it back.	Dit maak {0} vry. Die familie hou “{1}”, en jy kan dit terugkry.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} prent verdwyn vir almal. Admins kan die album vir 30 dae terugbring.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} prente verdwyn vir almal. Admins kan die album vir 30 dae terugbring.
+Delete “{}” for Everybody?	Vee “{}” vir almal uit?
+More	Meer
+Done	Klaar
+Name of the Album	Naam van die album
+Get “{}” Back?	Kry “{}” terug?
+Cancel	Kanselleer
+Get It	Gaan haal
 %-d %B %Y	%-d %B %Y
 Still Empty	Nog leeg
 Drag pictures or videos here or open them with the plus.	Sleep prente of video's hierheen of maak hulle met die plus oop.
 No Results Found	Geen resultate gevind nie
 Search for an album, a month or a person.	Soek vir ’n album, ’n maand of ’n persoon.
+Select	Kies
+Into Album	In album
+picture	prent
+pictures	prente
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Video
 Photo	Foto
 Text for the Album	Teks vir die album
 Write Text	Skryf teks
-No Comments Yet	Nog geen opmerkings nie
-Write a Comment	Skryf ’n opmerking
-Send	Stuur
 Cannot Be Shown Here	Kan nie hier gewys word nie
 The original is here and can be saved.	Die oorspronklike is hier en kan gestoor word.
 Previous Picture	Vorige prent
 Next Picture	Volgende prent
 Save Original	Stoor oorspronklike
+Other Album	Ander album
+Use as Cover	Gebruik as voorblad
 Comments	Opmerkings
 Original saved	Oorspronklike gestoor
 No Albums Yet	Nog geen albums nie
-picture	prent
-pictures	prente
+Being Left	Word verlaat
 Add Pictures to This Album	Voeg prente by hierdie album
-New Album	Nuwe album
 Create	Skep
 Name	Naam
 The bin is empty.	Die asblik is leeg.
-Gone for good in {} days	Oor {} dae vir goed weg
 Bring Back	Bring terug
-Bin	Asblik
 Your photos, only on your devices.	Jou foto's, net op julle toestelle.
-Delete for Everybody	Vee vir almal uit
 Invite	Nooi
 Start	Begin
 Join	Sluit aan
@@ -65,7 +98,6 @@ Later	Later
 Decline	Wys af
 Add	Voeg by
 Let In	Laat in
-Cancel	Kanselleer
 Delete “{}” from This Device?	Vee “{}” van hierdie toestel uit?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Jy is nie meer in hierdie familie nie. Wat hier is, sal vir goed weg wees. Die ander hou alles.
 Delete	Vee uit
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Die
 Leave “{}”?	Verlaat “{}”?
 Leave	Verlaat
 New Head Admin	Nuwe hoofadmin
-Delete “{}” for Everybody?	Vee “{}” vir almal uit?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Die familie verdwyn dadelik hier. Op die ander se toestelle word alle albums en prente oor 30 dae uitgevee. Tot dan kan jy dit terugtrek.
 Your Name	Jou naam
 Name and Picture	Naam en prentjie
-Done	Klaar
 Name of the Family or Group	Naam van die familie of groep
 No Longer Admin	Nie meer admin nie
 Hand the Head Role to {}?	Gee die hoofrol aan {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skandeer met die kamera
 {} invites you to “{}”.	{} nooi jou na “{}”.
 There is no code in this picture.	Daar is geen kode in hierdie prent nie.
 An admin still has to confirm you.	’n Admin moet jou nog bevestig.
+No Comments Yet	Nog geen opmerkings nie
+Write a Comment	Skryf ’n opmerking
+Send	Stuur
+React with {}	Reageer met {}
+edited	gewysig
+Reply to {}	Antwoord {}
+Reply	Antwoord
+Edit	Wysig
+Delete Comment?	Vee opmerking uit?
 {} changed your text	{} het jou teks verander
 Edit Text	Wysig teks
 Text	Teks
@@ -154,7 +193,6 @@ Family	Familie
 Album, month or person	Album, maand of persoon
 _New Album…	_Nuwe album…
 Add Pictures	Voeg prente by
-More	Meer
 Main Menu	Hoofkieslys
 Search	Soek
 Families	Families

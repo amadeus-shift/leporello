@@ -163,3 +163,4 @@ g_6e858c	Une nouvelle version est là
 g_c1c100	Mettre à jour
 g_10814f	Mise à jour en cours. Leporello s’ouvrira ensuite à nouveau.
 g_6982fd	La mise à jour a échoué
+g_a61ab1	Retirer de cet appareil

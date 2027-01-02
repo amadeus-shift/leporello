@@ -29,6 +29,8 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import java.time.Instant
+import java.time.temporal.ChronoUnit
 
 /** Pictures on their way between this phone and [with]. Whoever receives hears of a picture only once it is nearly here, so [left] may be 0. */
 data class Exchange(val with: List<Person>, val left: Int, val coming: Boolean)
@@ -37,6 +39,13 @@ fun Family.exchange(): Exchange? {
     val with = members.filter { it.id != me && it.online && it.busy }
     val left = self.missing + with.sumOf { it.missing }
     return if (with.isEmpty()) null else Exchange(with, left, left == 0 || self.missing > 0)
+}
+
+/** Pictures are on their way here, or this phone is so new that they probably are. */
+fun Family.expects(now: Instant): Boolean {
+    val shared = members.size > 1 || devices.size > 1
+    val new = devices.any { it.isThis && it.since > now.minus(1, ChronoUnit.DAYS) }
+    return self.missing > 0 || exchange()?.coming == true || shared && new
 }
 
 /**

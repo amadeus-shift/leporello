@@ -524,3 +524,4 @@ g_6e858c	Există o versiune nouă
 g_c1c100	Actualizează
 g_10814f	Se actualizează. Apoi Leporello se deschide din nou.
 g_6982fd	Actualizarea nu a reușit
+g_a61ab1	Scoate de pe acest dispozitiv

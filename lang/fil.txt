@@ -502,3 +502,4 @@ g_6e858c	May bagong bersyon
 g_c1c100	I-update
 g_10814f	Ina-update. Magbubukas muli ang Leporello pagkatapos.
 g_6982fd	Hindi gumana ang update
+g_a61ab1	Alisin sa device na ito

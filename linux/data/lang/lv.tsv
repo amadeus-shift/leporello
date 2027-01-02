@@ -5,39 +5,72 @@ Scan Code	Skenēt kodu
 Leporello is running already without a window.	Leporello jau darbojas bez loga.
 The original has not arrived completely yet.	Oriģināls vēl nav pilnībā saņemts.
 This format cannot be read here.	Šo formātu šeit nevar nolasīt.
+Delete {} Picture for Everyone?	Dzēst {} attēlu visiem?
+Delete {} Pictures for Everyone?	Dzēst {} attēlus visiem?
+They disappear for everyone in the family.	Tie pazudīs visiem ģimenē.
+Bin	Atkritne
+Gone for good in {} days	Pazudīs neatgriezeniski pēc {} dienām
+Delete for Everybody	Dzēst visiem
+Export	Eksportēt
+{0} of {1} pictures	{0} no {1} attēliem
+Exported	Eksportēts
+Move {} Picture	Pārvietot {} attēlu
+Move {} Pictures	Pārvietot {} attēlus
+New Album	Jauns albums
+Only Timeline	Tikai laika skalā
+Not in Any Album	Nevienā albumā
+Taken	Uzņemts
+Added By	Pievienoja
+Album	Albums
+None	Nav
+Size	Izmērs
+Arrived with {0} of {1}	Saņemts: {0} no {1}
+Has It	Jau ir
+On Its Way	Ceļā
+Info	Informācija
+Rename	Pārdēvēt
+Take Off This Device	Noņemt no šīs ierīces
+This frees {0}. The family keeps “{1}”, and you can get it back.	Tas atbrīvos {0}. Ģimene patur “{1}”, un tu varēsi to atgūt.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} attēls pazudīs visiem. Administratori var atjaunot albumu 30 dienas.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} attēli pazudīs visiem. Administratori var atjaunot albumu 30 dienas.
+Delete “{}” for Everybody?	Dzēst “{}” visiem?
+More	Vairāk
+Done	Gatavs
+Name of the Album	Albuma nosaukums
+Get “{}” Back?	Atgūt “{}”?
+Cancel	Atcelt
+Get It	Atgūt
 %-d %B %Y	%Y. gada %-d. %B
 Still Empty	Vēl tukšs
 Drag pictures or videos here or open them with the plus.	Ievelc šeit attēlus vai video, vai atver tos ar plusa pogu.
 No Results Found	Nekas nav atrasts
 Search for an album, a month or a person.	Meklē albumu, mēnesi vai cilvēku.
+Select	Atlasīt
+Into Album	Albumā
+picture	attēls
+pictures	attēli
 %A, %-d %B %Y	%A, %Y. gada %-d. %B
 Video	Video
 Photo	Fotoattēls
 Text for the Album	Albuma teksts
 Write Text	Rakstīt tekstu
-No Comments Yet	Komentāru vēl nav
-Write a Comment	Rakstīt komentāru
-Send	Sūtīt
 Cannot Be Shown Here	Šeit nevar parādīt
 The original is here and can be saved.	Oriģināls ir šeit, un to var saglabāt.
 Previous Picture	Iepriekšējais attēls
 Next Picture	Nākamais attēls
 Save Original	Saglabāt oriģinālu
+Other Album	Cits albums
+Use as Cover	Izmantot kā vāku
 Comments	Komentāri
 Original saved	Oriģināls saglabāts
 No Albums Yet	Albumu vēl nav
-picture	attēls
-pictures	attēli
+Being Left	Notiek pamešana
 Add Pictures to This Album	Pievienot attēlus šim albumam
-New Album	Jauns albums
 Create	Izveidot
 Name	Nosaukums
 The bin is empty.	Atkritne ir tukša.
-Gone for good in {} days	Pazudīs neatgriezeniski pēc {} dienām
 Bring Back	Atjaunot
-Bin	Atkritne
 Your photos, only on your devices.	Tavi fotoattēli – tikai tavās ierīcēs.
-Delete for Everybody	Dzēst visiem
 Invite	Uzaicināt
 Start	Izveidot
 Join	Pievienoties
@@ -65,7 +98,6 @@ Later	Vēlāk
 Decline	Noraidīt
 Add	Pievienot
 Let In	Ielaist
-Cancel	Atcelt
 Delete “{}” from This Device?	Dzēst “{}” no šīs ierīces?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Tu vairs neesi šajā ģimenē. Kas ir šeit, pazudīs neatgriezeniski. Pārējie paturēs visu.
 Delete	Dzēst
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Ģi
 Leave “{}”?	Pamest “{}”?
 Leave	Pamest
 New Head Admin	Jauns galvenais administrators
-Delete “{}” for Everybody?	Dzēst “{}” visiem?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Ģimene uzreiz pazudīs no šejienes. Pārējo ierīcēs visi albumi un attēli tiks dzēsti pēc 30 dienām. Līdz tam vari to atsaukt.
 Your Name	Tavs vārds
 Name and Picture	Vārds un attēls
-Done	Gatavs
 Name of the Family or Group	Ģimenes vai grupas nosaukums
 No Longer Admin	Vairs nav administrators
 Hand the Head Role to {}?	Nodot galveno lomu: {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Skenēt ar kameru
 {} invites you to “{}”.	{} aicina tevi ģimenē “{}”.
 There is no code in this picture.	Šajā attēlā nav koda.
 An admin still has to confirm you.	Administratoram vēl jāapstiprina tevi.
+No Comments Yet	Komentāru vēl nav
+Write a Comment	Rakstīt komentāru
+Send	Sūtīt
+React with {}	Reaģēt: {}
+edited	rediģēts
+Reply to {}	Atbilde: {}
+Reply	Atbildēt
+Edit	Rediģēt
+Delete Comment?	Dzēst komentāru?
 {} changed your text	{} mainīja tavu tekstu
 Edit Text	Rediģēt tekstu
 Text	Teksts
@@ -154,7 +193,6 @@ Family	Ģimene
 Album, month or person	Albums, mēnesis vai cilvēks
 _New Album…	_Jauns albums…
 Add Pictures	Pievienot attēlus
-More	Vairāk
 Main Menu	Galvenā izvēlne
 Search	Meklēt
 Families	Ģimenes

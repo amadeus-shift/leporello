@@ -5,39 +5,72 @@ Scan Code	Scan an cód
 Leporello is running already without a window.	Tá Leporello ag rith cheana féin gan fuinneog.
 The original has not arrived completely yet.	Níl an bunchomhad tagtha go hiomlán fós.
 This format cannot be read here.	Ní féidir an fhormáid seo a léamh anseo.
+Delete {} Picture for Everyone?	Scrios {} phictiúr do chách?
+Delete {} Pictures for Everyone?	Scrios {} pictiúr do chách?
+They disappear for everyone in the family.	Imeoidh siad do gach duine sa teaghlach.
+Bin	Bruscar
+Gone for good in {} days	Imithe go deo i gceann {} lá
+Delete for Everybody	Scrios do chách
+Export	Easpórtáil
+{0} of {1} pictures	{0} as {1} pictiúr
+Exported	Easpórtáilte
+Move {} Picture	Bog {} phictiúr
+Move {} Pictures	Bog {} pictiúr
+New Album	Albam nua
+Only Timeline	Amlíne amháin
+Not in Any Album	Gan a bheith in aon albam
+Taken	Tógtha
+Added By	Curtha leis ag
+Album	Albam
+None	Ceann ar bith
+Size	Méid
+Arrived with {0} of {1}	Tagtha chuig {0} as {1}
+Has It	Tá sé aige/aici
+On Its Way	Ar an mbealach
+Info	Eolas
+Rename	Athainmnigh
+Take Off This Device	Bain den ghléas seo
+This frees {0}. The family keeps “{1}”, and you can get it back.	Saorfaidh sé seo {0}. Coinníonn an teaghlach “{1}”, agus is féidir leat é a fháil ar ais.
+{} picture disappears for everyone. Admins can bring the album back for 30 days.	Imeoidh {} phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
+{} pictures disappear for everyone. Admins can bring the album back for 30 days.	Imeoidh {} pictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
+Delete “{}” for Everybody?	Scrios “{}” do chách?
+More	Tuilleadh
+Done	Déanta
+Name of the Album	Ainm an albaim
+Get “{}” Back?	Faigh “{}” ar ais?
+Cancel	Cealaigh
+Get It	Faigh
 %-d %B %Y	%-d %B %Y
 Still Empty	Folamh fós
 Drag pictures or videos here or open them with the plus.	Tarraing pictiúir nó físeáin anseo nó oscail iad leis an gcomhartha suimithe.
 No Results Found	Níor aimsíodh torthaí
 Search for an album, a month or a person.	Cuardaigh albam, mí nó duine.
+Select	Roghnaigh
+Into Album	Isteach in albam
+picture	pictiúr
+pictures	pictiúir
 %A, %-d %B %Y	%A, %-d %B %Y
 Video	Físeán
 Photo	Grianghraf
 Text for the Album	Téacs don albam
 Write Text	Scríobh téacs
-No Comments Yet	Níl aon trácht ann fós
-Write a Comment	Scríobh trácht
-Send	Seol
 Cannot Be Shown Here	Ní féidir é a thaispeáint anseo
 The original is here and can be saved.	Tá an bunchomhad anseo agus is féidir é a shábháil.
 Previous Picture	An pictiúr roimhe
 Next Picture	An chéad phictiúr eile
 Save Original	Sábháil an bunchomhad
+Other Album	Albam eile
+Use as Cover	Úsáid mar chlúdach
 Comments	Tráchtanna
 Original saved	Sábháladh an bunchomhad
 No Albums Yet	Níl aon albam ann fós
-picture	pictiúr
-pictures	pictiúir
+Being Left	Á fhágáil
 Add Pictures to This Album	Cuir pictiúir leis an albam seo
-New Album	Albam nua
 Create	Cruthaigh
 Name	Ainm
 The bin is empty.	Tá an bruscar folamh.
-Gone for good in {} days	Imithe go deo i gceann {} lá
 Bring Back	Tabhair ar ais
-Bin	Bruscar
 Your photos, only on your devices.	Do ghrianghraif, ar bhur ngléasanna amháin.
-Delete for Everybody	Scrios do chách
 Invite	Tabhair cuireadh
 Start	Bunaigh
 Join	Glac páirt
@@ -65,7 +98,6 @@ Later	Níos déanaí
 Decline	Diúltaigh
 Add	Cuir leis
 Let In	Lig isteach
-Cancel	Cealaigh
 Delete “{}” from This Device?	Scrios “{}” den ghléas seo?
 You are no longer in this family. What is here will be gone for good. The others keep everything.	Níl tú sa teaghlach seo a thuilleadh. Beidh a bhfuil anseo imithe go deo. Coinníonn na daoine eile gach rud.
 Delete	Scrios
@@ -77,11 +109,9 @@ The family disappears from here at once. Your pictures stay with the others.	Im�
 Leave “{}”?	Fág “{}”?
 Leave	Fág
 New Head Admin	Príomhriarthóir nua
-Delete “{}” for Everybody?	Scrios “{}” do chách?
 The family disappears from here at once. On the devices of the others, all albums and pictures are deleted in 30 days. You can take it back until then.	Imíonn an teaghlach as seo láithreach. Ar ghléasanna na ndaoine eile, scriosfar na halbaim agus na pictiúir go léir i gceann 30 lá. Is féidir leat é a chealú go dtí sin.
 Your Name	D'ainm
 Name and Picture	Ainm agus pictiúr
-Done	Déanta
 Name of the Family or Group	Ainm an teaghlaigh nó an ghrúpa
 No Longer Admin	Ní riarthóir a thuilleadh
 Hand the Head Role to {}?	Tabhair an príomhról do {}?
@@ -114,6 +144,15 @@ Scan with the Camera	Scan leis an gceamara
 {} invites you to “{}”.	Tá {} ag tabhairt cuireadh duit chuig “{}”.
 There is no code in this picture.	Níl aon chód sa phictiúr seo.
 An admin still has to confirm you.	Caithfidh riarthóir tú a dheimhniú fós.
+No Comments Yet	Níl aon trácht ann fós
+Write a Comment	Scríobh trácht
+Send	Seol
+React with {}	Freagair le {}
+edited	curtha in eagar
+Reply to {}	Freagair {}
+Reply	Freagair
+Edit	Eagar
+Delete Comment?	Scrios an trácht?
 {} changed your text	D'athraigh {} do théacs
 Edit Text	Cuir an téacs in eagar
 Text	Téacs
@@ -154,7 +193,6 @@ Family	Teaghlach
 Album, month or person	Albam, mí nó duine
 _New Album…	Albam _nua…
 Add Pictures	Cuir pictiúir leis
-More	Tuilleadh
 Main Menu	Príomhroghchlár
 Search	Cuardaigh
 Families	Teaghlaigh
