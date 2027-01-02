@@ -150,6 +150,7 @@
     <string name="bin">Kosz</string>
     <string name="notices">Powiadomienia</string>
     <string name="in_android">Ustaw w Androidzie</string>
+    <string name="website">Strona internetowa</string>
     <string name="about">O Leporello</string>
     <string name="version">Wersja %1$s · Licencje</string>
     <string name="leave_yes">Opuść</string>
@@ -430,4 +431,5 @@
     <string name="own_in">Dodać „%1$s”?</string>
     <string name="own_in_why">Będzie należeć do ciebie i widzieć wszystko. Potwierdź tylko wtedy, gdy właśnie samodzielnie dodajesz urządzenie.</string>
     <string name="almost_own">Potwierdź to urządzenie na swoim drugim. Możesz zamknąć aplikację.</string>
+    <string name="website_page">pl/</string>
 </resources>

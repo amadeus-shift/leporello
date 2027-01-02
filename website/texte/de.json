@@ -84,5 +84,9 @@
   "netz_tipp": "Tippe auf ein Gerät und schalte es aus.",
   "start_text2": "In voller Qualität und ohne Konto.",
   "szene_aus": "Dieses Gerät ist aus. Die anderen machen weiter.",
-  "cloud_hack": "Eine Cloud kann gehackt werden. Dann sind alle Bilder auf einmal in fremden Händen."
+  "cloud_hack": "Eine Cloud kann gehackt werden. Dann sind alle Bilder auf einmal in fremden Händen.",
+  "spende_titel": "Leporello unterstützen",
+  "spende_text": "Leporello ist gratis, ohne Werbung und ohne Verkauf von Daten. Eine kleine Spende hilft, dass es weitergeht.",
+  "kopieren": "Kopieren",
+  "kopiert": "Kopiert"
 }

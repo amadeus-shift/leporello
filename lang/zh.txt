@@ -139,6 +139,7 @@ used_free	已用%1$s · 可用%2$s
 bin	回收站
 notices	通知
 in_android	在 Android 中设置
+website	网站
 about	关于 Leporello
 version	版本 %1$s · 许可
 leave_yes	退出

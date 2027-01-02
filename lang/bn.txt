@@ -140,6 +140,7 @@ used_free	%1$s ব্যবহৃত · %2$s খালি
 bin	ট্র্যাশ
 notices	বিজ্ঞপ্তি
 in_android	Android-এ সেট করুন
+website	ওয়েবসাইট
 about	Leporello সম্পর্কে
 version	ভার্সন %1$s · লাইসেন্স
 leave_yes	ছেড়ে দিন

@@ -142,6 +142,7 @@ used_free	Užimta %1$s · laisva %2$s
 bin	Šiukšlinė
 notices	Pranešimai
 in_android	Nustatoma Android sistemoje
+website	Svetainė
 about	Apie Leporello
 version	Versija %1$s · Licencijos
 leave_yes	Išeiti

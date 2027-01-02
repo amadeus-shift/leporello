@@ -148,6 +148,7 @@
     <string name="bin">ટ્રૅશ</string>
     <string name="notices">નોટિફિકેશન</string>
     <string name="in_android">Androidમાં સેટ કરો</string>
+    <string name="website">વેબસાઇટ</string>
     <string name="about">Leporello વિશે</string>
     <string name="version">વર્ઝન %1$s · લાઇસન્સ</string>
     <string name="leave_yes">છોડો</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” ઉમેરવું છે?</string>
     <string name="own_in_why">તે તમારું બનશે અને બધું જોઈ શકશે. તમે પોતે હમણાં ડિવાઇસ ઉમેરતા હો તો જ કન્ફર્મ કરો.</string>
     <string name="almost_own">તમારા બીજા ડિવાઇસ પર આને કન્ફર્મ કરો. તમે ઍપ બંધ કરી શકો છો.</string>
+    <string name="website_page">gu/</string>
 </resources>

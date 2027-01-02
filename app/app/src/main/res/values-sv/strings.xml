@@ -148,6 +148,7 @@
     <string name="bin">Papperskorgen</string>
     <string name="notices">Aviseringar</string>
     <string name="in_android">Ställs in i Android</string>
+    <string name="website">Webbplats</string>
     <string name="about">Om Leporello</string>
     <string name="version">Version %1$s · Licenser</string>
     <string name="leave_yes">Lämna</string>
@@ -386,4 +387,5 @@
     <string name="own_in">Lägga till ”%1$s”?</string>
     <string name="own_in_why">Den kommer att tillhöra dig och se allt. Bekräfta bara om du själv lägger till en enhet just nu.</string>
     <string name="almost_own">Bekräfta den här enheten på din andra. Du kan stänga appen.</string>
+    <string name="website_page">sv/</string>
 </resources>

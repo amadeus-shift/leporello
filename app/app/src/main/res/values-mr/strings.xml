@@ -148,6 +148,7 @@
     <string name="bin">ट्रॅश</string>
     <string name="notices">सूचना</string>
     <string name="in_android">Android मध्ये सेट करा</string>
+    <string name="website">वेबसाइट</string>
     <string name="about">Leporello विषयी</string>
     <string name="version">आवृत्ती %1$s · परवाने</string>
     <string name="leave_yes">सोडा</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” जोडायचे?</string>
     <string name="own_in_why">ते तुमचे होईल आणि त्याला सगळे दिसेल. तुम्ही स्वतः आत्ता डिव्हाइस जोडत असाल तरच खात्री करा.</string>
     <string name="almost_own">तुमच्या दुसऱ्या डिव्हाइसवर याची खात्री करा. तुम्ही अ‍ॅप बंद करू शकता.</string>
+    <string name="website_page">mr/</string>
 </resources>

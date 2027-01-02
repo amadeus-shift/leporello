@@ -140,6 +140,7 @@ used_free	%1$s ਵਰਤੀ · %2$s ਖਾਲੀ
 bin	ਰੱਦੀ
 notices	ਸੂਚਨਾਵਾਂ
 in_android	Android ਵਿੱਚ ਸੈੱਟ ਕਰੋ
+website	ਵੈੱਬਸਾਈਟ
 about	Leporello ਬਾਰੇ
 version	ਵਰਜਨ %1$s · ਲਾਇਸੰਸ
 leave_yes	ਛੱਡੋ

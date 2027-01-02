@@ -148,6 +148,7 @@
     <string name="bin">Себет</string>
     <string name="notices">Билдирмелер</string>
     <string name="in_android">Android\'де тууралоо</string>
+    <string name="website">Веб-сайт</string>
     <string name="about">Leporello жөнүндө</string>
     <string name="version">%1$s версиясы · Лицензиялар</string>
     <string name="leave_yes">Чыгуу</string>
@@ -386,4 +387,5 @@
     <string name="own_in">«%1$s» кошулсунбу?</string>
     <string name="own_in_why">Ал сизге таандык болуп, баарын көрөт. Дал азыр түзмөктү өзүңүз кошуп жатсаңыз гана ырастаңыз.</string>
     <string name="almost_own">Бул түзмөктү башка түзмөгүңүздө ырастаңыз. Колдонмону жапсаңыз болот.</string>
+    <string name="website_page">ky/</string>
 </resources>

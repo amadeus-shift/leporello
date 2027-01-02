@@ -140,6 +140,7 @@ used_free	%1$s gebruik · %2$s vry
 bin	Asblik
 notices	Kennisgewings
 in_android	Stel in Android
+website	Webwerf
 about	Oor Leporello
 version	Weergawe %1$s · Lisensies
 leave_yes	Verlaat

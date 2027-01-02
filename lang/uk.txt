@@ -142,6 +142,7 @@ used_free	Зайнято %1$s · вільно %2$s
 bin	Кошик
 notices	Сповіщення
 in_android	Налаштовується в Android
+website	Вебсайт
 about	Про Leporello
 version	Версія %1$s · Ліцензії
 leave_yes	Вийти

@@ -148,6 +148,7 @@
     <string name="bin">Çopdank</string>
     <string name="notices">Agahdarî</string>
     <string name="in_android">Di Android de saz bike</string>
+    <string name="website">Malper</string>
     <string name="about">Derbarê Leporello de</string>
     <string name="version">Guherto %1$s · Lîsans</string>
     <string name="leave_yes">Derkeve</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” were zêdekirin?</string>
     <string name="own_in_why">Dê ya te be û her tiştî bibîne. Tenê heke tu niha bixwe cîhazekê lê zêde dikî piştrast bike.</string>
     <string name="almost_own">Vê cîhazê li ser ya xwe ya din piştrast bike. Tu dikarî sepanê bigirî.</string>
+    <string name="website_page">ku/</string>
 </resources>

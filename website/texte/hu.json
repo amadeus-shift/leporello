@@ -84,5 +84,9 @@
   "netz_tipp": "Koppints egy eszközre a kikapcsoláshoz.",
   "start_text2": "Teljes minőségben, fiók nélkül.",
   "szene_aus": "Ez az eszköz ki van kapcsolva. A többi folytatja.",
-  "cloud_hack": "A felhőt fel lehet törni. Akkor minden kép egyszerre idegen kezekbe kerül."
+  "cloud_hack": "A felhőt fel lehet törni. Akkor minden kép egyszerre idegen kezekbe kerül.",
+  "spende_titel": "Támogasd a Leporellót",
+  "spende_text": "A Leporello ingyenes, reklámmentes, és nem ad el adatokat. Egy kis adomány segít, hogy folytatódhasson.",
+  "kopieren": "Másolás",
+  "kopiert": "Másolva"
 }

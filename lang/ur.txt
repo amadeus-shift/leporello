@@ -140,6 +140,7 @@ used_free	%1$s استعمال شدہ · %2$s خالی
 bin	ردی کی ٹوکری
 notices	اطلاعات
 in_android	Android میں سیٹ کریں
+website	ویب سائٹ
 about	Leporello کے بارے میں
 version	ورژن %1$s · لائسنس
 leave_yes	چھوڑیں

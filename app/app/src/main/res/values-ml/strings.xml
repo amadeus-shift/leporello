@@ -148,6 +148,7 @@
     <string name="bin">ട്രാഷ്</string>
     <string name="notices">അറിയിപ്പുകൾ</string>
     <string name="in_android">Android-ൽ സജ്ജമാക്കുക</string>
+    <string name="website">വെബ്‌സൈറ്റ്</string>
     <string name="about">Leporello-യെ കുറിച്ച്</string>
     <string name="version">പതിപ്പ് %1$s · ലൈസൻസുകൾ</string>
     <string name="leave_yes">പുറത്തുപോകുക</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” ചേർക്കണോ?</string>
     <string name="own_in_why">അത് നിങ്ങളുടേതാകും, എല്ലാം കാണും. നിങ്ങൾ തന്നെ ഇപ്പോൾ ഒരു ഉപകരണം ചേർക്കുകയാണെങ്കിൽ മാത്രം സ്ഥിരീകരിക്കൂ.</string>
     <string name="almost_own">ഇത് നിങ്ങളുടെ മറ്റേ ഉപകരണത്തിൽ സ്ഥിരീകരിക്കൂ. ആപ്പ് അടയ്ക്കാം.</string>
+    <string name="website_page">ml/</string>
 </resources>

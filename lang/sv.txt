@@ -140,6 +140,7 @@ used_free	%1$s används · %2$s ledigt
 bin	Papperskorgen
 notices	Aviseringar
 in_android	Ställs in i Android
+website	Webbplats
 about	Om Leporello
 version	Version %1$s · Licenser
 leave_yes	Lämna

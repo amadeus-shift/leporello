@@ -148,6 +148,8 @@
     <string name="bin">Corbeille</string>
     <string name="notices">Notifications</string>
     <string name="in_android">Régler dans Android</string>
+    <string name="website">Site web</string>
+    <string name="website_page">fr/</string>
     <string name="about">À propos de Leporello</string>
     <string name="version">Version %1$s · Licences</string>
     <string name="leave_yes">Quitter</string>

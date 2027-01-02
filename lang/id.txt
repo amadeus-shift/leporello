@@ -139,6 +139,7 @@ used_free	%1$s terpakai · %2$s kosong
 bin	Sampah
 notices	Notifikasi
 in_android	Atur di Android
+website	Situs web
 about	Tentang Leporello
 version	Versi %1$s · Lisensi
 leave_yes	Keluar

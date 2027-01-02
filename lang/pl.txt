@@ -142,6 +142,7 @@ used_free	%1$s zajęte · %2$s wolne
 bin	Kosz
 notices	Powiadomienia
 in_android	Ustaw w Androidzie
+website	Strona internetowa
 about	O Leporello
 version	Wersja %1$s · Licencje
 leave_yes	Opuść

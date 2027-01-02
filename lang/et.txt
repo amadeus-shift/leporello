@@ -140,6 +140,7 @@ used_free	%1$s kasutusel · %2$s vaba
 bin	Prügikast
 notices	Märguanded
 in_android	Määratakse Androidis
+website	Veebisait
 about	Teave Leporello kohta
 version	Versioon %1$s · Litsentsid
 leave_yes	Lahku

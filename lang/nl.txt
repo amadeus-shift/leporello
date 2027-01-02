@@ -140,6 +140,7 @@ used_free	%1$s gebruikt · %2$s vrij
 bin	Prullenbak
 notices	Meldingen
 in_android	Instellen in Android
+website	Website
 about	Over Leporello
 version	Versie %1$s · Licenties
 leave_yes	Verlaten

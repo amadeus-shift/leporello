@@ -140,6 +140,7 @@ used_free	%1$s பயன்பாட்டில் · %2$s காலி
 bin	குப்பைத்தொட்டி
 notices	அறிவிப்புகள்
 in_android	Android-இல் அமைக்கவும்
+website	இணையதளம்
 about	Leporello பற்றி
 version	பதிப்பு %1$s · உரிமங்கள்
 leave_yes	வெளியேறு

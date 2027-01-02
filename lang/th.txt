@@ -139,6 +139,7 @@ used_free	ใช้ %1$s · ว่าง %2$s
 bin	ถังขยะ
 notices	การแจ้งเตือน
 in_android	ตั้งค่าใน Android
+website	เว็บไซต์
 about	เกี่ยวกับ Leporello
 version	เวอร์ชัน %1$s · ใบอนุญาต
 leave_yes	ออก

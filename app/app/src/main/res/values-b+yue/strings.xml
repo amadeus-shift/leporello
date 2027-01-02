@@ -147,6 +147,7 @@
     <string name="bin">垃圾桶</string>
     <string name="notices">通知</string>
     <string name="in_android">喺 Android 設定</string>
+    <string name="website">網站</string>
     <string name="about">關於 Leporello</string>
     <string name="version">版本 %1$s · 授權條款</string>
     <string name="leave_yes">退出</string>
@@ -364,4 +365,5 @@
     <string name="own_in">加入「%1$s」？</string>
     <string name="own_in_why">佢會屬於你，睇到所有嘢。如果而家係你自己加緊裝置，先至好確認。</string>
     <string name="almost_own">喺你另一部裝置度確認呢部。你可以閂咗個 App。</string>
+    <string name="website_page">yue/</string>
 </resources>

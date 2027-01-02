@@ -141,6 +141,7 @@ used_free	Заузето %1$s · слободно %2$s
 bin	Отпад
 notices	Обавештења
 in_android	Подеси у Android-у
+website	Веб-сајт
 about	О апликацији Leporello
 version	Верзија %1$s · Лиценце
 leave_yes	Напусти

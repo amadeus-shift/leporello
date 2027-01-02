@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="{{wurzel}}stil.css">
 <script src="{{wurzel}}thema.js"></script>
 <script src="{{wurzel}}blaettern.js" defer></script>
+<script src="{{wurzel}}kopieren.js" defer></script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">{{zum_inhalt}}</a>
@@ -180,12 +181,23 @@
       <details><summary>{{f7}}</summary><p>{{f7_text}}</p></details>
     </div>
   </section>
+
+  <section class="spenden" id="spenden">
+    <div class="mitte">
+      <h2 class="titel">{{spende_titel}}</h2>
+      <p class="leise">{{spende_text}}</p>
+      <ul role="list">
+        <li><a href="https://buymeacoffee.com/alphamiro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h12v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM17 10h1.500a2.500 2.500 0 0 1 0 5H17M9 3v2.500M13 3v2.500"/></svg><span><b>Buy Me a Coffee</b><span class="leise" dir="ltr">buymeacoffee.com/alphamiro</span></span></a></li>
+        <li><a href="lightning:m.g@cake.cash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13.500h6L10 21l9-11h-6.500z"/></svg><span><b>Lightning</b><span class="leise" dir="ltr">m.g@cake.cash</span></span></a><button type="button" class="kopieren" data-text="m.g@cake.cash" data-fertig="{{kopiert}}" hidden><span aria-live="polite">{{kopieren}}</span></button></li>
+      </ul>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="mitte leise">
     <p>{{fuss_seite}} {{fuss_volla}}</p>
-    <p class="links"><a href="https://github.com/amadeus-shift/leporello/issues">{{fuss_ideen}}</a> <a href="https://github.com/amadeus-shift/leporello/blob/main/LICENSE">{{fuss_lizenz}}</a></p>
+    <p class="links"><a href="#spenden">{{spende_titel}}</a> <a href="https://github.com/amadeus-shift/leporello/issues">{{fuss_ideen}}</a> <a href="https://github.com/amadeus-shift/leporello/blob/main/LICENSE">{{fuss_lizenz}}</a></p>
   </div>
 </footer>
 </body>

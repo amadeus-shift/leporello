@@ -140,6 +140,7 @@ used_free	%1$s ulanylýar · %2$s boş
 bin	Sebet
 notices	Bildirişler
 in_android	Android-de sazlanýar
+website	Web sahypa
 about	Leporello barada
 version	Wersiýa %1$s · Ygtyýarnamalar
 leave_yes	Çyk

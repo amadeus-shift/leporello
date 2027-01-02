@@ -152,6 +152,7 @@
     <string name="bin">المهملات</string>
     <string name="notices">الإشعارات</string>
     <string name="in_android">تُضبط في Android</string>
+    <string name="website">الموقع الإلكتروني</string>
     <string name="about">حول Leporello</string>
     <string name="version">الإصدار %1$s · التراخيص</string>
     <string name="leave_yes">مغادرة</string>
@@ -474,4 +475,5 @@
     <string name="own_in">إضافة «%1$s»؟</string>
     <string name="own_in_why">سيكون ملكك ويرى كل شيء. لا تؤكّد إلا إذا كنت تضيف جهازًا بنفسك الآن.</string>
     <string name="almost_own">أكّد هذا الجهاز من جهازك الآخر. يمكنك إغلاق التطبيق.</string>
+    <string name="website_page">ar/</string>
 </resources>

@@ -140,6 +140,7 @@ used_free	%1$s käytössä · %2$s vapaana
 bin	Roskakori
 notices	Ilmoitukset
 in_android	Asetetaan Androidissa
+website	Verkkosivusto
 about	Tietoja Leporellosta
 version	Versio %1$s · Lisenssit
 leave_yes	Poistu

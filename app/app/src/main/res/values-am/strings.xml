@@ -148,6 +148,7 @@
     <string name="bin">መጣያ</string>
     <string name="notices">ማሳወቂያዎች</string>
     <string name="in_android">በAndroid ውስጥ ያዘጋጁ</string>
+    <string name="website">ድር ጣቢያ</string>
     <string name="about">ስለ Leporello</string>
     <string name="version">ሥሪት %1$s · ፈቃዶች</string>
     <string name="leave_yes">ውጣ</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” ይጨመር?</string>
     <string name="own_in_why">የእርስዎ ይሆናል፣ ሁሉንም ያያል። አሁን እርስዎ ራስዎ መሣሪያ እየጨመሩ ከሆነ ብቻ ያረጋግጡ።</string>
     <string name="almost_own">ይህን መሣሪያ በሌላኛው ላይ ያረጋግጡ። መተግበሪያውን መዝጋት ይችላሉ።</string>
+    <string name="website_page">am/</string>
 </resources>

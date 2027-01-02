@@ -140,6 +140,7 @@ used_free	%1$s ашигласан · %2$s сул
 bin	Хогийн сав
 notices	Мэдэгдэл
 in_android	Android-д тохируулна
+website	Вэбсайт
 about	Leporello-гийн тухай
 version	Хувилбар %1$s · Лиценз
 leave_yes	Гарах

@@ -140,6 +140,7 @@ used_free	%1$s band · %2$s boʻsh
 bin	Savatcha
 notices	Bildirishnomalar
 in_android	Android’da sozlash
+website	Veb-sayt
 about	Leporello haqida
 version	%1$s versiyasi · Litsenziyalar
 leave_yes	Chiqish

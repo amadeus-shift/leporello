@@ -140,6 +140,7 @@ used_free	%1$s банд · %2$s холӣ
 bin	Сабад
 notices	Огоҳиномаҳо
 in_android	Дар Android танзим кунед
+website	Сомона
 about	Дар бораи Leporello
 version	Версияи %1$s · Иҷозатномаҳо
 leave_yes	Баромадан

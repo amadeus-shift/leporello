@@ -84,5 +84,9 @@
   "netz_tipp": "Tapni napravo, da jo izklopiš.",
   "start_text2": "V polni kakovosti in brez računa.",
   "szene_aus": "Ta naprava je izklopljena. Druge delajo naprej.",
-  "cloud_hack": "V oblak je mogoče vdreti. Potem so vse slike naenkrat v tujih rokah."
+  "cloud_hack": "V oblak je mogoče vdreti. Potem so vse slike naenkrat v tujih rokah.",
+  "spende_titel": "Podpri Leporello",
+  "spende_text": "Leporello je brezplačen, brez oglasov in brez prodaje podatkov. Majhen prispevek mu pomaga naprej.",
+  "kopieren": "Kopiraj",
+  "kopiert": "Kopirano"
 }

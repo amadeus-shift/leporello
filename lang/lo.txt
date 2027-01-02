@@ -139,6 +139,7 @@ used_free	ໃຊ້ໄປ %1$s · ຫວ່າງ %2$s
 bin	ຖັງຂີ້ເຫຍື້ອ
 notices	ການແຈ້ງເຕືອນ
 in_android	ຕັ້ງໃນ Android
+website	ເວັບໄຊ
 about	ກ່ຽວກັບ Leporello
 version	ເວີຊັນ %1$s · ໃບອະນຸຍາດ
 leave_yes	ອອກ

@@ -140,6 +140,7 @@ used_free	%1$s foglalt · %2$s szabad
 bin	Kuka
 notices	Értesítések
 in_android	Beállítás az Androidban
+website	Weboldal
 about	A Leporello névjegye
 version	%1$s verzió · Licencek
 leave_yes	Kilépés

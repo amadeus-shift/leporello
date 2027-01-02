@@ -148,6 +148,7 @@
     <string name="bin">Кәрҗин</string>
     <string name="notices">Белдерүләр</string>
     <string name="in_android">Android\'та көйләнә</string>
+    <string name="website">Сайт</string>
     <string name="about">Leporello турында</string>
     <string name="version">Юрама %1$s · Лицензияләр</string>
     <string name="leave_yes">Чыгу</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” өстәлсенме?</string>
     <string name="own_in_why">Ул синеке булачак һәм барысын да күрәчәк. Хәзер үзең җайланма өстәсәң генә расла.</string>
     <string name="almost_own">Бу җайланманы икенчесендә расла. Кушымтаны яба аласың.</string>
+    <string name="website_page">tt/</string>
 </resources>

@@ -140,6 +140,7 @@ used_free	%1$s brugt · %2$s ledig
 bin	Papirkurv
 notices	Notifikationer
 in_android	Indstilles i Android
+website	Websted
 about	Om Leporello
 version	Version %1$s · Licenser
 leave_yes	Forlad

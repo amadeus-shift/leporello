@@ -149,6 +149,7 @@
     <string name="bin">Отпад</string>
     <string name="notices">Обавештења</string>
     <string name="in_android">Подеси у Android-у</string>
+    <string name="website">Веб-сајт</string>
     <string name="about">О апликацији Leporello</string>
     <string name="version">Верзија %1$s · Лиценце</string>
     <string name="leave_yes">Напусти</string>
@@ -408,4 +409,5 @@
     <string name="own_in">Додати „%1$s“?</string>
     <string name="own_in_why">Припадаће теби и видеће све. Потврди само ако управо ти додајеш уређај.</string>
     <string name="almost_own">Потврди овај уређај на свом другом. Можеш да затвориш апликацију.</string>
+    <string name="website_page">sr/</string>
 </resources>

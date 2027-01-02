@@ -140,6 +140,7 @@ used_free	%1$s gamit · %2$s bakante
 bin	Basurahan
 notices	Mga notification
 in_android	I-set sa Android
+website	Website
 about	Tungkol sa Leporello
 version	Bersyon %1$s · Mga lisensya
 leave_yes	Umalis

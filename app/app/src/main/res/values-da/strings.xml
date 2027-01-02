@@ -148,6 +148,7 @@
     <string name="bin">Papirkurv</string>
     <string name="notices">Notifikationer</string>
     <string name="in_android">Indstilles i Android</string>
+    <string name="website">Websted</string>
     <string name="about">Om Leporello</string>
     <string name="version">Version %1$s · Licenser</string>
     <string name="leave_yes">Forlad</string>
@@ -386,4 +387,5 @@
     <string name="own_in">Tilføj “%1$s”?</string>
     <string name="own_in_why">Den kommer til at tilhøre dig og se alt. Bekræft kun, hvis du selv er ved at tilføje en enhed.</string>
     <string name="almost_own">Bekræft denne enhed på din anden. Du kan lukke appen.</string>
+    <string name="website_page">da/</string>
 </resources>

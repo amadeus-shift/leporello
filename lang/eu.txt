@@ -140,6 +140,7 @@ used_free	%1$s erabilita · %2$s libre
 bin	Zakarrontzia
 notices	Jakinarazpenak
 in_android	Ezarri Android-en
+website	Webgunea
 about	Leporellori buruz
 version	%1$s bertsioa · Lizentziak
 leave_yes	Irten

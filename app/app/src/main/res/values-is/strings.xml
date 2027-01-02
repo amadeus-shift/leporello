@@ -148,6 +148,7 @@
     <string name="bin">Rusl</string>
     <string name="notices">Tilkynningar</string>
     <string name="in_android">Stillt í Android</string>
+    <string name="website">Vefsíða</string>
     <string name="about">Um Leporello</string>
     <string name="version">Útgáfa %1$s · Leyfi</string>
     <string name="leave_yes">Hætta</string>
@@ -386,4 +387,5 @@
     <string name="own_in">Bæta „%1$s“ við?</string>
     <string name="own_in_why">Það mun tilheyra þér og sjá allt. Staðfestu aðeins ef þú ert að bæta við tæki núna.</string>
     <string name="almost_own">Staðfestu þetta tæki í hinu tækinu þínu. Þú getur lokað appinu.</string>
+    <string name="website_page">is/</string>
 </resources>

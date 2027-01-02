@@ -140,6 +140,7 @@ used_free	%1$s භාවිතයි · %2$s නිදහස්
 bin	කුණු කූඩය
 notices	දැනුම්දීම්
 in_android	Android තුළ සකසන්න
+website	වෙබ් අඩවිය
 about	Leporello ගැන
 version	අනුවාදය %1$s · බලපත්‍ර
 leave_yes	හැර යන්න

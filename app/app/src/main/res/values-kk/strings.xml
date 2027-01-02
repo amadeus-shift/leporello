@@ -148,6 +148,7 @@
     <string name="bin">Себет</string>
     <string name="notices">Хабарландырулар</string>
     <string name="in_android">Android жүйесінде орнату</string>
+    <string name="website">Веб-сайт</string>
     <string name="about">Leporello туралы</string>
     <string name="version">%1$s нұсқасы · Лицензиялар</string>
     <string name="leave_yes">Шығу</string>
@@ -386,4 +387,5 @@
     <string name="own_in">«%1$s» қосылсын ба?</string>
     <string name="own_in_why">Ол сізге тиесілі болады және бәрін көреді. Тек дәл қазір құрылғыны өзіңіз қосып жатсаңыз ғана растаңыз.</string>
     <string name="almost_own">Бұл құрылғыны басқа құрылғыңызда растаңыз. Қолданбаны жаба аласыз.</string>
+    <string name="website_page">kk/</string>
 </resources>

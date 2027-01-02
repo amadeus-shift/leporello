@@ -140,6 +140,7 @@ used_free	%1$s დაკავებულია · %2$s თავისუფ�
 bin	ურნა
 notices	შეტყობინებები
 in_android	Android-ში დაყენება
+website	ვებსაიტი
 about	Leporello-ს შესახებ
 version	ვერსია %1$s · ლიცენზიები
 leave_yes	გასვლა

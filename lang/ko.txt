@@ -139,6 +139,7 @@ used_free	%1$s 사용 중 · %2$s 남음
 bin	휴지통
 notices	알림
 in_android	Android에서 설정
+website	웹사이트
 about	Leporello 정보
 version	버전 %1$s · 라이선스
 leave_yes	나가기

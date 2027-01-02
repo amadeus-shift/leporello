@@ -84,5 +84,9 @@
   "netz_tipp": "Klepni na zařízení a vypni ho.",
   "start_text2": "V plné kvalitě a bez účtu.",
   "szene_aus": "Toto zařízení je vypnuté. Ostatní pokračují.",
-  "cloud_hack": "Cloud lze napadnout. Pak jsou všechny obrázky naráz v cizích rukou."
+  "cloud_hack": "Cloud lze napadnout. Pak jsou všechny obrázky naráz v cizích rukou.",
+  "spende_titel": "Podpořit Leporello",
+  "spende_text": "Leporello je zdarma, bez reklam a bez prodávání dat. Malý dar mu pomůže fungovat dál.",
+  "kopieren": "Kopírovat",
+  "kopiert": "Zkopírováno"
 }

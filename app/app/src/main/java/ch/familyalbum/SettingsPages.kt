@@ -2,6 +2,7 @@ package ch.familyalbum
 
 import android.content.ClipData
 import android.content.ClipboardManager
+import android.content.Context
 import android.content.Intent
 import android.os.StatFs
 import android.provider.Settings
@@ -64,7 +65,7 @@ fun SettingsPage(family: Family, albums: List<Album>, node: Node, open: (Screen)
     Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
         val updates = remember { Update.own(context) }
         var automatic by remember { mutableStateOf(Update.automatic(context)) }
-        val count = 8 + (if (node.throughVolla) 0 else 1) + (if (bin.isEmpty() && pictures == 0) 0 else 1) + if (updates) 1 else 0
+        val count = 9 + (if (node.throughVolla) 0 else 1) + (if (bin.isEmpty() && pictures == 0) 0 else 1) + if (updates) 1 else 0
         var i = 0
         Choice(family.self.name, stringResource(R.string.name_face), group(i++, count), start = { Face(family.self.id, family.self.name, 48.dp) }) { renaming = true }
         Choice(stringResource(R.string.your_devices), pluralStringResource(R.plurals.devices, family.devices.size, family.devices.size), group(i++, count)) { open(Screen.Devices) }
@@ -109,6 +110,8 @@ fun SettingsPage(family: Family, albums: List<Album>, node: Node, open: (Screen)
         if (updates) Choice(stringResource(R.string.auto_update), stringResource(R.string.auto_update_what), group(i++, count), end = { Switch(automatic, null) }) { update() }
         val version = remember { context.packageManager.getPackageInfo(context.packageName, 0).versionName }
         Choice(stringResource(R.string.support), stringResource(R.string.support_what), group(i++, count), end = { Icon(Icons.heart, null, tint = MaterialTheme.colorScheme.primary) }) { open(Screen.Support) }
+        val website = "amadeus-shift.github.io/leporello/" + stringResource(R.string.website_page)
+        Choice(stringResource(R.string.website), null, group(i++, count), start = { Icon(Icons.globe, null) }, end = { Icon(Icons.onward, null) }) { context.browse(website) }
         Choice(stringResource(R.string.about), stringResource(R.string.version, version!!), group(i, count)) { open(Screen.About) }
     }
     if (renaming) Myself(family, node) { renaming = false }
@@ -241,6 +244,11 @@ fun AboutPage(back: () -> Unit) = Page(stringResource(R.string.app_name), back) 
 private const val COFFEE = "buymeacoffee.com/alphamiro"
 private const val LIGHTNING = "m.g@cake.cash"
 
+/** False if nothing on this phone can open it. */
+private fun Context.show(address: String) = runCatching { startActivity(Intent(Intent.ACTION_VIEW, address.toUri())) }.isSuccess
+
+private fun Context.browse(page: String) { show("https://$page") }
+
 /** Both open where one can pay: the page in the browser, the address in a Lightning wallet. Without one it is copied. */
 @Composable
 fun SupportPage(back: () -> Unit) = Page(stringResource(R.string.support), back) {
@@ -254,13 +262,12 @@ fun SupportPage(back: () -> Unit) = Page(stringResource(R.string.support), back)
         context.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText("Lightning", LIGHTNING))
         copied = true
     }
-    fun open(address: String) = runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, address.toUri())) }.isSuccess
     Text(stringResource(R.string.support_why), Modifier.padding(8.dp, 0.dp, 8.dp, 20.dp), style = MaterialTheme.typography.bodyLarge)
     Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
-        Choice("Buy Me a Coffee", COFFEE, group(0, 2), start = { Sign(Icons.coffee) }) { open("https://$COFFEE") }
+        Choice("Buy Me a Coffee", COFFEE, group(0, 2), start = { Sign(Icons.coffee) }) { context.browse(COFFEE) }
         Choice("Lightning", if (copied) stringResource(R.string.copied) else LIGHTNING, group(1, 2), start = { Sign(Icons.bolt) }, end = {
             IconButton(::copy) { Icon(if (copied) Icons.check else Icons.copy, stringResource(R.string.copy)) }
-        }) { if (!open("lightning:$LIGHTNING")) copy() }
+        }) { if (!context.show("lightning:$LIGHTNING")) copy() }
     }
 }
 

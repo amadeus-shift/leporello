@@ -140,6 +140,7 @@ used_free	%1$s ব্যৱহৃত · %2$s খালী
 bin	ট্ৰেশ্ব
 notices	জাননী
 in_android	Androidত ছেট কৰক
+website	ৱেবছাইট
 about	Leporelloৰ বিষয়ে
 version	সংস্কৰণ %1$s · অনুজ্ঞাপত্ৰ
 leave_yes	এৰক

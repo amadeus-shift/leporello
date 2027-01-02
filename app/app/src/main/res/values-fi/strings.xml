@@ -148,6 +148,7 @@
     <string name="bin">Roskakori</string>
     <string name="notices">Ilmoitukset</string>
     <string name="in_android">Asetetaan Androidissa</string>
+    <string name="website">Verkkosivusto</string>
     <string name="about">Tietoja Leporellosta</string>
     <string name="version">Versio %1$s · Lisenssit</string>
     <string name="leave_yes">Poistu</string>
@@ -386,4 +387,5 @@
     <string name="own_in">Lisätäänkö ”%1$s”?</string>
     <string name="own_in_why">Se kuuluu sinulle ja näkee kaiken. Vahvista vain, jos olet itse juuri lisäämässä laitetta.</string>
     <string name="almost_own">Vahvista tämä laite toisella laitteellasi. Voit sulkea sovelluksen.</string>
+    <string name="website_page">fi/</string>
 </resources>

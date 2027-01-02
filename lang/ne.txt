@@ -140,6 +140,7 @@ used_free	%1$s प्रयोग भयो · %2$s खाली
 bin	रद्दीटोकरी
 notices	सूचनाहरू
 in_android	Android मा सेट गर्नुहोस्
+website	वेबसाइट
 about	Leporello बारे
 version	संस्करण %1$s · इजाजतपत्र
 leave_yes	छोड्नुहोस्

@@ -149,6 +149,7 @@
     <string name="bin">Coș de gunoi</string>
     <string name="notices">Notificări</string>
     <string name="in_android">Se setează în Android</string>
+    <string name="website">Site web</string>
     <string name="about">Despre Leporello</string>
     <string name="version">Versiunea %1$s · Licențe</string>
     <string name="leave_yes">Ieși</string>
@@ -408,4 +409,5 @@
     <string name="own_in">Adaugi „%1$s”?</string>
     <string name="own_in_why">Va fi al tău și va vedea tot. Confirmă doar dacă tu adaugi un dispozitiv chiar acum.</string>
     <string name="almost_own">Confirmă acest dispozitiv pe celălalt. Poți închide aplicația.</string>
+    <string name="website_page">ro/</string>
 </resources>

@@ -140,6 +140,7 @@ used_free	%1$s वापरले · %2$s मोकळे
 bin	ट्रॅश
 notices	सूचना
 in_android	Android मध्ये सेट करा
+website	वेबसाइट
 about	Leporello विषयी
 version	आवृत्ती %1$s · परवाने
 leave_yes	सोडा

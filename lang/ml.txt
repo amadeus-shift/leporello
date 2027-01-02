@@ -140,6 +140,7 @@ used_free	%1$s ഉപയോഗിച്ചു · %2$s ബാക്കി
 bin	ട്രാഷ്
 notices	അറിയിപ്പുകൾ
 in_android	Android-ൽ സജ്ജമാക്കുക
+website	വെബ്‌സൈറ്റ്
 about	Leporello-യെ കുറിച്ച്
 version	പതിപ്പ് %1$s · ലൈസൻസുകൾ
 leave_yes	പുറത്തുപോകുക

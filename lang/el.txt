@@ -140,6 +140,7 @@ used_free	%1$s σε χρήση · %2$s ελεύθερα
 bin	Κάδος
 notices	Ειδοποιήσεις
 in_android	Ορίζεται στο Android
+website	Ιστότοπος
 about	Σχετικά με το Leporello
 version	Έκδοση %1$s · Άδειες
 leave_yes	Αποχώρηση

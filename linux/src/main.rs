@@ -84,7 +84,7 @@ fn about(app: &adw::Application) {
         .application_icon(ID)
         .version(env!("CARGO_PKG_VERSION"))
         .comments(tr("Eure Fotos, nur auf euren Geräten.", "Your photos, only on your devices."))
-        .website("https://github.com/amadeus-shift/leporello")
+        .website("https://amadeus-shift.github.io/leporello/")
         .issue_url("https://github.com/amadeus-shift/leporello/issues")
         .developer_name("amadeus-shift")
         .license_type(gtk::License::Gpl30Only)

@@ -139,6 +139,7 @@ used_free	%1$s သုံးထား · %2$s လွတ်
 bin	အမှိုက်ပုံး
 notices	အသိပေးချက်များ
 in_android	Android တွင် သတ်မှတ်ပါ
+website	ဝဘ်ဆိုက်
 about	Leporello အကြောင်း
 version	ဗားရှင်း %1$s · လိုင်စင်များ
 leave_yes	ထွက်ရန်

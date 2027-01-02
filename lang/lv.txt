@@ -141,6 +141,7 @@ used_free	Aizņemts %1$s · brīvs %2$s
 bin	Atkritne
 notices	Paziņojumi
 in_android	Iestatāms Android sistēmā
+website	Vietne
 about	Par Leporello
 version	Versija %1$s · Licences
 leave_yes	Pamest

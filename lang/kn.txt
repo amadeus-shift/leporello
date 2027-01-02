@@ -140,6 +140,7 @@ used_free	%1$s ಬಳಕೆ · %2$s ಖಾಲಿ
 bin	ಕಸದ ಬುಟ್ಟಿ
 notices	ಅಧಿಸೂಚನೆಗಳು
 in_android	Android ನಲ್ಲಿ ಹೊಂದಿಸಿ
+website	ವೆಬ್‌ಸೈಟ್
 about	Leporello ಕುರಿತು
 version	ಆವೃತ್ತಿ %1$s · ಪರವಾನಗಿಗಳು
 leave_yes	ತೊರೆಯಿರಿ

@@ -149,6 +149,7 @@
     <string name="bin">אשפה</string>
     <string name="notices">התראות</string>
     <string name="in_android">מגדירים ב־Android</string>
+    <string name="website">אתר</string>
     <string name="about">על Leporello</string>
     <string name="version">גרסה %1$s · רישיונות</string>
     <string name="leave_yes">עזיבה</string>
@@ -408,4 +409,5 @@
     <string name="own_in">להוסיף את ”%1$s”?</string>
     <string name="own_in_why">הוא יהיה שלך ויראה הכול. יש לאשר רק אם את הוספת המכשיר עושים עכשיו בעצמך.</string>
     <string name="almost_own">יש לאשר את המכשיר הזה במכשיר השני שלך. אפשר לסגור את האפליקציה.</string>
+    <string name="website_page">he/</string>
 </resources>

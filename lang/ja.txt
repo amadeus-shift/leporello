@@ -139,6 +139,7 @@ used_free	%1$s使用中 · 空き%2$s
 bin	ゴミ箱
 notices	通知
 in_android	Androidで設定
+website	ウェブサイト
 about	Leporelloについて
 version	バージョン %1$s · ライセンス
 leave_yes	退出

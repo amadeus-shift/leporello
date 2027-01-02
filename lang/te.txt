@@ -140,6 +140,7 @@ used_free	%1$s వాడారు · %2$s ఖాళీ
 bin	చెత్తబుట్ట
 notices	నోటిఫికేషన్‌లు
 in_android	Androidలో సెట్ చేయండి
+website	వెబ్‌సైట్
 about	Leporello గురించి
 version	వెర్షన్ %1$s · లైసెన్స్‌లు
 leave_yes	వెళ్లిపో

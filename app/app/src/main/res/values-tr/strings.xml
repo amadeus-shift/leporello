@@ -148,6 +148,7 @@
     <string name="bin">Çöp kutusu</string>
     <string name="notices">Bildirimler</string>
     <string name="in_android">Android’den ayarlanır</string>
+    <string name="website">Web sitesi</string>
     <string name="about">Leporello hakkında</string>
     <string name="version">Sürüm %1$s · Lisanslar</string>
     <string name="leave_yes">Ayrıl</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” eklensin mi?</string>
     <string name="own_in_why">Sizin olacak ve her şeyi görecek. Yalnızca şu anda kendiniz bir cihaz ekliyorsanız onaylayın.</string>
     <string name="almost_own">Bu cihazı diğer cihazınızdan onaylayın. Uygulamayı kapatabilirsiniz.</string>
+    <string name="website_page">tr/</string>
 </resources>

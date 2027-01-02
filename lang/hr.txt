@@ -141,6 +141,7 @@ used_free	Zauzeto %1$s · slobodno %2$s
 bin	Koš
 notices	Obavijesti
 in_android	Postavi u Androidu
+website	Web-stranica
 about	O aplikaciji Leporello
 version	Verzija %1$s · Licence
 leave_yes	Napusti

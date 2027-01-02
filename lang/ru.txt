@@ -142,6 +142,7 @@ used_free	Занято %1$s · свободно %2$s
 bin	Корзина
 notices	Уведомления
 in_android	Настраивается в Android
+website	Сайт
 about	О Leporello
 version	Версия %1$s · Лицензии
 leave_yes	Выйти

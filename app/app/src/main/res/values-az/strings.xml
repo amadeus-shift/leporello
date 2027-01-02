@@ -148,6 +148,7 @@
     <string name="bin">Zibil qutusu</string>
     <string name="notices">Bildirişlər</string>
     <string name="in_android">Android-də ayarla</string>
+    <string name="website">Vebsayt</string>
     <string name="about">Leporello haqqında</string>
     <string name="version">Versiya %1$s · Lisenziyalar</string>
     <string name="leave_yes">Çıx</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” əlavə edilsin?</string>
     <string name="own_in_why">O, sizə məxsus olacaq və hər şeyi görəcək. Yalnız indi özünüz cihaz əlavə edirsinizsə təsdiqləyin.</string>
     <string name="almost_own">Bu cihazı o biri cihazınızda təsdiqləyin. Tətbiqi bağlaya bilərsiniz.</string>
+    <string name="website_page">az/</string>
 </resources>

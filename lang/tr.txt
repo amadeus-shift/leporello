@@ -140,6 +140,7 @@ used_free	%1$s kullanılıyor · %2$s boş
 bin	Çöp kutusu
 notices	Bildirimler
 in_android	Android’den ayarlanır
+website	Web sitesi
 about	Leporello hakkında
 version	Sürüm %1$s · Lisanslar
 leave_yes	Ayrıl

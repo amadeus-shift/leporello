@@ -150,6 +150,7 @@
     <string name="bin">Koš</string>
     <string name="notices">Obvestila</string>
     <string name="in_android">Nastavi v Androidu</string>
+    <string name="website">Spletna stran</string>
     <string name="about">O aplikaciji Leporello</string>
     <string name="version">Različica %1$s · Licence</string>
     <string name="leave_yes">Zapusti</string>
@@ -430,4 +431,5 @@
     <string name="own_in">Dodam »%1$s«?</string>
     <string name="own_in_why">Pripadala bo tebi in videla vse. Potrdi samo, če prav zdaj sam(a) dodajaš napravo.</string>
     <string name="almost_own">Potrdi to napravo na svoji drugi. Aplikacijo lahko zapreš.</string>
+    <string name="website_page">sl/</string>
 </resources>

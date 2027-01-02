@@ -148,6 +148,7 @@
     <string name="bin">Sebet</string>
     <string name="notices">Bildirişler</string>
     <string name="in_android">Android-de sazlanýar</string>
+    <string name="website">Web sahypa</string>
     <string name="about">Leporello barada</string>
     <string name="version">Wersiýa %1$s · Ygtyýarnamalar</string>
     <string name="leave_yes">Çyk</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” goşulsynmy?</string>
     <string name="own_in_why">Ol saňa degişli bolar we hemme zady görer. Diňe häzir özüň enjam goşýan bolsaň tassykla.</string>
     <string name="almost_own">Bu enjamy beýleki enjamyňda tassykla. Programmany ýapyp bilersiň.</string>
+    <string name="website_page">tk/</string>
 </resources>

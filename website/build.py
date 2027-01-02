@@ -27,6 +27,7 @@ shutil.copy(HIER / "stil.css", ZIEL)
 shutil.copy(HIER / "thema.js", ZIEL)
 shutil.copy(HIER / "zapstore.svg", ZIEL)
 shutil.copy(HIER / "blaettern.js", ZIEL)
+shutil.copy(HIER / "kopieren.js", ZIEL)
 # Zeigt Google, wem die Seite gehört. Besucher laden sie nie.
 for datei in HIER.glob("google*.html"):
     shutil.copy(datei, ZIEL)

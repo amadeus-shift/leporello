@@ -141,6 +141,7 @@ used_free	%1$s utilitzats · %2$s lliures
 bin	Paperera
 notices	Notificacions
 in_android	Es configura a l’Android
+website	Lloc web
 about	Quant al Leporello
 version	Versió %1$s · Llicències
 leave_yes	Surt

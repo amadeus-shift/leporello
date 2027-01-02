@@ -140,6 +140,7 @@ used_free	%1$s í notkun · %2$s laus
 bin	Rusl
 notices	Tilkynningar
 in_android	Stillt í Android
+website	Vefsíða
 about	Um Leporello
 version	Útgáfa %1$s · Leyfi
 leave_yes	Hætta

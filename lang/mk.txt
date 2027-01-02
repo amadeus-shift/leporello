@@ -140,6 +140,7 @@ used_free	%1$s зафатени · %2$s слободни
 bin	Корпа
 notices	Известувања
 in_android	Се поставува во Android
+website	Веб-страница
 about	За Leporello
 version	Верзија %1$s · Лиценци
 leave_yes	Напушти

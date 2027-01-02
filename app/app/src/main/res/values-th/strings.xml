@@ -147,6 +147,7 @@
     <string name="bin">ถังขยะ</string>
     <string name="notices">การแจ้งเตือน</string>
     <string name="in_android">ตั้งค่าใน Android</string>
+    <string name="website">เว็บไซต์</string>
     <string name="about">เกี่ยวกับ Leporello</string>
     <string name="version">เวอร์ชัน %1$s · ใบอนุญาต</string>
     <string name="leave_yes">ออก</string>
@@ -364,4 +365,5 @@
     <string name="own_in">เพิ่ม “%1$s” ไหม</string>
     <string name="own_in_why">อุปกรณ์นี้จะเป็นของคุณและเห็นทุกอย่าง ยืนยันเฉพาะเมื่อคุณกำลังเพิ่มอุปกรณ์เองอยู่ตอนนี้</string>
     <string name="almost_own">ยืนยันอุปกรณ์นี้บนอีกเครื่องของคุณ ปิดแอปได้เลย</string>
+    <string name="website_page">th/</string>
 </resources>

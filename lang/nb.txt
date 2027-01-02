@@ -140,6 +140,7 @@ used_free	%1$s brukt · %2$s ledig
 bin	Papirkurv
 notices	Varsler
 in_android	Stilles inn i Android
+website	Nettsted
 about	Om Leporello
 version	Versjon %1$s · Lisenser
 leave_yes	Forlat

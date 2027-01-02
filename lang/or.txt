@@ -140,6 +140,7 @@ used_free	%1$s ବ୍ୟବହୃତ · %2$s ଖାଲି
 bin	ଟ୍ରାସ୍
 notices	ବିଜ୍ଞପ୍ତି
 in_android	Androidରେ ସେଟ୍ କରନ୍ତୁ
+website	ୱେବସାଇଟ୍
 about	Leporello ବିଷୟରେ
 version	ସଂସ୍କରଣ %1$s · ଲାଇସେନ୍ସ
 leave_yes	ଛାଡ଼ନ୍ତୁ

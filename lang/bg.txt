@@ -140,6 +140,7 @@ used_free	%1$s заети · %2$s свободни
 bin	Кошче
 notices	Известия
 in_android	Задава се в Android
+website	Уебсайт
 about	Относно Leporello
 version	Версия %1$s · Лицензи
 leave_yes	Напускане

@@ -147,6 +147,7 @@
     <string name="bin">Tong sampah</string>
     <string name="notices">Pemberitahuan</string>
     <string name="in_android">Tetapkan dalam Android</string>
+    <string name="website">Laman web</string>
     <string name="about">Perihal Leporello</string>
     <string name="version">Versi %1$s · Lesen</string>
     <string name="leave_yes">Keluar</string>
@@ -364,4 +365,5 @@
     <string name="own_in">Tambah “%1$s”?</string>
     <string name="own_in_why">Peranti ini akan jadi milik anda dan melihat semuanya. Sahkan hanya jika anda sendiri sedang menambah peranti sekarang.</string>
     <string name="almost_own">Sahkan peranti ini pada peranti anda yang satu lagi. Anda boleh menutup aplikasi.</string>
+    <string name="website_page">ms/</string>
 </resources>

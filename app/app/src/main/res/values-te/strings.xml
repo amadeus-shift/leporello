@@ -148,6 +148,7 @@
     <string name="bin">చెత్తబుట్ట</string>
     <string name="notices">నోటిఫికేషన్‌లు</string>
     <string name="in_android">Androidలో సెట్ చేయండి</string>
+    <string name="website">వెబ్‌సైట్</string>
     <string name="about">Leporello గురించి</string>
     <string name="version">వెర్షన్ %1$s · లైసెన్స్‌లు</string>
     <string name="leave_yes">వెళ్లిపో</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s”ను జోడించాలా?</string>
     <string name="own_in_why">అది మీదవుతుంది, అన్నీ చూడగలదు. మీరే ఇప్పుడు ఒక పరికరం జోడిస్తుంటేనే నిర్ధారించండి.</string>
     <string name="almost_own">దీన్ని మీ మరో పరికరంలో నిర్ధారించండి. మీరు యాప్ మూసివేయవచ్చు.</string>
+    <string name="website_page">te/</string>
 </resources>

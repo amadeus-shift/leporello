@@ -12,7 +12,8 @@
     <p xml:lang="de">Alle in der Familie legen Bilder in ein gemeinsames Album. Sie gehen unverändert und verschlüsselt von Gerät zu Gerät. Es gibt kein Konto und keine Cloud.</p>
   </description>
   <launchable type="desktop-id">io.github.amadeus_shift.leporello.desktop</launchable>
-  <url type="homepage">https://github.com/amadeus-shift/leporello</url>
+  <url type="homepage">https://amadeus-shift.github.io/leporello/</url>
+  <url type="vcs-browser">https://github.com/amadeus-shift/leporello</url>
   <url type="bugtracker">https://github.com/amadeus-shift/leporello/issues</url>
   <releases><release version="0.1.2" date="2027-01-02"/><release version="0.1.1" date="2027-01-02"/><release version="0.1.0" date="2027-01-02"/></releases>
   <content_rating type="oars-1.1"/>

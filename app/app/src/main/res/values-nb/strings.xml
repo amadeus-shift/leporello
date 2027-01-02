@@ -148,6 +148,7 @@
     <string name="bin">Papirkurv</string>
     <string name="notices">Varsler</string>
     <string name="in_android">Stilles inn i Android</string>
+    <string name="website">Nettsted</string>
     <string name="about">Om Leporello</string>
     <string name="version">Versjon %1$s · Lisenser</string>
     <string name="leave_yes">Forlat</string>
@@ -386,4 +387,5 @@
     <string name="own_in">Legge til «%1$s»?</string>
     <string name="own_in_why">Den vil tilhøre deg og se alt. Bekreft bare hvis du selv legger til en enhet akkurat nå.</string>
     <string name="almost_own">Bekreft denne enheten på den andre. Du kan lukke appen.</string>
+    <string name="website_page">nb/</string>
 </resources>

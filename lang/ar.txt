@@ -144,6 +144,7 @@ used_free	%1$s مستخدَمة · %2$s متاحة
 bin	المهملات
 notices	الإشعارات
 in_android	تُضبط في Android
+website	الموقع الإلكتروني
 about	حول Leporello
 version	الإصدار %1$s · التراخيص
 leave_yes	مغادرة

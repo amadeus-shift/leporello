@@ -139,6 +139,7 @@ used_free	Đã dùng %1$s · còn trống %2$s
 bin	Thùng rác
 notices	Thông báo
 in_android	Đặt trong Android
+website	Trang web
 about	Giới thiệu Leporello
 version	Phiên bản %1$s · Giấy phép
 leave_yes	Rời đi

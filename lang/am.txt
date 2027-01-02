@@ -140,6 +140,7 @@ used_free	%1$s ጥቅም ላይ ውሏል · %2$s ነጻ
 bin	መጣያ
 notices	ማሳወቂያዎች
 in_android	በAndroid ውስጥ ያዘጋጁ
+website	ድር ጣቢያ
 about	ስለ Leporello
 version	ሥሪት %1$s · ፈቃዶች
 leave_yes	ውጣ

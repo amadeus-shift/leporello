@@ -149,6 +149,7 @@
     <string name="bin">Papelera</string>
     <string name="notices">Notificaciones</string>
     <string name="in_android">Se ajusta en Android</string>
+    <string name="website">Sitio web</string>
     <string name="about">Acerca de Leporello</string>
     <string name="version">Versión %1$s · Licencias</string>
     <string name="leave_yes">Salir</string>
@@ -408,4 +409,5 @@
     <string name="own_in">¿Añadir «%1$s»?</string>
     <string name="own_in_why">Será tuyo y lo verá todo. Confirma solo si tú mismo estás añadiendo un dispositivo ahora.</string>
     <string name="almost_own">Confirma este dispositivo en tu otro. Puedes cerrar la app.</string>
+    <string name="website_page">es/</string>
 </resources>

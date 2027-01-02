@@ -139,6 +139,7 @@ used_free	已用%1$s · 剩返%2$s
 bin	垃圾桶
 notices	通知
 in_android	喺 Android 設定
+website	網站
 about	關於 Leporello
 version	版本 %1$s · 授權條款
 leave_yes	退出

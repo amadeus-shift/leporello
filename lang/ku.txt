@@ -140,6 +140,7 @@ used_free	%1$s hat bikaranîn · %2$s vala
 bin	Çopdank
 notices	Agahdarî
 in_android	Di Android de saz bike
+website	Malper
 about	Derbarê Leporello de
 version	Guherto %1$s · Lîsans
 leave_yes	Derkeve

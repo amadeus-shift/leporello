@@ -140,6 +140,7 @@ used_free	%1$s usados · %2$s libres
 bin	Papeleira
 notices	Notificacións
 in_android	Configurar en Android
+website	Sitio web
 about	Acerca de Leporello
 version	Versión %1$s · Licenzas
 leave_yes	Saír

@@ -150,6 +150,7 @@
     <string name="bin">Koš</string>
     <string name="notices">Oznámení</string>
     <string name="in_android">Nastavit v Androidu</string>
+    <string name="website">Web</string>
     <string name="about">O aplikaci Leporello</string>
     <string name="version">Verze %1$s · Licence</string>
     <string name="leave_yes">Odejít</string>
@@ -430,4 +431,5 @@
     <string name="own_in">Přidat „%1$s“?</string>
     <string name="own_in_why">Bude patřit tobě a uvidí všechno. Potvrď, jen když teď sám/sama přidáváš zařízení.</string>
     <string name="almost_own">Potvrď toto zařízení na svém druhém. Aplikaci můžeš zavřít.</string>
+    <string name="website_page">cs/</string>
 </resources>

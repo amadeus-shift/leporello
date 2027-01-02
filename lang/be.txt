@@ -142,6 +142,7 @@ used_free	Занята %1$s · вольна %2$s
 bin	Сметніца
 notices	Апавяшчэнні
 in_android	Наладзіць у Android
+website	Сайт
 about	Пра Leporello
 version	Версія %1$s · Ліцэнзіі
 leave_yes	Выйсці

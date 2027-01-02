@@ -147,6 +147,7 @@
     <string name="bin">ធុងសំរាម</string>
     <string name="notices">ការជូនដំណឹង</string>
     <string name="in_android">កំណត់ក្នុង Android</string>
+    <string name="website">គេហទំព័រ</string>
     <string name="about">អំពី Leporello</string>
     <string name="version">កំណែ %1$s · អាជ្ញាបណ្ណ</string>
     <string name="leave_yes">ចាកចេញ</string>
@@ -364,4 +365,5 @@
     <string name="own_in">បន្ថែម «%1$s»?</string>
     <string name="own_in_why">វានឹងជារបស់អ្នក ហើយឃើញអ្វីៗទាំងអស់។ បញ្ជាក់តែបើអ្នកកំពុងបន្ថែមឧបករណ៍ដោយខ្លួនឯងឥឡូវនេះ។</string>
     <string name="almost_own">បញ្ជាក់វាលើឧបករណ៍មួយទៀតរបស់អ្នក។ អ្នកអាចបិទកម្មវិធីបាន។</string>
+    <string name="website_page">km/</string>
 </resources>

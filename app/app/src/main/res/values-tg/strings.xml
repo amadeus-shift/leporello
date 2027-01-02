@@ -148,6 +148,7 @@
     <string name="bin">Сабад</string>
     <string name="notices">Огоҳиномаҳо</string>
     <string name="in_android">Дар Android танзим кунед</string>
+    <string name="website">Сомона</string>
     <string name="about">Дар бораи Leporello</string>
     <string name="version">Версияи %1$s · Иҷозатномаҳо</string>
     <string name="leave_yes">Баромадан</string>
@@ -386,4 +387,5 @@
     <string name="own_in">«%1$s» илова карда шавад?</string>
     <string name="own_in_why">Он ба шумо тааллуқ хоҳад дошт ва ҳама чизро мебинад. Танҳо агар ҳозир худатон дастгоҳ илова карда истода бошед, тасдиқ кунед.</string>
     <string name="almost_own">Ин дастгоҳро дар дастгоҳи дигари худ тасдиқ кунед. Барномаро пӯшида метавонед.</string>
+    <string name="website_page">tg/</string>
 </resources>

@@ -143,6 +143,7 @@ used_free	%1$s in úsáid · %2$s saor
 bin	Bruscar
 notices	Fógraí
 in_android	Socraigh in Android
+website	Suíomh gréasáin
 about	Maidir le Leporello
 version	Leagan %1$s · Ceadúnais
 leave_yes	Fág

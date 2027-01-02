@@ -148,6 +148,7 @@
     <string name="bin">Zakarrontzia</string>
     <string name="notices">Jakinarazpenak</string>
     <string name="in_android">Ezarri Android-en</string>
+    <string name="website">Webgunea</string>
     <string name="about">Leporellori buruz</string>
     <string name="version">%1$s bertsioa · Lizentziak</string>
     <string name="leave_yes">Irten</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” gehitu?</string>
     <string name="own_in_why">Zurea izango da eta dena ikusiko du. Berretsi soilik zu zeu gailu bat gehitzen ari bazara une honetan.</string>
     <string name="almost_own">Berretsi gailu hau zure bestean. Aplikazioa itxi dezakezu.</string>
+    <string name="website_page">eu/</string>
 </resources>

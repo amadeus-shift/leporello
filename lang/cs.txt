@@ -142,6 +142,7 @@ used_free	%1$s využito · %2$s volných
 bin	Koš
 notices	Oznámení
 in_android	Nastavit v Androidu
+website	Web
 about	O aplikaci Leporello
 version	Verze %1$s · Licence
 leave_yes	Odejít

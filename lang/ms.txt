@@ -139,6 +139,7 @@ used_free	%1$s digunakan · %2$s kosong
 bin	Tong sampah
 notices	Pemberitahuan
 in_android	Tetapkan dalam Android
+website	Laman web
 about	Perihal Leporello
 version	Versi %1$s · Lesen
 leave_yes	Keluar

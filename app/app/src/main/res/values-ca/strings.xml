@@ -149,6 +149,7 @@
     <string name="bin">Paperera</string>
     <string name="notices">Notificacions</string>
     <string name="in_android">Es configura a l’Android</string>
+    <string name="website">Lloc web</string>
     <string name="about">Quant al Leporello</string>
     <string name="version">Versió %1$s · Llicències</string>
     <string name="leave_yes">Surt</string>
@@ -408,4 +409,5 @@
     <string name="own_in">Vols afegir «%1$s»?</string>
     <string name="own_in_why">Serà teu i ho veurà tot. Confirma només si ara mateix estàs afegint un dispositiu.</string>
     <string name="almost_own">Confirma aquest dispositiu a l’altre. Pots tancar l’aplicació.</string>
+    <string name="website_page">ca/</string>
 </resources>

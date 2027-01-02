@@ -140,6 +140,7 @@ used_free	%1$s զբաղված · %2$s ազատ
 bin	Աղբաման
 notices	Ծանուցումներ
 in_android	Կարգավորել Android-ում
+website	Կայք
 about	Leporello-ի մասին
 version	Տարբերակ %1$s · Լիցենզիաներ
 leave_yes	Դուրս գալ

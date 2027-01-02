@@ -140,6 +140,7 @@ used_free	%1$s بەکارهاتووە · %2$s بەتاڵە
 bin	تەنەکەی خۆڵ
 notices	ئاگادارکردنەوەکان
 in_android	لە Android ڕێکی بخە
+website	ماڵپەڕ
 about	دەربارەی Leporello
 version	وەشانی %1$s · مۆڵەتەکان
 leave_yes	بەجێهێشتن

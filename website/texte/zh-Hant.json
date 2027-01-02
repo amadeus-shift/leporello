@@ -84,5 +84,9 @@
   "netz_tipp": "點一台裝置,把它關掉。",
   "start_text2": "原畫質,不需帳號。",
   "szene_aus": "這台裝置已關閉。其他裝置繼續運作。",
-  "cloud_hack": "雲端可能被入侵。那樣所有照片會一下子落到陌生人手裡。"
+  "cloud_hack": "雲端可能被入侵。那樣所有照片會一下子落到陌生人手裡。",
+  "spende_titel": "支持 Leporello",
+  "spende_text": "Leporello 免費、沒有廣告、不販售資料。一筆小額捐款能幫助它走下去。",
+  "kopieren": "複製",
+  "kopiert": "已複製"
 }

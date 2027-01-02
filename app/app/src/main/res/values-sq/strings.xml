@@ -148,6 +148,7 @@
     <string name="bin">Koshi</string>
     <string name="notices">Njoftimet</string>
     <string name="in_android">Caktohet në Android</string>
+    <string name="website">Faqja e internetit</string>
     <string name="about">Rreth Leporello</string>
     <string name="version">Versioni %1$s · Licencat</string>
     <string name="leave_yes">Largohu</string>
@@ -386,4 +387,5 @@
     <string name="own_in">Të shtohet «%1$s»?</string>
     <string name="own_in_why">Do të jetë jotja dhe do të shohë gjithçka. Konfirmo vetëm nëse po shton vetë një pajisje tani.</string>
     <string name="almost_own">Konfirmoje këtë pajisje në tjetrën tënde. Mund ta mbyllësh aplikacionin.</string>
+    <string name="website_page">sq/</string>
 </resources>

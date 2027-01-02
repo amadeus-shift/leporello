@@ -139,6 +139,7 @@ used_free	បានប្រើ %1$s · ទំនេរ %2$s
 bin	ធុងសំរាម
 notices	ការជូនដំណឹង
 in_android	កំណត់ក្នុង Android
+website	គេហទំព័រ
 about	អំពី Leporello
 version	កំណែ %1$s · អាជ្ញាបណ្ណ
 leave_yes	ចាកចេញ

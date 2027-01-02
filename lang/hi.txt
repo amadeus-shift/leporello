@@ -140,6 +140,7 @@ used_free	%1$s इस्तेमाल · %2$s खाली
 bin	ट्रैश
 notices	सूचनाएँ
 in_android	Android में सेट करें
+website	वेबसाइट
 about	Leporello के बारे में
 version	वर्शन %1$s · लाइसेंस
 leave_yes	छोड़ें

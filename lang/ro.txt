@@ -141,6 +141,7 @@ used_free	%1$s folosit · %2$s liber
 bin	Coș de gunoi
 notices	Notificări
 in_android	Se setează în Android
+website	Site web
 about	Despre Leporello
 version	Versiunea %1$s · Licențe
 leave_yes	Ieși

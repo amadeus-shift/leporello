@@ -140,6 +140,7 @@ used_free	%1$s ҡулланылған · %2$s буш
 bin	Кәрзин
 notices	Белдереүҙәр
 in_android	Android'та көйләнә
+website	Сайт
 about	Leporello тураһында
 version	Версия %1$s · Лицензиялар
 leave_yes	Сығыу

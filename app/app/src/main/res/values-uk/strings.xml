@@ -150,6 +150,7 @@
     <string name="bin">Кошик</string>
     <string name="notices">Сповіщення</string>
     <string name="in_android">Налаштовується в Android</string>
+    <string name="website">Вебсайт</string>
     <string name="about">Про Leporello</string>
     <string name="version">Версія %1$s · Ліцензії</string>
     <string name="leave_yes">Вийти</string>
@@ -430,4 +431,5 @@
     <string name="own_in">Додати «%1$s»?</string>
     <string name="own_in_why">Цей пристрій буде вашим і бачитиме все. Підтверджуйте, лише якщо самі зараз додаєте пристрій.</string>
     <string name="almost_own">Підтвердьте цей пристрій на іншому. Застосунок можна закрити.</string>
+    <string name="website_page">uk/</string>
 </resources>

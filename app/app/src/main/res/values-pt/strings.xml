@@ -149,6 +149,7 @@
     <string name="bin">Lixeira</string>
     <string name="notices">Notificações</string>
     <string name="in_android">Definido no Android</string>
+    <string name="website">Site</string>
     <string name="about">Sobre o Leporello</string>
     <string name="version">Versão %1$s · Licenças</string>
     <string name="leave_yes">Sair</string>
@@ -408,4 +409,5 @@
     <string name="own_in">Adicionar “%1$s”?</string>
     <string name="own_in_why">Ele será seu e verá tudo. Confirme só se você mesmo estiver adicionando um aparelho agora.</string>
     <string name="almost_own">Confirme este aparelho no seu outro. Pode fechar o app.</string>
+    <string name="website_page">pt/</string>
 </resources>

@@ -141,6 +141,7 @@ used_free	%1$s usados · %2$s livres
 bin	Lixeira
 notices	Notificações
 in_android	Definido no Android
+website	Site
 about	Sobre o Leporello
 version	Versão %1$s · Licenças
 leave_yes	Sair

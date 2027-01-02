@@ -141,6 +141,7 @@ used_free	%1$s בשימוש · %2$s פנויים
 bin	אשפה
 notices	התראות
 in_android	מגדירים ב־Android
+website	אתר
 about	על Leporello
 version	גרסה %1$s · רישיונות
 leave_yes	עזיבה

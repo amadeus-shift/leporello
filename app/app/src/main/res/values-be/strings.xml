@@ -150,6 +150,7 @@
     <string name="bin">Сметніца</string>
     <string name="notices">Апавяшчэнні</string>
     <string name="in_android">Наладзіць у Android</string>
+    <string name="website">Сайт</string>
     <string name="about">Пра Leporello</string>
     <string name="version">Версія %1$s · Ліцэнзіі</string>
     <string name="leave_yes">Выйсці</string>
@@ -430,4 +431,5 @@
     <string name="own_in">Дадаць «%1$s»?</string>
     <string name="own_in_why">Яна будзе належаць табе і бачыць усё. Пацвярджай, толькі калі ты сам зараз дадаеш прыладу.</string>
     <string name="almost_own">Пацвердзі гэту прыладу на сваёй другой. Праграму можна закрыць.</string>
+    <string name="website_page">be/</string>
 </resources>

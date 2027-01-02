@@ -148,6 +148,7 @@
     <string name="bin">Savatcha</string>
     <string name="notices">Bildirishnomalar</string>
     <string name="in_android">Android’da sozlash</string>
+    <string name="website">Veb-sayt</string>
     <string name="about">Leporello haqida</string>
     <string name="version">%1$s versiyasi · Litsenziyalar</string>
     <string name="leave_yes">Chiqish</string>
@@ -386,4 +387,5 @@
     <string name="own_in">“%1$s” qoʻshilsinmi?</string>
     <string name="own_in_why">U sizga tegishli boʻladi va hammasini koʻradi. Faqat hozir oʻzingiz qurilma qoʻshayotgan boʻlsangiz tasdiqlang.</string>
     <string name="almost_own">Bu qurilmani boshqa qurilmangizda tasdiqlang. Ilovani yopishingiz mumkin.</string>
+    <string name="website_page">uz/</string>
 </resources>

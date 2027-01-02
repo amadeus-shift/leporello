@@ -140,6 +140,7 @@ used_free	%1$s استفاده‌شده · %2$s خالی
 bin	سطل زباله
 notices	اعلان‌ها
 in_android	تنظیم در Android
+website	وب‌سایت
 about	دربارهٔ Leporello
 version	نسخهٔ %1$s · پروانه‌ها
 leave_yes	ترک کردن

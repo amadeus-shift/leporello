@@ -140,6 +140,7 @@ used_free	%1$s imetumika · %2$s iko wazi
 bin	Pipa
 notices	Arifa
 in_android	Weka katika Android
+website	Tovuti
 about	Kuhusu Leporello
 version	Toleo %1$s · Leseni
 leave_yes	Ondoka

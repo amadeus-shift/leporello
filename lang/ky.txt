@@ -140,6 +140,7 @@ used_free	%1$s ээленген · %2$s бош
 bin	Себет
 notices	Билдирмелер
 in_android	Android'де тууралоо
+website	Веб-сайт
 about	Leporello жөнүндө
 version	%1$s версиясы · Лицензиялар
 leave_yes	Чыгуу

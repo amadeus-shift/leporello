@@ -140,6 +140,7 @@ used_free	%1$s istifadə olunub · %2$s boş
 bin	Zibil qutusu
 notices	Bildirişlər
 in_android	Android-də ayarla
+website	Vebsayt
 about	Leporello haqqında
 version	Versiya %1$s · Lisenziyalar
 leave_yes	Çıx
