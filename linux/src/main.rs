@@ -13,6 +13,7 @@ mod languages;
 mod update;
 mod video;
 mod window;
+mod zoom;
 
 use adw::prelude::*;
 use gtk::{gio, glib};

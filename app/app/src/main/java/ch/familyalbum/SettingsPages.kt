@@ -229,7 +229,7 @@ fun BinPage(albums: List<Album>, isAdmin: Boolean, node: Node, previews: Preview
 
 private val libraries = listOf(
     "Holochain" to "CAL-1.0", "iroh" to "Apache-2.0 / MIT", "RustCrypto" to "Apache-2.0 / MIT", "UniFFI" to "MPL-2.0", "JNA" to "Apache-2.0 / LGPL-2.1",
-    "Jetpack Compose, CameraX" to "Apache-2.0", "ZXing" to "Apache-2.0", "XZ for Java" to "0BSD",
+    "Jetpack Compose, CameraX" to "Apache-2.0", "ZXing" to "Apache-2.0", "AndroidSVG" to "Apache-2.0", "XZ for Java" to "0BSD",
 )
 
 @Composable
