@@ -3,6 +3,7 @@
 use crate::core::{paint, Core};
 use crate::deeds;
 use crate::talk::Talk;
+use crate::zoom::Zoom;
 use crate::texts::{self, Words};
 use crate::tr;
 use crate::video::Film;
@@ -526,7 +527,7 @@ struct Viewer {
     shown: Rc<Shown>,
     store: gio::ListStore,
     at: Cell<u32>,
-    picture: gtk::Picture,
+    picture: Zoom,
     faces: gtk::Stack,
     title: adw::WindowTitle,
     back: gtk::Button,
@@ -550,7 +551,7 @@ fn arrow(icon: &str, tip: &str, side: gtk::Align) -> gtk::Button {
 
 impl Viewer {
     fn open(shown: &Rc<Shown>, store: &gio::ListStore, at: u32) {
-        let picture = gtk::Picture::builder().content_fit(gtk::ContentFit::ScaleDown).build();
+        let picture = Zoom::new();
         let faces = gtk::Stack::builder().transition_type(gtk::StackTransitionType::Crossfade).transition_duration(150).build();
         faces.add_named(&adw::Spinner::builder().width_request(48).height_request(48).halign(gtk::Align::Center).valign(gtk::Align::Center).build(), Some("wait"));
         faces.add_named(&picture, Some("picture"));
@@ -636,11 +637,20 @@ impl Viewer {
         let keys = gtk::EventControllerKey::new();
         keys.set_propagation_phase(gtk::PropagationPhase::Capture);
         // Holds the viewer for as long as its page lives.
-        keys.connect_key_pressed(glib::clone!(#[strong] viewer, #[weak] bars, #[upgrade_or] glib::Propagation::Proceed, move |_, key, _, _| {
+        keys.connect_key_pressed(glib::clone!(#[strong] viewer, #[weak] bars, #[upgrade_or] glib::Propagation::Proceed, move |_, key, _, held| {
             let window = &viewer.shown.window;
             // While somebody writes, the arrows belong to the text.
             if viewer.talk.entry.has_focus() || viewer.talk.entry.focus_child().is_some() {
                 return glib::Propagation::Proceed;
+            }
+            if held.contains(gdk::ModifierType::CONTROL_MASK) {
+                match key {
+                    gdk::Key::plus | gdk::Key::equal | gdk::Key::KP_Add => viewer.picture.step(1.),
+                    gdk::Key::minus | gdk::Key::KP_Subtract => viewer.picture.step(-1.),
+                    gdk::Key::_0 | gdk::Key::KP_0 => viewer.picture.step(0.),
+                    _ => return glib::Propagation::Proceed,
+                }
+                return glib::Propagation::Stop;
             }
             match key {
                 gdk::Key::Left => viewer.turn(-1),
@@ -751,7 +761,6 @@ impl Viewer {
         self.allow();
         self.title.set_title(&day(picture.taken));
         self.title.set_subtitle(&picture.by);
-        self.picture.set_alternative_text(Some(&format!("{}, {}", day(picture.taken), picture.by)));
         self.arrows();
         self.stop();
         glib::spawn_future_local({
@@ -780,8 +789,8 @@ impl Viewer {
                 }
                 let painted = paint(bytes).await;
                 if viewer.now().is_some_and(|p| p.id == picture.id) {
-                    viewer.picture.set_paintable(painted.as_ref());
                     viewer.faces.set_visible_child_name(if painted.is_some() { "picture" } else { "other" });
+                    viewer.picture.set_picture(painted, &format!("{}, {}", day(picture.taken), picture.by));
                 }
                 return;
             }

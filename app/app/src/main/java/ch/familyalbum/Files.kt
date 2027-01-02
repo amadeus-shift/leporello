@@ -70,6 +70,7 @@ fun Context.thumbnail(file: Uri): Bitmap? {
             retriever.release()
         }
     }
+    if (contentResolver.getType(file) == DRAWING) return drawing(stream(file).use { it.readBytes() }, 400)
     val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
     stream(file).use { BitmapFactory.decodeStream(it, null, bounds) }
     val options = BitmapFactory.Options().apply { inSampleSize = sample(minOf(bounds.outWidth, bounds.outHeight), 200) }
@@ -89,6 +90,10 @@ private fun videoTime(retriever: MediaMetadataRetriever) = retriever.extractMeta
     ?.let { LocalDateTime.ofInstant(it, ZoneId.systemDefault()) }?.takeIf { it.year > 1970 }
 
 private fun Context.describePhoto(file: Uri, type: String): NewPicture {
+    if (type == DRAWING) {
+        val picture = drawing(stream(file).use { it.readBytes() }) ?: throw IOException("not a drawing this phone can read")
+        return NewPicture(small(picture), modified(file).toEpochSecond(ZoneOffset.UTC), picture.width.toUInt(), picture.height.toUInt(), null, type)
+    }
     val exif = exif(file)
     val taken = photoTime(exif)
     val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
@@ -172,7 +177,8 @@ private fun turn(exif: ExifInterface?): Matrix? = when (exif?.getAttributeInt(Ex
 
 /** For the viewer: the original itself, turned the right way up. Null if the phone cannot read it. */
 fun decode(bytes: ByteArray): Bitmap? = try {
-    if (Build.VERSION.SDK_INT >= 28) {
+    if (isDrawing(bytes)) drawing(bytes)
+    else if (Build.VERSION.SDK_INT >= 28) {
         ImageDecoder.decodeBitmap(ImageDecoder.createSource(ByteBuffer.wrap(bytes))) { decoder, info, _ ->
             // Many pictures lack their last bytes, often unnoticed for years. What is there counts.
             decoder.setOnPartialImageListener { true }

@@ -18,8 +18,8 @@ android {
         // Holochain runs on 64 bits only.
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
         targetSdk = 37
-        versionCode = 5
-        versionName = "0.1.4"
+        versionCode = 6
+        versionName = "0.1.5"
     }
     // Lies outside of the project, never in the repository. Without it a release stays unsigned.
     val signing = File(System.getProperty("user.home"), ".config/leporello-signing")
@@ -101,6 +101,7 @@ dependencies {
     implementation("org.rustls:rustls-platform-verifier:0.2.0")
     implementation("com.google.zxing:core:3.6.0")
     implementation("org.tukaani:xz:1.13")
+    implementation("com.caverock:androidsvg-aar:1.4")
     testImplementation("junit:junit:4.13.2")
     // The real one; android.jar only has stubs for unit tests.
     testImplementation("org.json:json:20261213")
