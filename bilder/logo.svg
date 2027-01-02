@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="ground" gradientUnits="userSpaceOnUse" cx="50" cy="34" r="90"><stop offset="0" stop-color="#0f8f96"/><stop offset=".55" stop-color="#0a666f"/><stop offset="1" stop-color="#053c48"/></radialGradient>
+    <linearGradient id="page" gradientUnits="userSpaceOnUse" x1="0" y1="14" x2="0" y2="68"><stop offset="0" stop-color="#d3f1ec"/><stop offset="1" stop-color="#f6fffd"/></linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="18" y1="0" x2="118" y2="0"><stop offset="0" stop-color="#35c9c2"/><stop offset="1" stop-color="#96efdd"/></linearGradient>
+    <clipPath id="shape"><path d="M10.00,21.00Q10,13.0 17.71,15.14L43.11,22.20Q46,23.0 48.89,22.20L79.11,13.80Q82,13.0 84.89,13.80L110.29,20.86Q118,23.0 118.00,31.00L118.00,103.00Q118,111.0 110.29,108.86L84.89,101.80Q82,101.0 79.11,101.80L48.89,110.20Q46,111.0 43.11,110.20L17.71,103.14Q10,101.0 10.00,93.00z"/></clipPath>
+    <clipPath id="strip"><path d="M18.00,2.22L39.00,8.06L39.00,68.06L46.00,70.00L82.00,60.00L118.00,70.00L118.00,92.00L82.00,82.00L46.00,92.00L44.78,91.66Q39,90.06 35.39,85.27L21.61,67.01Q18,62.22 18.00,56.22z"/></clipPath>
+  </defs>
+  <path fill="#03272f" transform="translate(0 4)" d="M10.00,21.00Q10,13.0 17.71,15.14L43.11,22.20Q46,23.0 48.89,22.20L79.11,13.80Q82,13.0 84.89,13.80L110.29,20.86Q118,23.0 118.00,31.00L118.00,103.00Q118,111.0 110.29,108.86L84.89,101.80Q82,101.0 79.11,101.80L48.89,110.20Q46,111.0 43.11,110.20L17.71,103.14Q10,101.0 10.00,93.00z"/>
+  <g clip-path="url(#shape)">
+    <path fill="url(#ground)" d="M0,0H128V128H0z"/>
+    <g clip-path="url(#strip)">
+      <path fill="url(#page)" d="M16,-7.33L39,-0.94L39,68.46L16,62.07z"/>
+      <path fill="url(#fold)" d="M16,61.67L39,68.06L46,70.0L82,60.0L118,70.0L118,94.0L82,84.0L46,94.0L39,92.06L16,85.67z"/>
+    </g>
+    <path fill="#021f26" fill-opacity=".18" d="M46,0H82V128H46z"/>
+  </g>
+</svg>
