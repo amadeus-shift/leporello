@@ -409,4 +409,5 @@
     <string name="own_in">Adicionar “%1$s”?</string>
     <string name="own_in_why">Ele será seu e verá tudo. Confirme só se você mesmo estiver adicionando um aparelho agora.</string>
     <string name="almost_own">Confirme este aparelho no seu outro. Pode fechar o app.</string>
+    <string name="website_page">pt/</string>
 </resources>

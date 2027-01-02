@@ -387,4 +387,5 @@
     <string name="own_in">Lisätäänkö ”%1$s”?</string>
     <string name="own_in_why">Se kuuluu sinulle ja näkee kaiken. Vahvista vain, jos olet itse juuri lisäämässä laitetta.</string>
     <string name="almost_own">Vahvista tämä laite toisella laitteellasi. Voit sulkea sovelluksen.</string>
+    <string name="website_page">fi/</string>
 </resources>

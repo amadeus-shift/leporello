@@ -387,4 +387,5 @@
     <string name="own_in">“%1$s” जोड़ें?</string>
     <string name="own_in_why">यह आपका होगा और सब कुछ देख सकेगा। पुष्टि तभी करें जब आप खुद अभी कोई डिवाइस जोड़ रहे हों।</string>
     <string name="almost_own">अपने दूसरे डिवाइस पर इस डिवाइस की पुष्टि करें। आप ऐप बंद कर सकते हैं।</string>
+    <string name="website_page">hi/</string>
 </resources>

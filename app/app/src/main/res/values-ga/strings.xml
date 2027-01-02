@@ -453,4 +453,5 @@
     <string name="own_in">Cuir “%1$s” leis?</string>
     <string name="own_in_why">Is leatsa a bheidh sé agus feicfidh sé gach rud. Ná deimhnigh ach má tá tú féin ag cur gléis leis faoi láthair.</string>
     <string name="almost_own">Deimhnigh an gléas seo ar do cheann eile. Is féidir leat an aip a dhúnadh.</string>
+    <string name="website_page">ga/</string>
 </resources>

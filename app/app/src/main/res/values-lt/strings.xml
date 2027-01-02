@@ -431,4 +431,5 @@
     <string name="own_in">Pridėti „%1$s“?</string>
     <string name="own_in_why">Šis įrenginys priklausys tau ir matys viską. Patvirtink tik jei pats dabar pridedi įrenginį.</string>
     <string name="almost_own">Patvirtink šį įrenginį kitame savo įrenginyje. Programą gali užverti.</string>
+    <string name="website_page">lt/</string>
 </resources>

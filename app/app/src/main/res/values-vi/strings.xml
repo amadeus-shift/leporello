@@ -365,4 +365,5 @@
     <string name="own_in">Thêm “%1$s”?</string>
     <string name="own_in_why">Thiết bị này sẽ thuộc về bạn và thấy mọi thứ. Chỉ xác nhận nếu chính bạn đang thêm thiết bị ngay lúc này.</string>
     <string name="almost_own">Xác nhận thiết bị này trên thiết bị kia của bạn. Bạn có thể đóng ứng dụng.</string>
+    <string name="website_page">vi/</string>
 </resources>

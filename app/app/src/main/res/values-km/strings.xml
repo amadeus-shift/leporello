@@ -365,4 +365,5 @@
     <string name="own_in">បន្ថែម «%1$s»?</string>
     <string name="own_in_why">វានឹងជារបស់អ្នក ហើយឃើញអ្វីៗទាំងអស់។ បញ្ជាក់តែបើអ្នកកំពុងបន្ថែមឧបករណ៍ដោយខ្លួនឯងឥឡូវនេះ។</string>
     <string name="almost_own">បញ្ជាក់វាលើឧបករណ៍មួយទៀតរបស់អ្នក។ អ្នកអាចបិទកម្មវិធីបាន។</string>
+    <string name="website_page">km/</string>
 </resources>

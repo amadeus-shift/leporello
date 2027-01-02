@@ -365,4 +365,5 @@
     <string name="own_in">Tambah “%1$s”?</string>
     <string name="own_in_why">Peranti ini akan jadi milik anda dan melihat semuanya. Sahkan hanya jika anda sendiri sedang menambah peranti sekarang.</string>
     <string name="almost_own">Sahkan peranti ini pada peranti anda yang satu lagi. Anda boleh menutup aplikasi.</string>
+    <string name="website_page">ms/</string>
 </resources>

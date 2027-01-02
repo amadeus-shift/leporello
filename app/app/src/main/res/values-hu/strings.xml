@@ -387,4 +387,5 @@
     <string name="own_in">Hozzáadod: „%1$s”?</string>
     <string name="own_in_why">Hozzád fog tartozni, és mindent látni fog. Csak akkor hagyd jóvá, ha most te magad adsz hozzá eszközt.</string>
     <string name="almost_own">Hagyd jóvá ezt az eszközt a másikon. Bezárhatod az alkalmazást.</string>
+    <string name="website_page">hu/</string>
 </resources>

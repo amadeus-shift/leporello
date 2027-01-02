@@ -409,4 +409,5 @@
     <string name="own_in">Додати „%1$s“?</string>
     <string name="own_in_why">Припадаће теби и видеће све. Потврди само ако управо ти додајеш уређај.</string>
     <string name="almost_own">Потврди овај уређај на свом другом. Можеш да затвориш апликацију.</string>
+    <string name="website_page">sr/</string>
 </resources>

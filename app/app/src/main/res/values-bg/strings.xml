@@ -387,4 +387,5 @@
     <string name="own_in">Добавяне на „%1$s“?</string>
     <string name="own_in_why">Ще бъде ваше и ще вижда всичко. Потвърдете само ако вие добавяте устройство в момента.</string>
     <string name="almost_own">Потвърдете това устройство на другото си. Можете да затворите приложението.</string>
+    <string name="website_page">bg/</string>
 </resources>

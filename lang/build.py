@@ -36,6 +36,8 @@ def android(code=''):
     """All keys with their English text, plurals as {form: text}."""
     xml = (RES / ('values-' + code if code else 'values') / 'strings.xml').read_text()
     for m in re.finditer(r'<string name="(\w+)">(.*?)</string>|<plurals name="(\w+)">(.*?)</plurals>', xml, re.S):
+        if m[1] == 'website_page':  # no text, see build()
+            continue
         if m[1]:
             yield m[1], plain(m[2])
         else:
@@ -122,6 +124,7 @@ def build():
             print(f'{code}: {len(problems)} problems'); [print('   ', p) for p in problems[:12]]
             continue
         if code not in BY_HAND:
+            out.append(f'    <string name="website_page">{code}/</string>')
             folder = RES / ('values-' + QUALIFIER.get(code, code))
             folder.mkdir(exist_ok=True)
             (folder / 'strings.xml').write_text('<?xml version="1.0" encoding="utf-8"?>\n<!-- Written by lang/build.py from lang/%s.txt -->\n<resources>\n%s\n</resources>\n' % (code, '\n'.join(out)))

@@ -387,4 +387,5 @@
     <string name="own_in">“%1$s” нэмэх үү?</string>
     <string name="own_in_why">Энэ нь таных болж, бүх зүйлийг харна. Яг одоо өөрөө төхөөрөмж нэмж байгаа бол л батална уу.</string>
     <string name="almost_own">Энэ төхөөрөмжийг нөгөө дээрээ батална уу. Апп-аа хааж болно.</string>
+    <string name="website_page">mn/</string>
 </resources>

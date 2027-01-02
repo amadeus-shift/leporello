@@ -149,6 +149,7 @@
     <string name="notices">Notifiche</string>
     <string name="in_android">Imposta in Android</string>
     <string name="website">Sito web</string>
+    <string name="website_page">it/</string>
     <string name="about">Informazioni su Leporello</string>
     <string name="version">Versione %1$s · Licenze</string>
     <string name="leave_yes">Lascia</string>

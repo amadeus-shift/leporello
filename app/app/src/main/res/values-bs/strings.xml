@@ -409,4 +409,5 @@
     <string name="own_in">Dodati „%1$s”?</string>
     <string name="own_in_why">Pripadat će tebi i vidjeti sve. Potvrdi samo ako upravo ti dodaješ uređaj.</string>
     <string name="almost_own">Potvrdi ovaj uređaj na svom drugom. Možeš zatvoriti aplikaciju.</string>
+    <string name="website_page">bs/</string>
 </resources>

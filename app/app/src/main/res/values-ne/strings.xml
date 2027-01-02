@@ -387,4 +387,5 @@
     <string name="own_in">“%1$s” थप्ने हो?</string>
     <string name="own_in_why">यो तपाईंकै हुनेछ र सबै कुरा देख्नेछ। तपाईंले आफैँ अहिले उपकरण थप्दै हुनुहुन्छ भने मात्र पुष्टि गर्नुहोस्।</string>
     <string name="almost_own">तपाईंको अर्को उपकरणमा यसलाई पुष्टि गर्नुहोस्। तपाईं एप बन्द गर्न सक्नुहुन्छ।</string>
+    <string name="website_page">ne/</string>
 </resources>

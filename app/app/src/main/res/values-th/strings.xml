@@ -365,4 +365,5 @@
     <string name="own_in">เพิ่ม “%1$s” ไหม</string>
     <string name="own_in_why">อุปกรณ์นี้จะเป็นของคุณและเห็นทุกอย่าง ยืนยันเฉพาะเมื่อคุณกำลังเพิ่มอุปกรณ์เองอยู่ตอนนี้</string>
     <string name="almost_own">ยืนยันอุปกรณ์นี้บนอีกเครื่องของคุณ ปิดแอปได้เลย</string>
+    <string name="website_page">th/</string>
 </resources>

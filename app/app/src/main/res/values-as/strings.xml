@@ -387,4 +387,5 @@
     <string name="own_in">“%1$s”ক যোগ কৰিবনে?</string>
     <string name="own_in_why">ই আপোনাৰ হৈ যাব আৰু সকলো দেখিব। এই মুহূৰ্তত আপুনি নিজে ডিভাইচ এটা যোগ কৰি থাকিলেহে নিশ্চিত কৰক।</string>
     <string name="almost_own">আপোনাৰ আনটো ডিভাইচত ইয়াক নিশ্চিত কৰক। আপুনি এপটো বন্ধ কৰিব পাৰে।</string>
+    <string name="website_page">as/</string>
 </resources>

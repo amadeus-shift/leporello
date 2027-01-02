@@ -365,4 +365,5 @@
     <string name="own_in">ເພີ່ມ “%1$s” ບໍ?</string>
     <string name="own_in_why">ມັນຈະເປັນຂອງເຈົ້າ ແລະ ເຫັນທຸກຢ່າງ. ຢືນຢັນສະເພາະເມື່ອເຈົ້າກຳລັງເພີ່ມອຸປະກອນເອງຢູ່ຕອນນີ້.</string>
     <string name="almost_own">ຢືນຢັນໃນອຸປະກອນອີກເຄື່ອງຂອງເຈົ້າ. ເຈົ້າປິດແອັບໄດ້.</string>
+    <string name="website_page">lo/</string>
 </resources>

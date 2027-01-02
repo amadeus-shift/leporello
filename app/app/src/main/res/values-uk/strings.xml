@@ -431,4 +431,5 @@
     <string name="own_in">Додати «%1$s»?</string>
     <string name="own_in_why">Цей пристрій буде вашим і бачитиме все. Підтверджуйте, лише якщо самі зараз додаєте пристрій.</string>
     <string name="almost_own">Підтвердьте цей пристрій на іншому. Застосунок можна закрити.</string>
+    <string name="website_page">uk/</string>
 </resources>

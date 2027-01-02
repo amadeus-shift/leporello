@@ -387,4 +387,5 @@
     <string name="own_in">Legge til «%1$s»?</string>
     <string name="own_in_why">Den vil tilhøre deg og se alt. Bekreft bare hvis du selv legger til en enhet akkurat nå.</string>
     <string name="almost_own">Bekreft denne enheten på den andre. Du kan lukke appen.</string>
+    <string name="website_page">nb/</string>
 </resources>

@@ -110,7 +110,8 @@ fun SettingsPage(family: Family, albums: List<Album>, node: Node, open: (Screen)
         if (updates) Choice(stringResource(R.string.auto_update), stringResource(R.string.auto_update_what), group(i++, count), end = { Switch(automatic, null) }) { update() }
         val version = remember { context.packageManager.getPackageInfo(context.packageName, 0).versionName }
         Choice(stringResource(R.string.support), stringResource(R.string.support_what), group(i++, count), end = { Icon(Icons.heart, null, tint = MaterialTheme.colorScheme.primary) }) { open(Screen.Support) }
-        Choice(stringResource(R.string.website), WEBSITE, group(i++, count)) { context.browse(WEBSITE) }
+        val website = "amadeus-shift.github.io/leporello/" + stringResource(R.string.website_page)
+        Choice(stringResource(R.string.website), null, group(i++, count), start = { Icon(Icons.globe, null) }, end = { Icon(Icons.onward, null) }) { context.browse(website) }
         Choice(stringResource(R.string.about), stringResource(R.string.version, version!!), group(i, count)) { open(Screen.About) }
     }
     if (renaming) Myself(family, node) { renaming = false }
@@ -240,7 +241,6 @@ fun AboutPage(back: () -> Unit) = Page(stringResource(R.string.app_name), back) 
     }
 }
 
-private const val WEBSITE = "amadeus-shift.github.io/leporello"
 private const val COFFEE = "buymeacoffee.com/alphamiro"
 private const val LIGHTNING = "m.g@cake.cash"
 

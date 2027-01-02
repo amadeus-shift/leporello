@@ -387,4 +387,5 @@
     <string name="own_in">‘%1$s’ toevoegen?</string>
     <string name="own_in_why">Het wordt van jou en ziet alles. Bevestig alleen als je nu zelf een apparaat toevoegt.</string>
     <string name="almost_own">Bevestig dit apparaat op je andere. Je kunt de app sluiten.</string>
+    <string name="website_page">nl/</string>
 </resources>

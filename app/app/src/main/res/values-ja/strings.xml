@@ -365,4 +365,5 @@
     <string name="own_in">「%1$s」を追加しますか？</string>
     <string name="own_in_why">この端末はあなたのものになり、すべてを見られます。今、自分で端末を追加している場合だけ承認してください。</string>
     <string name="almost_own">もう一方の端末でこの端末を承認してください。アプリは閉じて大丈夫です。</string>
+    <string name="website_page">ja/</string>
 </resources>

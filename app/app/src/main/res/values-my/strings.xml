@@ -365,4 +365,5 @@
     <string name="own_in">“%1$s” ကို ထည့်မလား။</string>
     <string name="own_in_why">၎င်းသည် သင့်စက်ဖြစ်လာပြီး အရာအားလုံး မြင်ရမည်။ ယခု သင်ကိုယ်တိုင် စက်ထည့်နေမှသာ အတည်ပြုပါ။</string>
     <string name="almost_own">သင့်အခြားစက်တွင် အတည်ပြုပါ။ အက်ပ်ကို ပိတ်နိုင်ပါသည်။</string>
+    <string name="website_page">my/</string>
 </resources>

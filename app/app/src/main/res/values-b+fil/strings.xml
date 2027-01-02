@@ -387,4 +387,5 @@
     <string name="own_in">Idagdag ang “%1$s”?</string>
     <string name="own_in_why">Magiging iyo ito at makikita ang lahat. Kumpirmahin lang kung ikaw mismo ang nagdaragdag ng device ngayon.</string>
     <string name="almost_own">Kumpirmahin ang device na ito sa isa mo pa. Puwede mo nang isara ang app.</string>
+    <string name="website_page">fil/</string>
 </resources>

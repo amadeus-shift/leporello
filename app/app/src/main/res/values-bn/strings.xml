@@ -387,4 +387,5 @@
     <string name="own_in">“%1$s”-কে যোগ করবেন?</string>
     <string name="own_in_why">এটি আপনার হয়ে যাবে এবং সব কিছু দেখতে পাবে। এই মুহূর্তে আপনি নিজে কোনো ডিভাইস যোগ করলে তবেই নিশ্চিত করুন।</string>
     <string name="almost_own">আপনার অন্য ডিভাইসে এটি নিশ্চিত করুন। আপনি অ্যাপ বন্ধ করতে পারেন।</string>
+    <string name="website_page">bn/</string>
 </resources>

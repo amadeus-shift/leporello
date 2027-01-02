@@ -409,4 +409,5 @@
     <string name="own_in">Pievienot “%1$s”?</string>
     <string name="own_in_why">Šī ierīce piederēs tev un redzēs visu. Apstiprini tikai tad, ja pats šobrīd pievieno ierīci.</string>
     <string name="almost_own">Apstiprini šo ierīci savā otrā ierīcē. Vari aizvērt lietotni.</string>
+    <string name="website_page">lv/</string>
 </resources>

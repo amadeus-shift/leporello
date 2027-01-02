@@ -365,4 +365,5 @@
     <string name="own_in">要新增「%1$s」嗎？</string>
     <string name="own_in_why">它會屬於你，並能看到所有內容。只有當你自己正在新增裝置時才確認。</string>
     <string name="almost_own">請在你的另一部裝置上確認這部裝置。你可以關閉應用程式。</string>
+    <string name="website_page">zh-Hant/</string>
 </resources>

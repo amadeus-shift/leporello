@@ -387,4 +387,5 @@
     <string name="own_in">Kas lisada „%1$s“?</string>
     <string name="own_in_why">See hakkab kuuluma sulle ja näeb kõike. Kinnita ainult siis, kui lisad praegu ise seadet.</string>
     <string name="almost_own">Kinnita see seade oma teises seadmes. Võid rakenduse sulgeda.</string>
+    <string name="website_page">et/</string>
 </resources>

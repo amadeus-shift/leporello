@@ -387,4 +387,5 @@
     <string name="own_in">“%1$s”-ஐச் சேர்க்கவா?</string>
     <string name="own_in_why">அது உங்களுடையதாகி எல்லாவற்றையும் பார்க்கும். இப்போது நீங்களே ஒரு சாதனத்தைச் சேர்க்கிறீர்கள் என்றால் மட்டும் உறுதிசெய்யுங்கள்.</string>
     <string name="almost_own">உங்கள் மற்றொரு சாதனத்தில் இதை உறுதிசெய்யுங்கள். ஆப்ஸை மூடிவிடலாம்.</string>
+    <string name="website_page">ta/</string>
 </resources>

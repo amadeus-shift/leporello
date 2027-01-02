@@ -431,4 +431,5 @@
     <string name="own_in">Dodać „%1$s”?</string>
     <string name="own_in_why">Będzie należeć do ciebie i widzieć wszystko. Potwierdź tylko wtedy, gdy właśnie samodzielnie dodajesz urządzenie.</string>
     <string name="almost_own">Potwierdź to urządzenie na swoim drugim. Możesz zamknąć aplikację.</string>
+    <string name="website_page">pl/</string>
 </resources>

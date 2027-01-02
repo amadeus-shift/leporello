@@ -431,4 +431,5 @@
     <string name="own_in">Pridať „%1$s“?</string>
     <string name="own_in_why">Bude patriť tebe a uvidí všetko. Potvrď, len ak práve sám/sama pridávaš zariadenie.</string>
     <string name="almost_own">Potvrď toto zariadenie na svojom druhom. Aplikáciu môžeš zavrieť.</string>
+    <string name="website_page">sk/</string>
 </resources>

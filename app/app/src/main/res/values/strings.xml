@@ -148,6 +148,8 @@
     <string name="notices">Notifications</string>
     <string name="in_android">Set in Android</string>
     <string name="website">Website</string>
+    <!-- Where the website is in this language; lang/build.py fills it in for the others. -->
+    <string name="website_page">en/</string>
     <string name="about">About Leporello</string>
     <string name="version">Version %1$s · Licences</string>
     <string name="leave_yes">Leave</string>

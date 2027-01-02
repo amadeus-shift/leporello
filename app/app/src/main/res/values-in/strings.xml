@@ -365,4 +365,5 @@
     <string name="own_in">Tambahkan “%1$s”?</string>
     <string name="own_in_why">Perangkat ini akan menjadi milikmu dan melihat semuanya. Konfirmasi hanya jika kamu sendiri sedang menambahkan perangkat sekarang.</string>
     <string name="almost_own">Konfirmasi perangkat ini di perangkatmu yang lain. Kamu boleh menutup aplikasi.</string>
+    <string name="website_page">id/</string>
 </resources>
