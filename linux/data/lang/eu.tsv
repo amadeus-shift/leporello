@@ -31,14 +31,15 @@ Info	Informazioa
 Rename	Aldatu izena
 Take Off This Device	Kendu gailu honetatik
 This frees {0}. The family keeps “{1}”, and you can get it back.	Horrek {0} askatuko ditu. Familiak “{1}” gordeko du, eta berreskuratu ahal izango duzu.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	Irudi {} desagertuko da guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} irudi desagertuko dira guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.
 Delete “{}” for Everybody?	“{}” guztientzat ezabatu?
+Pictures from others stay in the timeline.	Besteen argazkiak denbora-lerroan geratzen dira.
+Cancel	Utzi
+Only the Album	Albuma soilik
+Album and My Pictures	Albuma eta nire argazkiak
 More	Gehiago
 Done	Eginda
 Name of the Album	Albumaren izena
 Get “{}” Back?	“{}” berreskuratu?
-Cancel	Utzi
 Get It	Berreskuratu
 %-d %B %Y	%Y(e)ko %B %-d
 Still Empty	Hutsik oraindik

@@ -31,14 +31,15 @@ Info	Տեղեկություն
 Rename	Վերանվանել
 Take Off This Device	Հանել այս սարքից
 This frees {0}. The family keeps “{1}”, and you can get it back.	Կազատվի {0}։ «{1}»-ը կմնա ընտանիքում, և կարող ես հետ բերել։
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} նկար կանհետանա բոլորի մոտ։ Ադմինները կարող են 30 օրվա ընթացքում վերականգնել ալբոմը։
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} նկար կանհետանա բոլորի մոտ։ Ադմինները կարող են 30 օրվա ընթացքում վերականգնել ալբոմը։
 Delete “{}” for Everybody?	Ջնջե՞լ «{}»-ը բոլորի համար։
+Pictures from others stay in the timeline.	Մյուսների լուսանկարները մնում են ժամանակագրությունում։
+Cancel	Չեղարկել
+Only the Album	Միայն ալբոմը
+Album and My Pictures	Ալբոմը և իմ լուսանկարները
 More	Ավելին
 Done	Պատրաստ է
 Name of the Album	Ալբոմի անունը
 Get “{}” Back?	Վերադարձնե՞լ «{}»-ը։
-Cancel	Չեղարկել
 Get It	Ներբեռնել
 %-d %B %Y	%-d %B, %Y թ.
 Still Empty	Դեռ դատարկ է

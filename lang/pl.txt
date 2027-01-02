@@ -1,7 +1,6 @@
 photos	Zdjęcia
 albums	Albumy
 family	Rodzina
-trip	Podróż
 trip_end	Koniec: %1$s
 open	Otwórz
 close	Zamknij
@@ -88,7 +87,7 @@ share	Udostępnij
 delete	Usuń
 delete_why	Znikną u wszystkich w rodzinie.
 new_album	Nowy album
-new_album_what	Podróż lub okazja
+new_album_what	Podróż, uroczystość lub temat
 album_name	Nazwa albumu
 create_album	Utwórz album
 fits_date	Pasuje do daty
@@ -117,7 +116,6 @@ drop	Usuń z tego telefonu
 drop_what	Zwalnia %1$s
 drop_ask	Usunąć z tego telefonu?
 drop_why	Zwolni to %1$s. Rodzina zachowa „%2$s” i możesz go przywrócić.
-only_admin	Tylko jako administrator
 search	Szukaj
 search_hint	Album, miesiąc lub osoba
 remove_filter	Usuń filtr
@@ -209,7 +207,6 @@ new_device	%1$s ma nowe urządzenie
 new_device_why	Jeśli coś się nie zgadza, zapytaj.
 was_removed	%1$s usuwa: %2$s
 and	%1$s i %2$s
-make_trip	Zrobić z tego podróż?
 head	Główny administrator
 takeover	Prośba o przejęcie
 take_over	Zostań głównym administratorem
@@ -247,10 +244,6 @@ p_delete_ask.one	Usunąć %1$d zdjęcie u wszystkich?
 p_delete_ask.few	Usunąć %1$d zdjęcia u wszystkich?
 p_delete_ask.many	Usunąć %1$d zdjęć u wszystkich?
 p_delete_ask.other	Usunąć %1$d zdjęcia u wszystkich?
-p_delete_album_why.one	%1$d zdjęcie zniknie u wszystkich. Administratorzy mogą przywrócić album przez 30 dni.
-p_delete_album_why.few	%1$d zdjęcia znikną u wszystkich. Administratorzy mogą przywrócić album przez 30 dni.
-p_delete_album_why.many	%1$d zdjęć zniknie u wszystkich. Administratorzy mogą przywrócić album przez 30 dni.
-p_delete_album_why.other	%1$d zdjęcia zniknie u wszystkich. Administratorzy mogą przywrócić album przez 30 dni.
 p_devices.one	%1$d urządzenie
 p_devices.few	%1$d urządzenia
 p_devices.many	%1$d urządzeń
@@ -547,3 +540,10 @@ g_c1c100	Aktualizuj
 g_10814f	Trwa aktualizacja. Potem Leporello otworzy się ponownie.
 g_6982fd	Aktualizacja się nie udała
 g_a61ab1	Usuń z tego urządzenia
+make_album	Zrobić z tego album?
+give_up_why	Zdjęcia innych zostają na osi czasu.
+give_up	Tylko album
+give_up_own	Album i moje zdjęcia
+g_099d55	Zdjęcia innych zostają na osi czasu.
+g_704d52	Tylko album
+g_dec841	Album i moje zdjęcia

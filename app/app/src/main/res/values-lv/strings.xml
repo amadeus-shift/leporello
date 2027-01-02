@@ -4,7 +4,6 @@
     <string name="photos">Fotoattēli</string>
     <string name="albums">Albumi</string>
     <string name="family">Ģimene</string>
-    <string name="trip">Ceļojums</string>
     <string name="trip_end">Beigas: %1$s</string>
     <string name="open">Atvērt</string>
     <string name="close">Aizvērt</string>
@@ -91,7 +90,7 @@
     <string name="delete">Dzēst</string>
     <string name="delete_why">Tie pazudīs visiem ģimenē.</string>
     <string name="new_album">Jauns albums</string>
-    <string name="new_album_what">Ceļojums vai notikums</string>
+    <string name="new_album_what">Ceļojums, svētki vai temats</string>
     <string name="album_name">Albuma nosaukums</string>
     <string name="create_album">Izveidot albumu</string>
     <string name="fits_date">Atbilst datumam</string>
@@ -113,6 +112,9 @@
     <string name="done">Gatavs</string>
     <string name="more">Vairāk</string>
     <string name="rename">Pārdēvēt</string>
+    <string name="give_up_why">Citu attēli paliek laika skalā.</string>
+    <string name="give_up">Tikai albumu</string>
+    <string name="give_up_own">Albumu un manus attēlus</string>
     <string name="delete_album_ask">Dzēst “%1$s” visiem?</string>
     <string name="export">Eksportēt</string>
     <string name="export_what">Drukāšanai vai saglabāšanai</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Atbrīvos %1$s</string>
     <string name="drop_ask">Noņemt no šī tālruņa?</string>
     <string name="drop_why">Tas atbrīvos %1$s. Ģimene patur “%2$s”, un tu varēsi to atgūt.</string>
-    <string name="only_admin">Tikai administratoram</string>
     <string name="search">Meklēt</string>
     <string name="search_hint">Albums, mēnesis vai cilvēks</string>
     <string name="remove_filter">Noņemt filtru</string>
@@ -216,7 +217,7 @@
     <string name="new_device_why">Ja tas šķiet aizdomīgi, pajautā.</string>
     <string name="was_removed">%1$s izņēma: %2$s</string>
     <string name="and">%1$s un %2$s</string>
-    <string name="make_trip">Veidot no tā ceļojumu?</string>
+    <string name="make_album">Veidot no tā albumu?</string>
     <string name="head">Galvenais administrators</string>
     <string name="takeover">Pieprasīta pārņemšana</string>
     <string name="take_over">Kļūt par galveno administratoru</string>
@@ -259,11 +260,6 @@
         <item quantity="zero">Dzēst %1$d attēlu visiem?</item>
         <item quantity="one">Dzēst %1$d attēlu visiem?</item>
         <item quantity="other">Dzēst %1$d attēlus visiem?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="zero">%1$d attēlu pazudīs visiem. Administratori var atjaunot albumu 30 dienas.</item>
-        <item quantity="one">%1$d attēls pazudīs visiem. Administratori var atjaunot albumu 30 dienas.</item>
-        <item quantity="other">%1$d attēli pazudīs visiem. Administratori var atjaunot albumu 30 dienas.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="zero">%1$d ierīču</item>

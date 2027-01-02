@@ -4,7 +4,6 @@
     <string name="photos">ফটো</string>
     <string name="albums">এলবাম</string>
     <string name="family">পৰিয়াল</string>
-    <string name="trip">ভ্ৰমণ</string>
     <string name="trip_end">%1$sৰ শেষ</string>
     <string name="open">খোলক</string>
     <string name="close">বন্ধ কৰক</string>
@@ -91,7 +90,7 @@
     <string name="delete">মচক</string>
     <string name="delete_why">পৰিয়ালৰ সকলোৰে পৰা এইবোৰ নোহোৱা হ’ব।</string>
     <string name="new_album">নতুন এলবাম</string>
-    <string name="new_album_what">ভ্ৰমণ বা অনুষ্ঠান</string>
+    <string name="new_album_what">ভ্ৰমণ, উৎসৱ বা বিষয়</string>
     <string name="album_name">এলবামৰ নাম</string>
     <string name="create_album">এলবাম বনাওক</string>
     <string name="fits_date">তাৰিখৰ সৈতে মিলে</string>
@@ -113,6 +112,9 @@
     <string name="done">হৈ গ’ল</string>
     <string name="more">অধিক</string>
     <string name="rename">নাম সলনি কৰক</string>
+    <string name="give_up_why">আনৰ ছবিবোৰ টাইমলাইনত থাকিব।</string>
+    <string name="give_up">কেৱল এলবামটো</string>
+    <string name="give_up_own">এলবাম আৰু মোৰ ছবি</string>
     <string name="delete_album_ask">সকলোৰে বাবে “%1$s” মচিবনে?</string>
     <string name="export">এক্সপ’ৰ্ট কৰক</string>
     <string name="export_what">প্ৰিণ্ট কৰিবলৈ বা ৰাখি থবলৈ</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s ঠাই খালী হ’ব</string>
     <string name="drop_ask">এই ফোনৰ পৰা আঁতৰাবনে?</string>
     <string name="drop_why">ইয়াৰ ফলত %1$s ঠাই খালী হ’ব। পৰিয়ালৰ ওচৰত “%2$s” থাকিব, আপুনি আকৌ ঘূৰাই আনিব পাৰিব।</string>
-    <string name="only_admin">কেৱল এডমিন হিচাপে</string>
     <string name="search">সন্ধান কৰক</string>
     <string name="search_hint">এলবাম, মাহ বা ব্যক্তি</string>
     <string name="remove_filter">ফিল্টাৰ আঁতৰাওক</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">ভুল যেন লাগিলে সোধক।</string>
     <string name="was_removed">%1$sএ %2$sক আঁতৰাইছে</string>
     <string name="and">%1$s আৰু %2$s</string>
-    <string name="make_trip">ইয়াক এটা ভ্ৰমণ বনাবনে?</string>
+    <string name="make_album">ইয়াক এটা এলবাম বনাবনে?</string>
     <string name="head">মুখ্য এডমিন</string>
     <string name="takeover">দায়িত্ব লোৱাৰ অনুৰোধ আহিছে</string>
     <string name="take_over">মুখ্য এডমিন হওক</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">সকলোৰে বাবে %1$dখন ছবি মচিবনে?</item>
         <item quantity="other">সকলোৰে বাবে %1$dখন ছবি মচিবনে?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$dখন ছবি সকলোৰে পৰা নোহোৱা হ’ব। এডমিনসকলে ৩০ দিনলৈ এলবামটো ঘূৰাই আনিব পাৰিব।</item>
-        <item quantity="other">%1$dখন ছবি সকলোৰে পৰা নোহোৱা হ’ব। এডমিনসকলে ৩০ দিনলৈ এলবামটো ঘূৰাই আনিব পাৰিব।</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$dটা ডিভাইচ</item>

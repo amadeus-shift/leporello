@@ -3,7 +3,6 @@
     <string name="photos">Fotos</string>
     <string name="albums">Albums</string>
     <string name="family">Famiglia</string>
-    <string name="trip">Viadi</string>
     <string name="trip_end">Fin %1$s</string>
     <string name="open">Avrir</string>
     <string name="close">Serrar</string>
@@ -90,7 +89,7 @@
     <string name="delete">Stizzar</string>
     <string name="delete_why">Els svaneschan tar tut la famiglia.</string>
     <string name="new_album">Nov album</string>
-    <string name="new_album_what">Viadi u occurrenza</string>
+    <string name="new_album_what">Viadi, festa u tema</string>
     <string name="album_name">Num da l\'album</string>
     <string name="create_album">Crear l\'album</string>
     <string name="fits_date">Passa tar la data</string>
@@ -112,6 +111,9 @@
     <string name="done">Fatg</string>
     <string name="more">Dapli</string>
     <string name="rename">Renumnar</string>
+    <string name="give_up_why">Las fotos dals auters restan en la cronologia.</string>
+    <string name="give_up">Mo l’album</string>
+    <string name="give_up_own">L’album e mias fotos</string>
     <string name="delete_album_ask">Stizzar «%1$s» per tuts?</string>
     <string name="export">Exportar</string>
     <string name="export_what">Per stampar u conservar</string>
@@ -119,7 +121,6 @@
     <string name="drop_what">Libra %1$s</string>
     <string name="drop_ask">Prender dal telefonin?</string>
     <string name="drop_why">%1$s vegnan libers. La famiglia mantegna «%2$s» e ti pos chargiar el danovamain.</string>
-    <string name="only_admin">Mo sco Admin</string>
     <string name="search">Tschertgar</string>
     <string name="search_hint">Album, mais u persuna</string>
     <string name="remove_filter">Allontanar il filter</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Sche quai na constat betg, dumonda suenter.</string>
     <string name="was_removed">%1$s ha allontanà %2$s</string>
     <string name="and">%1$s e %2$s</string>
-    <string name="make_trip">Far in viadi londeror?</string>
+    <string name="make_album">Far in album londeror?</string>
     <string name="head">Admin principal</string>
     <string name="takeover">Surpigliada dumandada</string>
     <string name="take_over">Daventar Admin principal</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Stizzar %1$d maletg per tuts?</item>
         <item quantity="other">Stizzar %1$d maletgs per tuts?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d maletg svanescha tar tuts. Ils Admin pon recuperar l\'album durant 30 dis.</item>
-        <item quantity="other">%1$d maletgs svaneschan tar tuts. Ils Admin pon recuperar l\'album durant 30 dis.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d apparat</item>

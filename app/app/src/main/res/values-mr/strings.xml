@@ -4,7 +4,6 @@
     <string name="photos">फोटो</string>
     <string name="albums">अल्बम</string>
     <string name="family">कुटुंब</string>
-    <string name="trip">सहल</string>
     <string name="trip_end">%1$s चा शेवट</string>
     <string name="open">उघडा</string>
     <string name="close">बंद करा</string>
@@ -91,7 +90,7 @@
     <string name="delete">डिलीट करा</string>
     <string name="delete_why">कुटुंबातील सर्वांसाठी ती नाहीशी होतील.</string>
     <string name="new_album">नवीन अल्बम</string>
-    <string name="new_album_what">सहल किंवा प्रसंग</string>
+    <string name="new_album_what">सहल, समारंभ किंवा विषय</string>
     <string name="album_name">अल्बमचे नाव</string>
     <string name="create_album">अल्बम तयार करा</string>
     <string name="fits_date">तारखेशी जुळतो</string>
@@ -113,6 +112,9 @@
     <string name="done">झाले</string>
     <string name="more">आणखी</string>
     <string name="rename">नाव बदला</string>
+    <string name="give_up_why">इतरांचे फोटो टाइमलाइनमध्ये राहतात.</string>
+    <string name="give_up">फक्त अल्बम</string>
+    <string name="give_up_own">अल्बम आणि माझे फोटो</string>
     <string name="delete_album_ask">सर्वांसाठी “%1$s” डिलीट करायचा?</string>
     <string name="export">एक्स्पोर्ट करा</string>
     <string name="export_what">छापण्यासाठी किंवा जपून ठेवण्यासाठी</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s जागा मोकळी होईल</string>
     <string name="drop_ask">या फोनवरून काढायचा?</string>
     <string name="drop_why">यामुळे %1$s जागा मोकळी होईल. “%2$s” कुटुंबाकडे राहील आणि तुम्ही तो परत आणू शकता.</string>
-    <string name="only_admin">फक्त अ‍ॅडमिन म्हणून</string>
     <string name="search">शोधा</string>
     <string name="search_hint">अल्बम, महिना किंवा व्यक्ती</string>
     <string name="remove_filter">फिल्टर काढा</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">चुकीचे वाटल्यास विचारा.</string>
     <string name="was_removed">%1$s यांनी %2$s यांना काढले</string>
     <string name="and">%1$s आणि %2$s</string>
-    <string name="make_trip">याची सहल करायची?</string>
+    <string name="make_album">याचा अल्बम करायचा?</string>
     <string name="head">मुख्य अ‍ॅडमिन</string>
     <string name="takeover">जबाबदारी घेण्याची विनंती</string>
     <string name="take_over">मुख्य अ‍ॅडमिन व्हा</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">सर्वांसाठी %1$d चित्र डिलीट करायचे?</item>
         <item quantity="other">सर्वांसाठी %1$d चित्रे डिलीट करायची?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d चित्र सर्वांसाठी नाहीसे होईल. अ‍ॅडमिन 30 दिवसांपर्यंत अल्बम परत आणू शकतात.</item>
-        <item quantity="other">%1$d चित्रे सर्वांसाठी नाहीशी होतील. अ‍ॅडमिन 30 दिवसांपर्यंत अल्बम परत आणू शकतात.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d डिव्हाइस</item>

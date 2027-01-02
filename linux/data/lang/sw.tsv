@@ -31,14 +31,15 @@ Info	Maelezo
 Rename	Badilisha jina
 Take Off This Device	Ondoa kwenye kifaa hiki
 This frees {0}. The family keeps “{1}”, and you can get it back.	Hii inaweka wazi {0}. Familia inabaki na “{1}”, na unaweza kuirudisha.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	Picha {} itatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	Picha {} zitatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.
 Delete “{}” for Everybody?	Ufute “{}” kwa kila mtu?
+Pictures from others stay in the timeline.	Picha za wengine zinabaki kwenye mfuatano wa muda.
+Cancel	Ghairi
+Only the Album	Albamu tu
+Album and My Pictures	Albamu na picha zangu
 More	Zaidi
 Done	Imekamilika
 Name of the Album	Jina la albamu
 Get “{}” Back?	Urudishe “{}”?
-Cancel	Ghairi
 Get It	Rudisha
 %-d %B %Y	%-d %B %Y
 Still Empty	Bado tupu

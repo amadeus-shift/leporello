@@ -24,7 +24,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 
-/** Keeps the album in step while the phone charges. Android decides when and stops it after some minutes. */
+/** Looks after the album now and then, should Android have ended [Keeper]. Android decides when and stops it after some minutes. */
 class Sync : JobService() {
     private var work: Job? = null
 
@@ -32,7 +32,7 @@ class Sync : JobService() {
         val app = application as AlbumApp
         running = true
         work = CoroutineScope(Dispatchers.Default).launch {
-            app.node
+            Keeper.start(app, app.node)
             Update.look(app, alone = { app.visible == 0 })
             // On the charger there is time for many pictures. Otherwise only a short look, for comments and requests.
             delay(if (getSystemService(BatteryManager::class.java).isCharging) 9 * 60_000L else 150_000L)
@@ -58,7 +58,9 @@ class Sync : JobService() {
             if (!Prefs(context).background) return context.getSystemService(JobScheduler::class.java).cancel(1)
             val job = JobInfo.Builder(1, ComponentName(context, Sync::class.java)).setPeriodic(15 * 60_000L).setPersisted(true)
                 .setRequiredNetworkType(if (Prefs(context).mobileData) JobInfo.NETWORK_TYPE_ANY else JobInfo.NETWORK_TYPE_UNMETERED).build()
-            context.getSystemService(JobScheduler::class.java).schedule(job)
+            val jobs = context.getSystemService(JobScheduler::class.java)
+            // Planning it anew ends the one that is running, and that one may be why the app was started at all.
+            if (jobs.getPendingJob(1) != job) jobs.schedule(job)
         }
     }
 }

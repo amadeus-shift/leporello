@@ -31,14 +31,15 @@ Info	အချက်အလက်
 Rename	အမည်ပြောင်းရန်
 Take Off This Device	ဤစက်မှ ဖယ်ရန်
 This frees {0}. The family keeps “{1}”, and you can get it back.	{0} နေရာ ပြန်ရပါမည်။ “{1}” ကို မိသားစုက သိမ်းထားပြီး သင် ပြန်ယူနိုင်ပါသည်။
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	ပုံ {} ပုံ အားလုံးထံမှ ပျောက်ပါမည်။ အက်ဒမင်များက ရက် ၃၀ အတွင်း အယ်လ်ဘမ်ကို ပြန်ယူနိုင်သည်။
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	ပုံ {} ပုံ အားလုံးထံမှ ပျောက်ပါမည်။ အက်ဒမင်များက ရက် ၃၀ အတွင်း အယ်လ်ဘမ်ကို ပြန်ယူနိုင်သည်။
 Delete “{}” for Everybody?	“{}” ကို အားလုံးအတွက် ဖျက်မလား။
+Pictures from others stay in the timeline.	အခြားသူများ၏ ဓာတ်ပုံများသည် အချိန်စဉ်တွင် ဆက်ရှိနေမည်။
+Cancel	မလုပ်တော့ပါ
+Only the Album	အယ်လ်ဘမ်သာ
+Album and My Pictures	အယ်လ်ဘမ်နှင့် ကျွန်ုပ်၏ ဓာတ်ပုံများ
 More	နောက်ထပ်
 Done	ပြီးပြီ
 Name of the Album	အယ်လ်ဘမ်အမည်
 Get “{}” Back?	“{}” ကို ပြန်ယူမလား။
-Cancel	မလုပ်တော့ပါ
 Get It	ပြန်ယူရန်
 %-d %B %Y	%-d %B %Y
 Still Empty	ဗလာပဲ ရှိသေးသည်

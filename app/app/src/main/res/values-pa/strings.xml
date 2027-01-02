@@ -4,7 +4,6 @@
     <string name="photos">ਫ਼ੋਟੋਆਂ</string>
     <string name="albums">ਐਲਬਮਾਂ</string>
     <string name="family">ਪਰਿਵਾਰ</string>
-    <string name="trip">ਯਾਤਰਾ</string>
     <string name="trip_end">%1$s ਦਾ ਅੰਤ</string>
     <string name="open">ਖੋਲ੍ਹੋ</string>
     <string name="close">ਬੰਦ ਕਰੋ</string>
@@ -91,7 +90,7 @@
     <string name="delete">ਮਿਟਾਓ</string>
     <string name="delete_why">ਇਹ ਪਰਿਵਾਰ ਵਿੱਚ ਸਭ ਲਈ ਗ਼ਾਇਬ ਹੋ ਜਾਣਗੀਆਂ।</string>
     <string name="new_album">ਨਵੀਂ ਐਲਬਮ</string>
-    <string name="new_album_what">ਯਾਤਰਾ ਜਾਂ ਮੌਕਾ</string>
+    <string name="new_album_what">ਯਾਤਰਾ, ਜਸ਼ਨ ਜਾਂ ਵਿਸ਼ਾ</string>
     <string name="album_name">ਐਲਬਮ ਦਾ ਨਾਂ</string>
     <string name="create_album">ਐਲਬਮ ਬਣਾਓ</string>
     <string name="fits_date">ਤਾਰੀਖ਼ ਨਾਲ ਮਿਲਦੀ ਹੈ</string>
@@ -113,6 +112,9 @@
     <string name="done">ਹੋ ਗਿਆ</string>
     <string name="more">ਹੋਰ</string>
     <string name="rename">ਨਾਂ ਬਦਲੋ</string>
+    <string name="give_up_why">ਦੂਜਿਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਟਾਈਮਲਾਈਨ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।</string>
+    <string name="give_up">ਸਿਰਫ਼ ਐਲਬਮ</string>
+    <string name="give_up_own">ਐਲਬਮ ਅਤੇ ਮੇਰੀਆਂ ਤਸਵੀਰਾਂ</string>
     <string name="delete_album_ask">ਸਭ ਲਈ “%1$s” ਮਿਟਾਉਣੀ ਹੈ?</string>
     <string name="export">ਐਕਸਪੋਰਟ ਕਰੋ</string>
     <string name="export_what">ਛਾਪਣ ਜਾਂ ਸਾਂਭ ਰੱਖਣ ਲਈ</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s ਥਾਂ ਖਾਲੀ ਹੋਵੇਗੀ</string>
     <string name="drop_ask">ਇਸ ਫ਼ੋਨ ਤੋਂ ਹਟਾਉਣੀ ਹੈ?</string>
     <string name="drop_why">ਇਸ ਨਾਲ %1$s ਥਾਂ ਖਾਲੀ ਹੋਵੇਗੀ। ਪਰਿਵਾਰ ਕੋਲ “%2$s” ਰਹੇਗੀ ਤੇ ਤੁਸੀਂ ਇਸ ਨੂੰ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹੋ।</string>
-    <string name="only_admin">ਸਿਰਫ਼ ਐਡਮਿਨ ਵਜੋਂ</string>
     <string name="search">ਖੋਜੋ</string>
     <string name="search_hint">ਐਲਬਮ, ਮਹੀਨਾ ਜਾਂ ਵਿਅਕਤੀ</string>
     <string name="remove_filter">ਫਿਲਟਰ ਹਟਾਓ</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">ਜੇ ਗ਼ਲਤ ਲੱਗੇ ਤਾਂ ਪੁੱਛੋ।</string>
     <string name="was_removed">%1$s ਨੇ %2$s ਨੂੰ ਹਟਾਇਆ</string>
     <string name="and">%1$s ਤੇ %2$s</string>
-    <string name="make_trip">ਇਸ ਦੀ ਯਾਤਰਾ ਬਣਾਉਣੀ ਹੈ?</string>
+    <string name="make_album">ਇਸ ਦੀ ਐਲਬਮ ਬਣਾਉਣੀ ਹੈ?</string>
     <string name="head">ਮੁੱਖ ਐਡਮਿਨ</string>
     <string name="takeover">ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਣ ਦੀ ਬੇਨਤੀ ਆਈ</string>
     <string name="take_over">ਮੁੱਖ ਐਡਮਿਨ ਬਣੋ</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">ਸਭ ਲਈ %1$d ਤਸਵੀਰ ਮਿਟਾਉਣੀ ਹੈ?</item>
         <item quantity="other">ਸਭ ਲਈ %1$d ਤਸਵੀਰਾਂ ਮਿਟਾਉਣੀਆਂ ਹਨ?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d ਤਸਵੀਰ ਸਭ ਲਈ ਗ਼ਾਇਬ ਹੋ ਜਾਵੇਗੀ। ਐਡਮਿਨ 30 ਦਿਨਾਂ ਤੱਕ ਐਲਬਮ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹਨ।</item>
-        <item quantity="other">%1$d ਤਸਵੀਰਾਂ ਸਭ ਲਈ ਗ਼ਾਇਬ ਹੋ ਜਾਣਗੀਆਂ। ਐਡਮਿਨ 30 ਦਿਨਾਂ ਤੱਕ ਐਲਬਮ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹਨ।</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d ਡਿਵਾਈਸ</item>

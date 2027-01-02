@@ -38,6 +38,28 @@ pub struct Talk {
     purpose: Cell<Purpose>,
     picture: Cell<i64>,
     now: RefCell<String>,
+    /// Lies over the picture. What somebody else chose flies by here.
+    pub stage: gtk::Box,
+    playing: Cell<bool>,
+}
+
+/// Which reactions have been played, one per line, also after a restart.
+fn played() -> std::path::PathBuf {
+    glib::user_data_dir().join("leporello-cheered")
+}
+
+/// What the others chose: on which comment or the picture itself, the emoji, and who. Names are all there is.
+fn cheers(comments: &[CommentView], reactions: &[ReactionView], me: &str) -> Vec<(i64, String, String)> {
+    let of = |on: i64, all: &[ReactionView]| -> Vec<(i64, String, String)> {
+        all.iter().flat_map(|r| {
+            let mut by = r.by.clone();
+            if let Some(at) = by.iter().position(|n| r.mine && n == me) {
+                by.remove(at);
+            }
+            by.into_iter().map(move |name| (on, r.emoji.clone(), name))
+        }).collect()
+    };
+    of(0, reactions).into_iter().chain(comments.iter().flat_map(|c| of(c.id, &c.reactions))).collect()
 }
 
 fn names(reactions: &[ReactionView]) -> String {
@@ -96,6 +118,7 @@ impl Talk {
         whole.add_bottom_bar(&bottom);
         let talk = Rc::new(Self {
             whole, entry, core: core.clone(), window: window.clone(), toasts: toasts.clone(), faces, list, feelings, send, about, what, purpose: Cell::default(), picture: Cell::default(), now: RefCell::default(),
+            stage: gtk::Box::builder().halign(gtk::Align::Center).valign(gtk::Align::Center).can_target(false).build(), playing: Cell::default(),
         });
         // Enter sends, Shift+Enter begins a new line.
         let keys = gtk::EventControllerKey::new();
@@ -141,7 +164,67 @@ impl Talk {
         let Ok((comments, reactions)) = self.core.run(move |a| Ok((a.comments(picture), a.reactions(picture)))).await else { return };
         if self.picture.get() == picture {
             self.show(picture, &comments, &reactions);
+            self.cheer(picture, &comments, &reactions).await;
         }
+    }
+
+    /// Each reaction of somebody else flies by once: at once while the picture is open, otherwise the next time it is.
+    async fn cheer(self: &Rc<Self>, picture: i64, comments: &[CommentView], reactions: &[ReactionView]) {
+        // Most pictures have none, and then there is nothing to remember either.
+        let before = std::fs::read_to_string(played()).unwrap_or_default();
+        let here = format!("{picture} ");
+        if self.playing.get() || reactions.is_empty() && comments.iter().all(|c| c.reactions.is_empty()) && !before.lines().any(|l| l.starts_with(&here)) {
+            return;
+        }
+        let Ok(view) = self.core.view().await else { return };
+        let me = view.people.iter().find(|p| p.id == view.me).map(|p| p.name.clone()).unwrap_or_default();
+        let all: Vec<_> = cheers(comments, reactions, &me).into_iter().map(|c| (format!("{here}{} {} {}", c.0, c.1, c.2), c)).collect();
+        let fresh: Vec<_> = all.iter().filter(|(line, _)| !before.lines().any(|l| l == line)).collect();
+        // What was taken back may come again.
+        let now: String = before.lines().filter(|l| !l.starts_with(&here)).chain(all.iter().map(|(line, _)| line.as_str())).flat_map(|l| [l, "\n"]).collect();
+        if now != before {
+            if let Err(e) = std::fs::write(played(), now) {
+                // Otherwise it would play again and again.
+                return eprintln!("could not note the reactions: {e}");
+            }
+        }
+        let few = fresh.len().saturating_sub(3);
+        let faces: Vec<_> = fresh.into_iter().skip(few).map(|(_, (_, emoji, name))| {
+            let id = view.people.iter().find(|p| p.name == *name).map(|p| p.id);
+            (emoji.clone(), name.clone(), id.and_then(|id| self.core.face(id)))
+        }).collect();
+        if faces.is_empty() || self.playing.replace(true) {
+            return;
+        }
+        glib::spawn_future_local(glib::clone!(#[strong(rename_to = talk)] self, async move {
+            // The picture comes first.
+            glib::timeout_future(std::time::Duration::from_millis(900)).await;
+            for (emoji, name, face) in faces {
+                if talk.picture.get() != picture {
+                    break;
+                }
+                let large = gtk::Label::builder().label(&emoji).build();
+                large.add_css_class("cheer-emoji");
+                let avatar = adw::Avatar::builder().size(64).text(&name).show_initials(true).halign(gtk::Align::End).valign(gtk::Align::End).build();
+                avatar.set_custom_image(face.as_ref());
+                let main = gtk::Overlay::builder().child(&large).halign(gtk::Align::Center).valign(gtk::Align::Center).build();
+                main.add_overlay(&avatar);
+                main.add_css_class("cheer");
+                // Large enough for the way up.
+                let over = gtk::Overlay::builder().child(&gtk::Box::builder().width_request(360).height_request(480).build()).build();
+                for i in 0..6 {
+                    let small = gtk::Label::builder().label(&emoji).halign(gtk::Align::Center).valign(gtk::Align::Center).build();
+                    small.add_css_class("rise");
+                    small.add_css_class(&format!("rise-{i}"));
+                    over.add_overlay(&small);
+                }
+                over.add_overlay(&main);
+                talk.stage.append(&over);
+                glib::timeout_future(std::time::Duration::from_millis(2_400)).await;
+                talk.stage.remove(&over);
+            }
+            talk.playing.set(false);
+        }));
     }
 
     fn act(self: &Rc<Self>, what: impl FnOnce(&family_album_node::Album) -> Result<(), family_album_node::Failure> + Send + 'static) {
@@ -301,5 +384,16 @@ impl Talk {
             }
             talk.look(talk.picture.get()).await;
         }));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_what_others_chose() {
+        let all = [ReactionView { emoji: "❤️".into(), by: vec!["Mama".into(), "Papa".into()], mine: true }, ReactionView { emoji: "🎉".into(), by: vec!["Lina".into()], mine: false }];
+        assert_eq!(cheers(&[], &all, "Mama"), [(0, "❤️".to_string(), "Papa".to_string()), (0, "🎉".to_string(), "Lina".to_string())]);
     }
 }

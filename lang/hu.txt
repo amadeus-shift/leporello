@@ -1,7 +1,6 @@
 photos	Fotók
 albums	Albumok
 family	Család
-trip	Utazás
 trip_end	Vége: %1$s
 open	Megnyitás
 close	Bezárás
@@ -88,7 +87,7 @@ share	Megosztás
 delete	Törlés
 delete_why	Eltűnnek mindenkinél a családban.
 new_album	Új album
-new_album_what	Utazás vagy alkalom
+new_album_what	Utazás, ünnep vagy téma
 album_name	Az album neve
 create_album	Album létrehozása
 fits_date	Illik a dátumhoz
@@ -117,7 +116,6 @@ drop	Levétel erről a telefonról
 drop_what	Felszabadít: %1$s
 drop_ask	Leveszed erről a telefonról?
 drop_why	Ez %1$s helyet szabadít fel. A család megtartja („%2$s”), és visszahozhatod.
-only_admin	Csak adminként
 search	Keresés
 search_hint	Album, hónap vagy személy
 remove_filter	Szűrő törlése
@@ -207,7 +205,6 @@ new_device	%1$s új eszközt használ
 new_device_why	Ha ez furcsának tűnik, kérdezz rá.
 was_removed	%1$s eltávolította: %2$s
 and	%1$s és %2$s
-make_trip	Legyen belőle utazás?
 head	Főadmin
 takeover	Átvételt kértek
 take_over	Legyek főadmin
@@ -233,8 +230,6 @@ p_add.one	%1$d kép hozzáadása
 p_add.other	%1$d kép hozzáadása
 p_delete_ask.one	Törölsz %1$d képet mindenkinél?
 p_delete_ask.other	Törölsz %1$d képet mindenkinél?
-p_delete_album_why.one	%1$d kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.
-p_delete_album_why.other	%1$d kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.
 p_devices.one	%1$d eszköz
 p_devices.other	%1$d eszköz
 p_gone_in.one	%1$d nap múlva végleg eltűnik
@@ -503,3 +498,10 @@ g_c1c100	Frissítés
 g_10814f	Frissítés folyamatban. Utána a Leporello újra megnyílik.
 g_6982fd	A frissítés nem sikerült
 g_a61ab1	Levétel erről az eszközről
+make_album	Legyen belőle album?
+give_up_why	Mások képei az idővonalon maradnak.
+give_up	Csak az albumot
+give_up_own	Az albumot és a képeimet
+g_099d55	Mások képei az idővonalon maradnak.
+g_704d52	Csak az albumot
+g_dec841	Az albumot és a képeimet

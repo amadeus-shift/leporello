@@ -160,6 +160,10 @@ pub struct AlbumView {
     pub cover: Option<i64>,
     pub texts: Vec<TextView>,
     pub place: Whereabouts,
+    /// This person made it, or is an admin.
+    pub may_delete: bool,
+    /// So many pictures in it are theirs.
+    pub own: u32,
     /// Milliseconds since 1970; in the bin since then.
     pub deleted: Option<i64>,
 }
@@ -697,9 +701,15 @@ impl Album {
         self.say_to(&engine, family::Fact::Title { album, title })
     }
 
-    pub fn delete_album(&self, album: i64) -> Result<()> {
+    /// The pictures stay in the timeline. With `own` this person takes theirs away as well, never those of others.
+    pub fn delete_album(&self, album: i64, own: bool) -> Result<()> {
         let (engine, album) = self.album(album)?;
-        self.say_to(&engine, family::Fact::DeleteAlbum { album })
+        if own {
+            for picture in engine.see(|s| own_pictures(s, &album)) {
+                self.run(engine.say_in(&album, album::Fact::Delete { picture }))?;
+            }
+        }
+        self.say_to(&engine, family::Fact::GiveUp { album })
     }
 
     pub fn restore_album(&self, album: i64) -> Result<()> {
@@ -1239,7 +1249,7 @@ fn view(s: &State) -> (View, Index) {
                 id: short as u64,
                 day: taken.div_euclid(86_400) as i32,
                 second: taken.rem_euclid(86_400) as u32,
-                album: album.year.is_none().then_some(id(&album.id) as u64),
+                album: (album.year.is_none() && !loose(s, album)).then_some(id(&album.id) as u64),
             });
         }
     }
@@ -1326,7 +1336,7 @@ fn view(s: &State) -> (View, Index) {
         .map(|(agent, d)| DeviceView { id: id(agent), this: Some(*agent) == s.device(), since: d.since / 1000 })
         .collect();
     devices.sort_by_key(|d| (!d.this, d.since));
-    let albums = family.albums.values().map(|a| album_view(s, a, &my)).collect();
+    let albums = family.albums.values().filter(|a| a.deleted.is_some() || !loose(s, a)).map(|a| album_view(s, a, &my)).collect();
     let news = family.news.iter().filter(|(time, _)| s.is_news(*time)).filter_map(|(_, news)| match news {
         News::Joined(p) if *p != my => Some(NewsView::Joined { name: name(s, p), invited_by: family.people.get(p).and_then(|p| p.invited_by).map(|by| name(s, &by)) }),
         News::NewDevice(p) if *p != my => Some(NewsView::NewDevice { name: name(s, p) }),
@@ -1373,8 +1383,20 @@ fn album_view(s: &State, a: &family::Album, my: &Hash) -> AlbumView {
             None if place.is_some_and(|p| p.dropping) => Whereabouts::Leaving,
             None => Whereabouts::Here,
         },
+        may_delete: a.year.is_none() && (a.by == *my || s.family.admin(my)),
+        own: own_pictures(s, &a.id).len() as u32,
         deleted: a.deleted.map(|t| t / 1000),
     }
+}
+
+fn own_pictures(s: &State, album: &AlbumId) -> Vec<Hash> {
+    let me = s.me().unwrap_or_default();
+    s.album(album).into_iter().flat_map(|a| &a.pictures).filter(|(_, p)| p.by == me).map(|(hash, _)| *hash).collect()
+}
+
+/// Given up. One that is not on this device stays, or nobody could get it back.
+fn loose(s: &State, album: &family::Album) -> bool {
+    album.loose && s.saved.albums.get(&album.id).is_none_or(|p| p.dropped.is_none())
 }
 
 #[cfg(test)]

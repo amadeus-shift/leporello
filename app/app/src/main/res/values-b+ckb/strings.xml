@@ -4,7 +4,6 @@
     <string name="photos">وێنەکان</string>
     <string name="albums">ئەلبوومەکان</string>
     <string name="family">خێزان</string>
-    <string name="trip">گەشت</string>
     <string name="trip_end">کۆتایی %1$s</string>
     <string name="open">کردنەوە</string>
     <string name="close">داخستن</string>
@@ -91,7 +90,7 @@
     <string name="delete">سڕینەوە</string>
     <string name="delete_why">بۆ هەموو کەسێکی خێزان نامێنن.</string>
     <string name="new_album">ئەلبوومی نوێ</string>
-    <string name="new_album_what">گەشت یان بۆنە</string>
+    <string name="new_album_what">گەشت، ئاهەنگ یان بابەت</string>
     <string name="album_name">ناوی ئەلبووم</string>
     <string name="create_album">ئەلبووم دروست بکە</string>
     <string name="fits_date">لەگەڵ بەروارەکە دەگونجێت</string>
@@ -113,6 +112,9 @@
     <string name="done">تەواو</string>
     <string name="more">زیاتر</string>
     <string name="rename">ناو بگۆڕە</string>
+    <string name="give_up_why">وێنەکانی ئەوانی تر لە هێڵی کاتدا دەمێننەوە.</string>
+    <string name="give_up">تەنها ئەلبوومەکە</string>
+    <string name="give_up_own">ئەلبووم و وێنەکانم</string>
     <string name="delete_album_ask">«%1$s» بۆ هەمووان بسڕێتەوە؟</string>
     <string name="export">هەناردەکردن</string>
     <string name="export_what">بۆ چاپکردن یان هەڵگرتن</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s بەتاڵ دەکات</string>
     <string name="drop_ask">لەم مۆبایلە لاببرێت؟</string>
     <string name="drop_why">ئەمە %1$s بەتاڵ دەکات. خێزان «%2$s» دەهێڵێتەوە و دەتوانیت بیهێنیتەوە.</string>
-    <string name="only_admin">تەنها وەک بەڕێوەبەر</string>
     <string name="search">گەڕان</string>
     <string name="search_hint">ئەلبووم، مانگ یان کەس</string>
     <string name="remove_filter">پاڵاوتن لابە</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">ئەگەر هەڵە دەرکەوت، بپرسە.</string>
     <string name="was_removed">%1$s، %2$sی لابرد</string>
     <string name="and">%1$s و %2$s</string>
-    <string name="make_trip">بیکەین بە گەشت؟</string>
+    <string name="make_album">بیکەین بە ئەلبووم؟</string>
     <string name="head">سەرۆکی بەڕێوەبەران</string>
     <string name="takeover">داوای وەرگرتنی ڕۆڵ کراوە</string>
     <string name="take_over">ببە بە سەرۆکی بەڕێوەبەران</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d وێنە بۆ هەمووان بسڕێتەوە؟</item>
         <item quantity="other">%1$d وێنە بۆ هەمووان بسڕێنەوە؟</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d وێنە بۆ هەمووان نامێنێت. بەڕێوەبەرەکان دەتوانن تا ٣٠ ڕۆژ ئەلبوومەکە بگەڕێننەوە.</item>
-        <item quantity="other">%1$d وێنە بۆ هەمووان نامێنن. بەڕێوەبەرەکان دەتوانن تا ٣٠ ڕۆژ ئەلبوومەکە بگەڕێننەوە.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d ئامێر</item>

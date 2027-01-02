@@ -1,7 +1,6 @@
 photos	Fotoğraflar
 albums	Albümler
 family	Aile
-trip	Gezi
 trip_end	%1$s sonu
 open	Aç
 close	Kapat
@@ -88,7 +87,7 @@ share	Paylaş
 delete	Sil
 delete_why	Ailedeki herkes için kaybolur.
 new_album	Yeni albüm
-new_album_what	Gezi veya özel gün
+new_album_what	Gezi, kutlama veya konu
 album_name	Albüm adı
 create_album	Albüm oluştur
 fits_date	Tarihe uyuyor
@@ -117,7 +116,6 @@ drop	Telefondan kaldır
 drop_what	%1$s yer açar
 drop_ask	Bu telefondan kaldırılsın mı?
 drop_why	%1$s yer açılır. Aile “%2$s” albümünü saklar, geri getirebilirsiniz.
-only_admin	Yalnızca yönetici olarak
 search	Ara
 search_hint	Albüm, ay veya kişi
 remove_filter	Filtreyi kaldır
@@ -207,7 +205,6 @@ new_device	%1$s yeni bir cihaz kullanıyor
 new_device_why	Size tuhaf geliyorsa sorun.
 was_removed	%1$s, %2$s kişisini çıkardı
 and	%1$s ve %2$s
-make_trip	Bundan bir gezi yapılsın mı?
 head	Baş yönetici
 takeover	Devralma istendi
 take_over	Baş yönetici ol
@@ -233,8 +230,6 @@ p_add.one	%1$d resim ekle
 p_add.other	%1$d resim ekle
 p_delete_ask.one	%1$d resim herkes için silinsin mi?
 p_delete_ask.other	%1$d resim herkes için silinsin mi?
-p_delete_album_why.one	%1$d resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.
-p_delete_album_why.other	%1$d resim herkes için kaybolur. Yöneticiler albümü 30 gün içinde geri getirebilir.
 p_devices.one	%1$d cihaz
 p_devices.other	%1$d cihaz
 p_gone_in.one	%1$d gün sonra kalıcı olarak silinir
@@ -503,3 +498,10 @@ g_c1c100	Güncelle
 g_10814f	Güncelleniyor. Ardından Leporello yeniden açılır.
 g_6982fd	Güncelleme olmadı
 g_a61ab1	Bu cihazdan kaldır
+make_album	Bundan bir albüm yapılsın mı?
+give_up_why	Başkalarının fotoğrafları zaman çizelgesinde kalır.
+give_up	Yalnızca albüm
+give_up_own	Albüm ve fotoğraflarım
+g_099d55	Başkalarının fotoğrafları zaman çizelgesinde kalır.
+g_704d52	Yalnızca albüm
+g_dec841	Albüm ve fotoğraflarım

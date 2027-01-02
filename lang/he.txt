@@ -1,7 +1,6 @@
 photos	תמונות
 albums	אלבומים
 family	משפחה
-trip	טיול
 trip_end	סוף %1$s
 open	פתיחה
 close	סגירה
@@ -88,7 +87,7 @@ share	שיתוף
 delete	מחיקה
 delete_why	הן ייעלמו אצל כל המשפחה.
 new_album	אלבום חדש
-new_album_what	טיול או אירוע
+new_album_what	טיול, חגיגה או נושא
 album_name	שם האלבום
 create_album	יצירת אלבום
 fits_date	מתאים לתאריך
@@ -117,7 +116,6 @@ drop	הסרה מהטלפון הזה
 drop_what	מפנה %1$s
 drop_ask	להסיר מהטלפון הזה?
 drop_why	זה יפנה %1$s. המשפחה שומרת את ”%2$s”, ואפשר להחזיר אותו.
-only_admin	למנהלים בלבד
 search	חיפוש
 search_hint	אלבום, חודש או אדם
 remove_filter	הסרת המסנן
@@ -208,7 +206,6 @@ new_device	יש ל%1$s מכשיר חדש
 new_device_why	אם זה נראה לא נכון, כדאי לשאול.
 was_removed	%1$s הסיר את %2$s
 and	%1$s ו־%2$s
-make_trip	להפוך את זה לטיול?
 head	מנהל ראשי
 takeover	התקבלה בקשה להחלפה
 take_over	להפוך למנהל ראשי
@@ -240,9 +237,6 @@ p_add.other	הוספת %1$d תמונות
 p_delete_ask.one	למחוק תמונה אחת עבור כולם?
 p_delete_ask.two	למחוק שתי תמונות עבור כולם?
 p_delete_ask.other	למחוק %1$d תמונות עבור כולם?
-p_delete_album_why.one	תמונה אחת תיעלם אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.
-p_delete_album_why.two	שתי תמונות ייעלמו אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.
-p_delete_album_why.other	%1$d תמונות ייעלמו אצל כולם. מנהלים יכולים להחזיר את האלבום במשך 30 יום.
 p_devices.one	מכשיר אחד
 p_devices.two	שני מכשירים
 p_devices.other	%1$d מכשירים
@@ -525,3 +519,10 @@ g_c1c100	עדכון
 g_10814f	מתעדכן. לאחר מכן Leporello ייפתח מחדש.
 g_6982fd	העדכון לא הצליח
 g_a61ab1	הסרה מהמכשיר הזה
+make_album	להפוך את זה לאלבום?
+give_up_why	התמונות של האחרים נשארות בציר הזמן.
+give_up	רק האלבום
+give_up_own	האלבום והתמונות שלי
+g_099d55	התמונות של האחרים נשארות בציר הזמן.
+g_704d52	רק האלבום
+g_dec841	האלבום והתמונות שלי

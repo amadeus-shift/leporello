@@ -4,7 +4,6 @@
     <string name="photos">படங்கள்</string>
     <string name="albums">ஆல்பங்கள்</string>
     <string name="family">குடும்பம்</string>
-    <string name="trip">பயணம்</string>
     <string name="trip_end">%1$s முடிவு</string>
     <string name="open">திற</string>
     <string name="close">மூடு</string>
@@ -91,7 +90,7 @@
     <string name="delete">நீக்கு</string>
     <string name="delete_why">இவை குடும்பத்தில் எல்லோருக்கும் மறைந்துவிடும்.</string>
     <string name="new_album">புதிய ஆல்பம்</string>
-    <string name="new_album_what">பயணம் அல்லது விசேஷம்</string>
+    <string name="new_album_what">பயணம், விழா அல்லது கருப்பொருள்</string>
     <string name="album_name">ஆல்பத்தின் பெயர்</string>
     <string name="create_album">ஆல்பம் உருவாக்கு</string>
     <string name="fits_date">தேதிக்குப் பொருந்துவது</string>
@@ -113,6 +112,9 @@
     <string name="done">முடிந்தது</string>
     <string name="more">மேலும்</string>
     <string name="rename">பெயர் மாற்று</string>
+    <string name="give_up_why">மற்றவர்களின் படங்கள் காலவரிசையில் இருக்கும்.</string>
+    <string name="give_up">ஆல்பம் மட்டும்</string>
+    <string name="give_up_own">ஆல்பமும் என் படங்களும்</string>
     <string name="delete_album_ask">“%1$s”-ஐ எல்லோருக்கும் நீக்கவா?</string>
     <string name="export">ஏற்றுமதி</string>
     <string name="export_what">அச்சிட அல்லது வைத்துக்கொள்ள</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s இடம் கிடைக்கும்</string>
     <string name="drop_ask">இந்த ஃபோனிலிருந்து எடுக்கவா?</string>
     <string name="drop_why">இதனால் %1$s இடம் கிடைக்கும். “%2$s” குடும்பத்திடம் இருக்கும், நீங்கள் திரும்பப் பெறலாம்.</string>
-    <string name="only_admin">நிர்வாகிக்கு மட்டும்</string>
     <string name="search">தேடு</string>
     <string name="search_hint">ஆல்பம், மாதம் அல்லது நபர்</string>
     <string name="remove_filter">வடிகட்டியை அகற்று</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">தவறாகத் தோன்றினால், கேளுங்கள்.</string>
     <string name="was_removed">%1$s, %2$s-ஐ அகற்றினார்</string>
     <string name="and">%1$s மற்றும் %2$s</string>
-    <string name="make_trip">இதைப் பயணமாக்கவா?</string>
+    <string name="make_album">இதை ஆல்பமாக்கவா?</string>
     <string name="head">தலைமை நிர்வாகி</string>
     <string name="takeover">பொறுப்பேற்புக் கோரிக்கை</string>
     <string name="take_over">தலைமை நிர்வாகியாகு</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d படத்தை எல்லோருக்கும் நீக்கவா?</item>
         <item quantity="other">%1$d படங்களை எல்லோருக்கும் நீக்கவா?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d படம் எல்லோருக்கும் மறையும். நிர்வாகிகள் 30 நாட்களுக்குள் ஆல்பத்தை மீட்கலாம்.</item>
-        <item quantity="other">%1$d படங்கள் எல்லோருக்கும் மறையும். நிர்வாகிகள் 30 நாட்களுக்குள் ஆல்பத்தை மீட்கலாம்.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d சாதனம்</item>

@@ -145,7 +145,7 @@ class SampleNode : Node {
     }
 
     override fun rename(album: Long, title: String) = change(album) { it.copy(title = title) }
-    override fun delete(album: Long) = change(album) { it.copy(deleted = Instant.now()) }
+    override fun delete(album: Long, own: Boolean) = change(album) { it.copy(deleted = Instant.now()) }
     override fun restore(album: Long) = change(album) { it.copy(deleted = null) }
     override fun drop(album: Long) = change(album) { it.copy(leaving = true) }
     override fun fetch(album: Long) = change(album) { it.copy(away = null) }

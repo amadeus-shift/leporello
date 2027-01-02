@@ -137,7 +137,9 @@ fun Viewer(screen: Screen.Viewer, photos: List<Photo>, albums: List<Album>, fami
         }
     }
     val album = albumOf[photo.id]
-    if (comments) Comments(photo, node) { comments = false }
+    // With the comments open it flies above them, that is a window of its own.
+    if (!comments) Cheers(photo, family, node, Modifier.fillMaxSize())
+    if (comments) Comments(photo, family, node) { comments = false }
     if (info) Sheet(null, { info = false }) {
         Facts(photo, album)
         WhoHas(photo, family, node)

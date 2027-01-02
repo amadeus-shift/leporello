@@ -4,7 +4,6 @@
     <string name="photos">Foton</string>
     <string name="albums">Album</string>
     <string name="family">Familj</string>
-    <string name="trip">Resa</string>
     <string name="trip_end">Slut på %1$s</string>
     <string name="open">Öppna</string>
     <string name="close">Stäng</string>
@@ -91,7 +90,7 @@
     <string name="delete">Radera</string>
     <string name="delete_why">De försvinner för alla i familjen.</string>
     <string name="new_album">Nytt album</string>
-    <string name="new_album_what">Resa eller tillfälle</string>
+    <string name="new_album_what">Resa, fest eller tema</string>
     <string name="album_name">Albumets namn</string>
     <string name="create_album">Skapa album</string>
     <string name="fits_date">Passar datumet</string>
@@ -113,6 +112,9 @@
     <string name="done">Klar</string>
     <string name="more">Mer</string>
     <string name="rename">Byt namn</string>
+    <string name="give_up_why">De andras bilder blir kvar på tidslinjen.</string>
+    <string name="give_up">Bara albumet</string>
+    <string name="give_up_own">Albumet och mina bilder</string>
     <string name="delete_album_ask">Radera ”%1$s” för alla?</string>
     <string name="export">Exportera</string>
     <string name="export_what">Att skriva ut eller spara</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Frigör %1$s</string>
     <string name="drop_ask">Ta bort från den här telefonen?</string>
     <string name="drop_why">Det frigör %1$s. Familjen behåller ”%2$s” och du kan hämta tillbaka det.</string>
-    <string name="only_admin">Bara som administratör</string>
     <string name="search">Sök</string>
     <string name="search_hint">Album, månad eller person</string>
     <string name="remove_filter">Ta bort filtret</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Fråga om det verkar fel.</string>
     <string name="was_removed">%1$s har tagit bort %2$s</string>
     <string name="and">%1$s och %2$s</string>
-    <string name="make_trip">Göra det till en resa?</string>
+    <string name="make_album">Göra det till ett album?</string>
     <string name="head">Huvudadministratör</string>
     <string name="takeover">Övertagande begärt</string>
     <string name="take_over">Bli huvudadministratör</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Radera %1$d bild för alla?</item>
         <item quantity="other">Radera %1$d bilder för alla?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d bild försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.</item>
-        <item quantity="other">%1$d bilder försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d enhet</item>

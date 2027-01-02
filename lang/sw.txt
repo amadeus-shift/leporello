@@ -1,7 +1,6 @@
 photos	Picha
 albums	Albamu
 family	Familia
-trip	Safari
 trip_end	Mwisho wa %1$s
 open	Fungua
 close	Funga
@@ -88,7 +87,7 @@ share	Shiriki
 delete	Futa
 delete_why	Zitatoweka kwa kila mtu katika familia.
 new_album	Albamu mpya
-new_album_what	Safari au tukio
+new_album_what	Safari, sherehe au mada
 album_name	Jina la albamu
 create_album	Unda albamu
 fits_date	Inalingana na tarehe
@@ -117,7 +116,6 @@ drop	Ondoa kwenye simu hii
 drop_what	Inaweka wazi %1$s
 drop_ask	Uondoe kwenye simu hii?
 drop_why	Hii inaweka wazi %1$s. Familia inabaki na “%2$s”, na unaweza kuirudisha.
-only_admin	Msimamizi tu
 search	Tafuta
 search_hint	Albamu, mwezi au mtu
 remove_filter	Ondoa kichujio
@@ -207,7 +205,6 @@ new_device	%1$s ana kifaa kipya
 new_device_why	Ikionekana si sahihi, uliza.
 was_removed	%1$s amemwondoa %2$s
 and	%1$s na %2$s
-make_trip	Uifanye safari?
 head	Msimamizi mkuu
 takeover	Ombi la kuchukua nafasi
 take_over	Kuwa msimamizi mkuu
@@ -233,8 +230,6 @@ p_add.one	Ongeza picha %1$d
 p_add.other	Ongeza picha %1$d
 p_delete_ask.one	Ufute picha %1$d kwa wote?
 p_delete_ask.other	Ufute picha %1$d kwa wote?
-p_delete_album_why.one	Picha %1$d itatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.
-p_delete_album_why.other	Picha %1$d zitatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.
 p_devices.one	Kifaa %1$d
 p_devices.other	Vifaa %1$d
 p_gone_in.one	Itatoweka kabisa baada ya siku %1$d
@@ -503,3 +498,10 @@ g_c1c100	Sasisha
 g_10814f	Inasasisha. Kisha Leporello itafunguka tena.
 g_6982fd	Usasishaji haukufaulu
 g_a61ab1	Ondoa kwenye kifaa hiki
+make_album	Uifanye albamu?
+give_up_why	Picha za wengine zinabaki kwenye mfuatano wa muda.
+give_up	Albamu tu
+give_up_own	Albamu na picha zangu
+g_099d55	Picha za wengine zinabaki kwenye mfuatano wa muda.
+g_704d52	Albamu tu
+g_dec841	Albamu na picha zangu

@@ -31,14 +31,15 @@ Info	Мәғлүмәт
 Rename	Исемен үҙгәртеү
 Take Off This Device	Был ҡоролманан алыу
 This frees {0}. The family keeps “{1}”, and you can get it back.	Был {0} урын бушата. Ғаилә “{1}” альбомын һаҡлай, һин уны кире ала алаһың.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} һүрәт һәр кем өсөн юҡҡа сыға. Идарәселәр альбомды 30 көн эсендә кире ҡайтара ала.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} һүрәт һәр кем өсөн юҡҡа сыға. Идарәселәр альбомды 30 көн эсендә кире ҡайтара ала.
 Delete “{}” for Everybody?	“{}” һәр кем өсөн юйылһынмы?
+Pictures from others stay in the timeline.	Башҡаларҙың фотолары ваҡыт таҫмаһында ҡала.
+Cancel	Баш тартыу
+Only the Album	Альбом ғына
+Album and My Pictures	Альбом һәм минең фотолар
 More	Тағы
 Done	Әҙер
 Name of the Album	Альбом исеме
 Get “{}” Back?	“{}” кире алынһынмы?
-Cancel	Баш тартыу
 Get It	Кире алыу
 %-d %B %Y	%-d %B %Y
 Still Empty	Әлегә буш

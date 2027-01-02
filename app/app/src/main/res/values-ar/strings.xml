@@ -4,7 +4,6 @@
     <string name="photos">الصور</string>
     <string name="albums">الألبومات</string>
     <string name="family">العائلة</string>
-    <string name="trip">رحلة</string>
     <string name="trip_end">نهاية %1$s</string>
     <string name="open">توسيع</string>
     <string name="close">طي</string>
@@ -91,7 +90,7 @@
     <string name="delete">حذف</string>
     <string name="delete_why">ستختفي لدى كل أفراد العائلة.</string>
     <string name="new_album">ألبوم جديد</string>
-    <string name="new_album_what">رحلة أو مناسبة</string>
+    <string name="new_album_what">رحلة أو احتفال أو موضوع</string>
     <string name="album_name">اسم الألبوم</string>
     <string name="create_album">إنشاء الألبوم</string>
     <string name="fits_date">يناسب التاريخ</string>
@@ -113,6 +112,9 @@
     <string name="done">تم</string>
     <string name="more">المزيد</string>
     <string name="rename">إعادة التسمية</string>
+    <string name="give_up_why">تبقى صور الآخرين في الخط الزمني.</string>
+    <string name="give_up">الألبوم فقط</string>
+    <string name="give_up_own">الألبوم وصوري</string>
     <string name="delete_album_ask">حذف «%1$s» للجميع؟</string>
     <string name="export">تصدير</string>
     <string name="export_what">للطباعة أو للحفظ</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">يحرّر %1$s</string>
     <string name="drop_ask">إزالة من هذا الهاتف؟</string>
     <string name="drop_why">سيتحرّر %1$s. تحتفظ العائلة بـ«%2$s»، ويمكنك استرجاعه.</string>
-    <string name="only_admin">للمشرفين فقط</string>
     <string name="search">بحث</string>
     <string name="search_hint">ألبوم أو شهر أو شخص</string>
     <string name="remove_filter">إزالة عامل التصفية</string>
@@ -219,7 +220,7 @@
     <string name="new_device_why">إذا بدا ذلك خاطئًا، فاسأل.</string>
     <string name="was_removed">أزال %1$s %2$s</string>
     <string name="and">%1$s و%2$s</string>
-    <string name="make_trip">هل نجعلها رحلة؟</string>
+    <string name="make_album">هل نجعلها ألبومًا؟</string>
     <string name="head">المشرف الرئيسي</string>
     <string name="takeover">طلب تولّي الإشراف</string>
     <string name="take_over">تولّي الإشراف الرئيسي</string>
@@ -280,14 +281,6 @@
         <item quantity="few">حذف %1$d صور للجميع؟</item>
         <item quantity="many">حذف %1$d صورة للجميع؟</item>
         <item quantity="other">حذف %1$d صورة للجميع؟</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="zero">لن تختفي أي صورة. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.</item>
-        <item quantity="one">ستختفي صورة واحدة لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.</item>
-        <item quantity="two">ستختفي صورتان لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.</item>
-        <item quantity="few">ستختفي %1$d صور لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.</item>
-        <item quantity="many">ستختفي %1$d صورة لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.</item>
-        <item quantity="other">ستختفي %1$d صورة لدى الجميع. يمكن للمشرفين استعادة الألبوم خلال 30 يومًا.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="zero">لا أجهزة</item>

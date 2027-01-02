@@ -31,14 +31,15 @@ Info	Informācija
 Rename	Pārdēvēt
 Take Off This Device	Noņemt no šīs ierīces
 This frees {0}. The family keeps “{1}”, and you can get it back.	Tas atbrīvos {0}. Ģimene patur “{1}”, un tu varēsi to atgūt.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} attēls pazudīs visiem. Administratori var atjaunot albumu 30 dienas.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} attēli pazudīs visiem. Administratori var atjaunot albumu 30 dienas.
 Delete “{}” for Everybody?	Dzēst “{}” visiem?
+Pictures from others stay in the timeline.	Citu attēli paliek laika skalā.
+Cancel	Atcelt
+Only the Album	Tikai albumu
+Album and My Pictures	Albumu un manus attēlus
 More	Vairāk
 Done	Gatavs
 Name of the Album	Albuma nosaukums
 Get “{}” Back?	Atgūt “{}”?
-Cancel	Atcelt
 Get It	Atgūt
 %-d %B %Y	%Y. gada %-d. %B
 Still Empty	Vēl tukšs

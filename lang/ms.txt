@@ -1,7 +1,6 @@
 photos	Foto
 albums	Album
 family	Keluarga
-trip	Perjalanan
 trip_end	Akhir %1$s
 open	Buka
 close	Tutup
@@ -88,7 +87,7 @@ share	Kongsi
 delete	Padam
 delete_why	Ia akan hilang untuk semua orang dalam keluarga.
 new_album	Album baharu
-new_album_what	Perjalanan atau majlis
+new_album_what	Perjalanan, sambutan atau tema
 album_name	Nama album
 create_album	Cipta album
 fits_date	Sepadan dengan tarikh
@@ -117,7 +116,6 @@ drop	Keluarkan daripada telefon ini
 drop_what	Mengosongkan %1$s
 drop_ask	Keluarkan daripada telefon ini?
 drop_why	Ini mengosongkan %1$s. Keluarga kekal menyimpan “%2$s”, dan anda boleh mendapatkannya semula.
-only_admin	Sebagai pentadbir sahaja
 search	Cari
 search_hint	Album, bulan atau orang
 remove_filter	Buang penapis
@@ -206,7 +204,6 @@ new_device	%1$s ada peranti baharu
 new_device_why	Jika rasa tidak kena, tanyalah.
 was_removed	%1$s mengeluarkan %2$s
 and	%1$s dan %2$s
-make_trip	Jadikan sebagai perjalanan?
 head	Ketua pentadbir
 takeover	Pengambilalihan diminta
 take_over	Jadi ketua pentadbir
@@ -226,7 +223,6 @@ p_away.other	Tidak kelihatan selama %1$d hari
 p_move.other	Alihkan %1$d gambar
 p_add.other	Tambah %1$d gambar
 p_delete_ask.other	Padam %1$d gambar untuk semua?
-p_delete_album_why.other	%1$d gambar akan hilang untuk semua orang. Pentadbir boleh mengembalikan album selama 30 hari.
 p_devices.other	%1$d peranti
 p_gone_in.other	Hilang selamanya dalam %1$d hari
 p_pages.other	%1$d halaman · A4 · hari demi hari
@@ -481,3 +477,10 @@ g_c1c100	Kemas kini
 g_10814f	Sedang mengemas kini. Selepas itu Leporello dibuka semula.
 g_6982fd	Kemas kini tidak berjaya
 g_a61ab1	Keluarkan daripada peranti ini
+make_album	Jadikan sebagai album?
+give_up_why	Gambar orang lain kekal dalam garis masa.
+give_up	Album sahaja
+give_up_own	Album dan gambar saya
+g_099d55	Gambar orang lain kekal dalam garis masa.
+g_704d52	Album sahaja
+g_dec841	Album dan gambar saya

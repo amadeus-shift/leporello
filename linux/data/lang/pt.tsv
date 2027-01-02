@@ -31,14 +31,15 @@ Info	Informações
 Rename	Renomear
 Take Off This Device	Tirar deste aparelho
 This frees {0}. The family keeps “{1}”, and you can get it back.	Isso libera {0}. A família mantém “{1}”, e você pode recuperar depois.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} foto desaparece para todos. Os administradores podem recuperar o álbum durante 30 dias.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} fotos desaparecem para todos. Os administradores podem recuperar o álbum durante 30 dias.
 Delete “{}” for Everybody?	Excluir “{}” para todos?
+Pictures from others stay in the timeline.	As fotos dos outros ficam na linha do tempo.
+Cancel	Cancelar
+Only the Album	Só o álbum
+Album and My Pictures	O álbum e as minhas fotos
 More	Mais
 Done	Concluído
 Name of the Album	Nome do álbum
 Get “{}” Back?	Recuperar “{}”?
-Cancel	Cancelar
 Get It	Recuperar
 %-d %B %Y	%-d de %B de %Y
 Still Empty	Ainda vazio

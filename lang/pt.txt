@@ -1,7 +1,6 @@
 photos	Fotos
 albums	Álbuns
 family	Família
-trip	Viagem
 trip_end	Fim de %1$s
 open	Abrir
 close	Fechar
@@ -88,7 +87,7 @@ share	Compartilhar
 delete	Excluir
 delete_why	Elas desaparecem para toda a família.
 new_album	Novo álbum
-new_album_what	Viagem ou ocasião
+new_album_what	Viagem, festa ou tema
 album_name	Nome do álbum
 create_album	Criar álbum
 fits_date	Combina com a data
@@ -117,7 +116,6 @@ drop	Tirar deste telefone
 drop_what	Libera %1$s
 drop_ask	Tirar deste telefone?
 drop_why	Isso libera %1$s. A família mantém “%2$s”, e você pode recuperar depois.
-only_admin	Só como administrador
 search	Pesquisar
 search_hint	Álbum, mês ou pessoa
 remove_filter	Remover filtro
@@ -208,7 +206,6 @@ new_device	%1$s tem um novo aparelho
 new_device_why	Se parecer estranho, pergunte.
 was_removed	%1$s removeu %2$s
 and	%1$s e %2$s
-make_trip	Transformar em viagem?
 head	Administrador principal
 takeover	Pedido de substituição
 take_over	Ser administrador principal
@@ -240,9 +237,6 @@ p_add.other	Adicionar %1$d fotos
 p_delete_ask.one	Excluir %1$d foto para todos?
 p_delete_ask.many	Excluir %1$d fotos para todos?
 p_delete_ask.other	Excluir %1$d fotos para todos?
-p_delete_album_why.one	%1$d foto desaparece para todos. Os administradores podem recuperar o álbum durante 30 dias.
-p_delete_album_why.many	%1$d fotos desaparecem para todos. Os administradores podem recuperar o álbum durante 30 dias.
-p_delete_album_why.other	%1$d fotos desaparecem para todos. Os administradores podem recuperar o álbum durante 30 dias.
 p_devices.one	%1$d aparelho
 p_devices.many	%1$d aparelhos
 p_devices.other	%1$d aparelhos
@@ -525,3 +519,10 @@ g_c1c100	Atualizar
 g_10814f	A atualizar. Depois, o Leporello abre de novo.
 g_6982fd	A atualização falhou
 g_a61ab1	Tirar deste aparelho
+make_album	Transformar em álbum?
+give_up_why	As fotos dos outros ficam na linha do tempo.
+give_up	Só o álbum
+give_up_own	O álbum e as minhas fotos
+g_099d55	As fotos dos outros ficam na linha do tempo.
+g_704d52	Só o álbum
+g_dec841	O álbum e as minhas fotos

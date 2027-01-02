@@ -31,14 +31,15 @@ Info	ຂໍ້ມູນ
 Rename	ປ່ຽນຊື່
 Take Off This Device	ເອົາອອກຈາກອຸປະກອນນີ້
 This frees {0}. The family keeps “{1}”, and you can get it back.	ຈະໄດ້ພື້ນທີ່ຄືນ {0}. ຄອບຄົວຍັງເກັບ “{1}” ໄວ້ ແລະ ເຈົ້າເອົາກັບມາໄດ້.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ຮູບຈະຫາຍໄປຈາກທຸກຄົນ. ແອດມິນເອົາອະລະບໍ້າກັບມາໄດ້ພາຍໃນ 30 ມື້.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ຮູບຈະຫາຍໄປຈາກທຸກຄົນ. ແອດມິນເອົາອະລະບໍ້າກັບມາໄດ້ພາຍໃນ 30 ມື້.
 Delete “{}” for Everybody?	ລຶບ “{}” ໃຫ້ທຸກຄົນບໍ?
+Pictures from others stay in the timeline.	ຮູບຂອງຄົນອື່ນຍັງຢູ່ໃນໄທມ໌ລາຍ.
+Cancel	ຍົກເລີກ
+Only the Album	ອະລະບໍ້າເທົ່ານັ້ນ
+Album and My Pictures	ອະລະບໍ້າ ແລະ ຮູບຂອງຂ້ອຍ
 More	ເພີ່ມເຕີມ
 Done	ແລ້ວໆ
 Name of the Album	ຊື່ອະລະບໍ້າ
 Get “{}” Back?	ເອົາ “{}” ກັບມາບໍ?
-Cancel	ຍົກເລີກ
 Get It	ເອົາມາ
 %-d %B %Y	%-d %B %Y
 Still Empty	ຍັງວ່າງເປົ່າ

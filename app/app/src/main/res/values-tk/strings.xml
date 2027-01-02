@@ -4,7 +4,6 @@
     <string name="photos">Suratlar</string>
     <string name="albums">Albomlar</string>
     <string name="family">Maşgala</string>
-    <string name="trip">Syýahat</string>
     <string name="trip_end">%1$s – ahyry</string>
     <string name="open">Aç</string>
     <string name="close">Ýap</string>
@@ -91,7 +90,7 @@
     <string name="delete">Poz</string>
     <string name="delete_why">Olar maşgaladaky hemmeler üçin ýitýär.</string>
     <string name="new_album">Täze albom</string>
-    <string name="new_album_what">Syýahat ýa-da waka</string>
+    <string name="new_album_what">Syýahat, baýram ýa-da tema</string>
     <string name="album_name">Albomyň ady</string>
     <string name="create_album">Albom döret</string>
     <string name="fits_date">Senä gabat gelýär</string>
@@ -113,6 +112,9 @@
     <string name="done">Taýýar</string>
     <string name="more">Ýene</string>
     <string name="rename">Adyny üýtget</string>
+    <string name="give_up_why">Beýlekileriň suratlary wagt zolagynda galýar.</string>
+    <string name="give_up">Diňe albom</string>
+    <string name="give_up_own">Albom we meniň suratlarym</string>
     <string name="delete_album_ask">“%1$s” hemmeler üçin pozulsynmy?</string>
     <string name="export">Eksport</string>
     <string name="export_what">Çap etmek ýa-da saklamak üçin</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s ýer açýar</string>
     <string name="drop_ask">Bu telefondan aýrylsynmy?</string>
     <string name="drop_why">Bu %1$s ýer açýar. Maşgala “%2$s” albomyny saklaýar, sen ony yzyna alyp bilersiň.</string>
-    <string name="only_admin">Diňe dolandyryjy bolup</string>
     <string name="search">Gözle</string>
     <string name="search_hint">Albom, aý ýa-da adam</string>
     <string name="remove_filter">Süzgüji aýyr</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Nädogry ýaly görünse, sora.</string>
     <string name="was_removed">%1$s %2$s atly agzany aýyrdy</string>
     <string name="and">%1$s we %2$s</string>
-    <string name="make_trip">Muny syýahat edeliňmi?</string>
+    <string name="make_album">Muny albom edeliňmi?</string>
     <string name="head">Baş dolandyryjy</string>
     <string name="takeover">Wezipäni almak soraldy</string>
     <string name="take_over">Baş dolandyryjy bol</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d surat hemmeler üçin pozulsynmy?</item>
         <item quantity="other">%1$d surat hemmeler üçin pozulsynmy?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d surat hemmeler üçin ýitýär. Dolandyryjylar albomy 30 günüň dowamynda yzyna gaýtaryp biler.</item>
-        <item quantity="other">%1$d surat hemmeler üçin ýitýär. Dolandyryjylar albomy 30 günüň dowamynda yzyna gaýtaryp biler.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d enjam</item>

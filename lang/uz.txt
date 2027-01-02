@@ -1,7 +1,6 @@
 photos	Suratlar
 albums	Albomlar
 family	Oila
-trip	Sayohat
 trip_end	Oxiri: %1$s
 open	Ochish
 close	Yopish
@@ -88,7 +87,7 @@ share	Ulashish
 delete	Oʻchirish
 delete_why	Ular oiladagi hamma uchun yoʻqoladi.
 new_album	Yangi albom
-new_album_what	Sayohat yoki voqea
+new_album_what	Sayohat, bayram yoki mavzu
 album_name	Albom nomi
 create_album	Albom yaratish
 fits_date	Sanaga mos
@@ -117,7 +116,6 @@ drop	Bu telefondan olib tashlash
 drop_what	%1$s boʻshatadi
 drop_ask	Bu telefondan olib tashlansinmi?
 drop_why	Bu %1$s joy boʻshatadi. “%2$s” oilada qoladi va uni qaytarib olishingiz mumkin.
-only_admin	Faqat administrator uchun
 search	Qidirish
 search_hint	Albom, oy yoki odam
 remove_filter	Filtrni olib tashlash
@@ -207,7 +205,6 @@ new_device	%1$s yangi qurilma qoʻshdi
 new_device_why	Shubhali tuyulsa, soʻrab koʻring.
 was_removed	%1$s %2$s foydalanuvchisini chiqardi
 and	%1$s va %2$s
-make_trip	Buni sayohat qilamizmi?
 head	Bosh administrator
 takeover	Rolni olish soʻraldi
 take_over	Bosh administrator boʻlish
@@ -233,8 +230,6 @@ p_add.one	%1$d ta rasm qoʻshish
 p_add.other	%1$d ta rasm qoʻshish
 p_delete_ask.one	%1$d ta rasm hamma uchun oʻchirilsinmi?
 p_delete_ask.other	%1$d ta rasm hamma uchun oʻchirilsinmi?
-p_delete_album_why.one	%1$d ta rasm hamma uchun yoʻqoladi. Administratorlar albomni 30 kun ichida qaytarishi mumkin.
-p_delete_album_why.other	%1$d ta rasm hamma uchun yoʻqoladi. Administratorlar albomni 30 kun ichida qaytarishi mumkin.
 p_devices.one	%1$d ta qurilma
 p_devices.other	%1$d ta qurilma
 p_gone_in.one	%1$d kundan keyin butunlay oʻchadi
@@ -503,3 +498,10 @@ g_c1c100	Yangilash
 g_10814f	Yangilanmoqda. Keyin Leporello qayta ochiladi.
 g_6982fd	Yangilab boʻlmadi
 g_a61ab1	Bu qurilmadan olib tashlash
+make_album	Buni albom qilamizmi?
+give_up_why	Boshqalarning suratlari vaqt tasmasida qoladi.
+give_up	Faqat albom
+give_up_own	Albom va mening suratlarim
+g_099d55	Boshqalarning suratlari vaqt tasmasida qoladi.
+g_704d52	Faqat albom
+g_dec841	Albom va mening suratlarim

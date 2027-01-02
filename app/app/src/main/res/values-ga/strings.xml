@@ -4,7 +4,6 @@
     <string name="photos">Grianghraif</string>
     <string name="albums">Albaim</string>
     <string name="family">Teaghlach</string>
-    <string name="trip">Turas</string>
     <string name="trip_end">Deireadh %1$s</string>
     <string name="open">Oscail</string>
     <string name="close">Dún</string>
@@ -91,7 +90,7 @@
     <string name="delete">Scrios</string>
     <string name="delete_why">Imeoidh siad do gach duine sa teaghlach.</string>
     <string name="new_album">Albam nua</string>
-    <string name="new_album_what">Turas nó ócáid</string>
+    <string name="new_album_what">Turas, ceiliúradh nó téama</string>
     <string name="album_name">Ainm an albaim</string>
     <string name="create_album">Cruthaigh albam</string>
     <string name="fits_date">Oireann don dáta</string>
@@ -113,6 +112,9 @@
     <string name="done">Déanta</string>
     <string name="more">Tuilleadh</string>
     <string name="rename">Athainmnigh</string>
+    <string name="give_up_why">Fanann grianghraif daoine eile san amlíne.</string>
+    <string name="give_up">An t-albam amháin</string>
+    <string name="give_up_own">An t-albam agus mo ghrianghraif</string>
     <string name="delete_album_ask">Scrios “%1$s” do chách?</string>
     <string name="export">Easpórtáil</string>
     <string name="export_what">Le priontáil nó le coinneáil</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Saorann %1$s</string>
     <string name="drop_ask">Bain den fhón seo?</string>
     <string name="drop_why">Saorfaidh sé seo %1$s. Coinníonn an teaghlach “%2$s”, agus is féidir leat é a fháil ar ais.</string>
-    <string name="only_admin">Mar riarthóir amháin</string>
     <string name="search">Cuardaigh</string>
     <string name="search_hint">Albam, mí nó duine</string>
     <string name="remove_filter">Bain an scagaire</string>
@@ -218,7 +219,7 @@
     <string name="new_device_why">Má tá cuma mhícheart air sin, fiafraigh.</string>
     <string name="was_removed">Bhain %1$s %2$s amach</string>
     <string name="and">%1$s agus %2$s</string>
-    <string name="make_trip">Déan turas de?</string>
+    <string name="make_album">Déan albam de?</string>
     <string name="head">Príomhriarthóir</string>
     <string name="takeover">Iarradh an ról a ghlacadh</string>
     <string name="take_over">Bí i do phríomhriarthóir</string>
@@ -273,13 +274,6 @@
         <item quantity="few">Scrios %1$d phictiúr do chách?</item>
         <item quantity="many">Scrios %1$d bpictiúr do chách?</item>
         <item quantity="other">Scrios %1$d pictiúr do chách?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">Imeoidh %1$d phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.</item>
-        <item quantity="two">Imeoidh %1$d phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.</item>
-        <item quantity="few">Imeoidh %1$d phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.</item>
-        <item quantity="many">Imeoidh %1$d bpictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.</item>
-        <item quantity="other">Imeoidh %1$d pictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d ghléas</item>

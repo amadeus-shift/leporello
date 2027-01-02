@@ -4,7 +4,6 @@
     <string name="photos">Fotos</string>
     <string name="albums">Àlbums</string>
     <string name="family">Família</string>
-    <string name="trip">Viatge</string>
     <string name="trip_end">Final de %1$s</string>
     <string name="open">Obre</string>
     <string name="close">Tanca</string>
@@ -91,7 +90,7 @@
     <string name="delete">Suprimeix</string>
     <string name="delete_why">Desapareixen per a tota la família.</string>
     <string name="new_album">Àlbum nou</string>
-    <string name="new_album_what">Viatge o ocasió</string>
+    <string name="new_album_what">Viatge, festa o tema</string>
     <string name="album_name">Nom de l’àlbum</string>
     <string name="create_album">Crea l’àlbum</string>
     <string name="fits_date">Coincideix la data</string>
@@ -113,6 +112,9 @@
     <string name="done">Fet</string>
     <string name="more">Més</string>
     <string name="rename">Canvia el nom</string>
+    <string name="give_up_why">Les fotos dels altres es queden a la cronologia.</string>
+    <string name="give_up">Només l’àlbum</string>
+    <string name="give_up_own">L’àlbum i les meves fotos</string>
     <string name="delete_album_ask">Vols suprimir «%1$s» per a tothom?</string>
     <string name="export">Exporta</string>
     <string name="export_what">Per imprimir o per guardar</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Allibera %1$s</string>
     <string name="drop_ask">Vols treure’l d’aquest telèfon?</string>
     <string name="drop_why">Això allibera %1$s. La família conserva «%2$s» i el pots recuperar.</string>
-    <string name="only_admin">Només com a administrador</string>
     <string name="search">Cerca</string>
     <string name="search_hint">Àlbum, mes o persona</string>
     <string name="remove_filter">Elimina el filtre</string>
@@ -216,7 +217,7 @@
     <string name="new_device_why">Si et sembla estrany, pregunta-ho.</string>
     <string name="was_removed">%1$s ha tret %2$s</string>
     <string name="and">%1$s i %2$s</string>
-    <string name="make_trip">En fem un viatge?</string>
+    <string name="make_album">En fem un àlbum?</string>
     <string name="head">Administrador principal</string>
     <string name="takeover">S’ha demanat el relleu</string>
     <string name="take_over">Fes-te administrador principal</string>
@@ -259,11 +260,6 @@
         <item quantity="one">Vols suprimir %1$d foto per a tothom?</item>
         <item quantity="many">Vols suprimir %1$d fotos per a tothom?</item>
         <item quantity="other">Vols suprimir %1$d fotos per a tothom?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d foto desapareix per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.</item>
-        <item quantity="many">%1$d fotos desapareixen per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.</item>
-        <item quantity="other">%1$d fotos desapareixen per a tothom. Els administradors poden recuperar l’àlbum durant 30 dies.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d dispositiu</item>

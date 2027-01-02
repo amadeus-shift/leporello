@@ -114,12 +114,13 @@ fun Modifier.leaving(back: () -> Unit, enabled: Boolean = true): Modifier {
 
 /** Asks once more before something that cannot simply be undone. The text names what will happen. */
 @Composable
-fun Ask(title: String, why: String, yes: String, danger: Boolean = true, no: String = stringResource(R.string.cancel), onNo: () -> Unit, away: () -> Unit = onNo, onYes: () -> Unit) =
+fun Ask(title: String, why: String, yes: String, danger: Boolean = true, no: String = stringResource(R.string.cancel), onNo: () -> Unit, away: () -> Unit = onNo, also: String? = null, onAlso: () -> Unit = {}, onYes: () -> Unit) =
     BasicAlertDialog(away) {
         Column(Modifier.leaving(away).clip(RoundedCornerShape(36.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).verticalScroll(rememberScrollState()).padding(24.dp)) {
             Text(title, style = MaterialTheme.typography.headlineSmallEmphasized)
             Text(why, Modifier.padding(top = 8.dp, bottom = 20.dp), MaterialTheme.colorScheme.onSurfaceVariant)
             BigButton(yes, danger = danger, onClick = onYes)
+            also?.let { BigButton(it, danger = danger, onClick = onAlso) }
             BigButton(no, quiet = true, onClick = onNo)
         }
     }

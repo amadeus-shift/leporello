@@ -1,7 +1,6 @@
 photos	Fotky
 albums	Albumy
 family	Rodina
-trip	Výlet
 trip_end	Koniec: %1$s
 open	Otvoriť
 close	Zavrieť
@@ -88,7 +87,7 @@ share	Zdieľať
 delete	Odstrániť
 delete_why	Zmiznú všetkým v rodine.
 new_album	Nový album
-new_album_what	Výlet alebo udalosť
+new_album_what	Výlet, oslava alebo téma
 album_name	Názov albumu
 create_album	Vytvoriť album
 fits_date	Zodpovedá dátumu
@@ -117,7 +116,6 @@ drop	Odstrániť z tohto telefónu
 drop_what	Uvoľní %1$s
 drop_ask	Odstrániť z tohto telefónu?
 drop_why	Uvoľní sa %1$s. Rodina si „%2$s“ nechá a môžeš ho získať späť.
-only_admin	Len ako správca
 search	Hľadať
 search_hint	Album, mesiac alebo osoba
 remove_filter	Zrušiť filter
@@ -209,7 +207,6 @@ new_device	%1$s má nové zariadenie
 new_device_why	Ak sa ti to nezdá, opýtaj sa.
 was_removed	%1$s odstraňuje: %2$s
 and	%1$s a %2$s
-make_trip	Urobiť z toho výlet?
 head	Hlavný správca
 takeover	Žiadosť o prevzatie
 take_over	Stať sa hlavným správcom
@@ -247,10 +244,6 @@ p_delete_ask.one	Odstrániť %1$d fotku všetkým?
 p_delete_ask.few	Odstrániť %1$d fotky všetkým?
 p_delete_ask.many	Odstrániť %1$d fotky všetkým?
 p_delete_ask.other	Odstrániť %1$d fotiek všetkým?
-p_delete_album_why.one	%1$d fotka zmizne všetkým. Správcovia môžu album 30 dní obnoviť.
-p_delete_album_why.few	%1$d fotky zmiznú všetkým. Správcovia môžu album 30 dní obnoviť.
-p_delete_album_why.many	%1$d fotky zmizne všetkým. Správcovia môžu album 30 dní obnoviť.
-p_delete_album_why.other	%1$d fotiek zmizne všetkým. Správcovia môžu album 30 dní obnoviť.
 p_devices.one	%1$d zariadenie
 p_devices.few	%1$d zariadenia
 p_devices.many	%1$d zariadenia
@@ -547,3 +540,10 @@ g_c1c100	Aktualizovať
 g_10814f	Aktualizuje sa. Leporello sa potom znova otvorí.
 g_6982fd	Aktualizácia sa nepodarila
 g_a61ab1	Odstrániť z tohto zariadenia
+make_album	Urobiť z toho album?
+give_up_why	Fotky ostatných zostanú na časovej osi.
+give_up	Len album
+give_up_own	Album a moje fotky
+g_099d55	Fotky ostatných zostanú na časovej osi.
+g_704d52	Len album
+g_dec841	Album a moje fotky

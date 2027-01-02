@@ -4,7 +4,6 @@
     <string name="photos">写真</string>
     <string name="albums">アルバム</string>
     <string name="family">家族</string>
-    <string name="trip">旅行</string>
     <string name="trip_end">%1$sの終わり</string>
     <string name="open">開く</string>
     <string name="close">閉じる</string>
@@ -91,7 +90,7 @@
     <string name="delete">削除</string>
     <string name="delete_why">家族全員の端末から消えます。</string>
     <string name="new_album">新しいアルバム</string>
-    <string name="new_album_what">旅行やイベント</string>
+    <string name="new_album_what">旅行、お祝い、テーマなど</string>
     <string name="album_name">アルバム名</string>
     <string name="create_album">アルバムを作成</string>
     <string name="fits_date">日付が合う</string>
@@ -113,6 +112,9 @@
     <string name="done">完了</string>
     <string name="more">もっと見る</string>
     <string name="rename">名前を変更</string>
+    <string name="give_up_why">ほかの人の写真はタイムラインに残ります。</string>
+    <string name="give_up">アルバムのみ</string>
+    <string name="give_up_own">アルバムと自分の写真</string>
     <string name="delete_album_ask">「%1$s」を全員分削除しますか？</string>
     <string name="export">書き出す</string>
     <string name="export_what">印刷や保存用</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s空きます</string>
     <string name="drop_ask">このスマホから外しますか？</string>
     <string name="drop_why">%1$s空きます。「%2$s」は家族に残り、いつでも取り戻せます。</string>
-    <string name="only_admin">管理者のみ</string>
     <string name="search">検索</string>
     <string name="search_hint">アルバム、月、人</string>
     <string name="remove_filter">絞り込みを解除</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">おかしいと思ったら、本人に聞いてください。</string>
     <string name="was_removed">%1$sさんが%2$sさんを外しました</string>
     <string name="and">%1$sと%2$s</string>
-    <string name="make_trip">旅行としてまとめますか？</string>
+    <string name="make_album">アルバムにまとめますか？</string>
     <string name="head">代表管理者</string>
     <string name="takeover">引き継ぎのリクエストがあります</string>
     <string name="take_over">代表管理者になる</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">写真%1$d枚を全員分削除しますか？</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">写真%1$d枚が全員の端末から消えます。管理者は30日以内ならアルバムを元に戻せます。</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">端末%1$d台</item>

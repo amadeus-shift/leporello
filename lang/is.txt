@@ -1,7 +1,6 @@
 photos	Myndir
 albums	Albúm
 family	Fjölskylda
-trip	Ferð
 trip_end	Lok: %1$s
 open	Opna
 close	Loka
@@ -88,7 +87,7 @@ share	Deila
 delete	Eyða
 delete_why	Þær hverfa hjá öllum í fjölskyldunni.
 new_album	Nýtt albúm
-new_album_what	Ferð eða tilefni
+new_album_what	Ferð, veisla eða þema
 album_name	Heiti albúmsins
 create_album	Búa til albúm
 fits_date	Passar við dagsetninguna
@@ -117,7 +116,6 @@ drop	Fjarlægja úr þessum síma
 drop_what	Losar %1$s
 drop_ask	Fjarlægja úr þessum síma?
 drop_why	Þetta losar %1$s. Fjölskyldan heldur „%2$s“ og þú getur sótt það aftur.
-only_admin	Aðeins sem stjórnandi
 search	Leita
 search_hint	Albúm, mánuður eða manneskja
 remove_filter	Fjarlægja síu
@@ -207,7 +205,6 @@ new_device	%1$s er með nýtt tæki
 new_device_why	Spyrðu ef það virðist skrýtið.
 was_removed	%1$s fjarlægði %2$s
 and	%1$s og %2$s
-make_trip	Gera ferð úr þessu?
 head	Yfirstjórnandi
 takeover	Beðið um yfirtöku
 take_over	Verða yfirstjórnandi
@@ -233,8 +230,6 @@ p_add.one	Bæta við %1$d mynd
 p_add.other	Bæta við %1$d myndum
 p_delete_ask.one	Eyða %1$d mynd hjá öllum?
 p_delete_ask.other	Eyða %1$d myndum hjá öllum?
-p_delete_album_why.one	%1$d mynd hverfur hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.
-p_delete_album_why.other	%1$d myndir hverfa hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.
 p_devices.one	%1$d tæki
 p_devices.other	%1$d tæki
 p_gone_in.one	Eyðist endanlega eftir %1$d dag
@@ -503,3 +498,10 @@ g_c1c100	Uppfæra
 g_10814f	Uppfæri. Leporello opnast svo aftur.
 g_6982fd	Uppfærslan tókst ekki
 g_a61ab1	Fjarlægja úr þessu tæki
+make_album	Gera albúm úr þessu?
+give_up_why	Myndir annarra verða áfram á tímalínunni.
+give_up	Aðeins albúmið
+give_up_own	Albúmið og myndirnar mínar
+g_099d55	Myndir annarra verða áfram á tímalínunni.
+g_704d52	Aðeins albúmið
+g_dec841	Albúmið og myndirnar mínar

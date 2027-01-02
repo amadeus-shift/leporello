@@ -31,14 +31,15 @@ Info	ข้อมูล
 Rename	เปลี่ยนชื่อ
 Take Off This Device	เอาออกจากอุปกรณ์นี้
 This frees {0}. The family keeps “{1}”, and you can get it back.	จะได้พื้นที่คืน {0} ครอบครัวยังเก็บ “{1}” ไว้ และคุณดึงกลับมาได้
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} รูปจะหายไปสำหรับทุกคน ผู้ดูแลนำอัลบั้มกลับมาได้ภายใน 30 วัน
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} รูปจะหายไปสำหรับทุกคน ผู้ดูแลนำอัลบั้มกลับมาได้ภายใน 30 วัน
 Delete “{}” for Everybody?	ลบ “{}” สำหรับทุกคนไหม
+Pictures from others stay in the timeline.	รูปของคนอื่นยังอยู่ในไทม์ไลน์
+Cancel	ยกเลิก
+Only the Album	เฉพาะอัลบั้ม
+Album and My Pictures	อัลบั้มและรูปของฉัน
 More	เพิ่มเติม
 Done	เสร็จ
 Name of the Album	ชื่ออัลบั้ม
 Get “{}” Back?	ดึง “{}” กลับมาไหม
-Cancel	ยกเลิก
 Get It	ดึงมา
 %-d %B %Y	%-d %B %Y
 Still Empty	ยังว่างอยู่

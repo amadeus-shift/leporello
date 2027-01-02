@@ -1,7 +1,6 @@
 photos	相片
 albums	相簿
 family	屋企人
-trip	旅行
 trip_end	%1$s完
 open	開啟
 close	閂
@@ -88,7 +87,7 @@ share	分享
 delete	刪除
 delete_why	屋企所有人嗰度都會消失。
 new_album	新相簿
-new_album_what	旅行或者場合
+new_album_what	旅行、慶祝或者主題
 album_name	相簿名
 create_album	建立相簿
 fits_date	啱日子
@@ -117,7 +116,6 @@ drop	由呢部手機拎走
 drop_what	騰出%1$s
 drop_ask	由呢部手機拎走？
 drop_why	會騰出%1$s。屋企人仲留住「%2$s」，你可以隨時攞返。
-only_admin	只限管理員
 search	搜尋
 search_hint	相簿、月份或者人
 remove_filter	移除篩選
@@ -206,7 +204,6 @@ new_device	%1$s有部新裝置
 new_device_why	如果覺得唔對路，問一問啦。
 was_removed	%1$s移除咗%2$s
 and	%1$s同%2$s
-make_trip	當係一次旅行？
 head	總管理員
 takeover	有人申請接手
 take_over	做總管理員
@@ -226,7 +223,6 @@ p_away.other	%1$d 日冇見
 p_move.other	移動 %1$d 張相
 p_add.other	加 %1$d 張相
 p_delete_ask.other	幫大家刪除 %1$d 張相？
-p_delete_album_why.other	%1$d 張相會喺大家嗰度消失。管理員喺30日內可以攞返本相簿。
 p_devices.other	%1$d 部裝置
 p_gone_in.other	%1$d 日後永久刪除
 p_pages.other	%1$d 頁 · A4 · 逐日排列
@@ -481,3 +477,10 @@ g_c1c100	更新
 g_10814f	更新緊。之後 Leporello 會重新開啟。
 g_6982fd	更新唔成功
 g_a61ab1	由呢部裝置拎走
+make_album	整成一本相簿？
+give_up_why	其他人嘅相片會留喺時間軸。
+give_up	淨係相簿
+give_up_own	相簿同我嘅相片
+g_099d55	其他人嘅相片會留喺時間軸。
+g_704d52	淨係相簿
+g_dec841	相簿同我嘅相片

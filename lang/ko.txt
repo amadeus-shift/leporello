@@ -1,7 +1,6 @@
 photos	사진
 albums	앨범
 family	가족
-trip	여행
 trip_end	%1$s 끝
 open	펼치기
 close	접기
@@ -88,7 +87,7 @@ share	공유
 delete	삭제
 delete_why	가족 모두에게서 사라져요.
 new_album	새 앨범
-new_album_what	여행이나 행사
+new_album_what	여행, 잔치 또는 주제
 album_name	앨범 이름
 create_album	앨범 만들기
 fits_date	날짜가 맞음
@@ -117,7 +116,6 @@ drop	이 휴대전화에서 빼기
 drop_what	%1$s 확보
 drop_ask	이 휴대전화에서 뺄까요?
 drop_why	%1$s가 확보돼요. ‘%2$s’ 앨범은 가족에게 남고 다시 가져올 수 있어요.
-only_admin	관리자만
 search	검색
 search_hint	앨범, 월 또는 사람
 remove_filter	필터 해제
@@ -206,7 +204,6 @@ new_device	%1$s님에게 새 기기가 있어요
 new_device_why	이상하다면 물어보세요.
 was_removed	%1$s님이 %2$s님을 내보냈어요
 and	%1$s, %2$s
-make_trip	여행으로 묶을까요?
 head	대표 관리자
 takeover	승계 요청이 있어요
 take_over	대표 관리자 되기
@@ -226,7 +223,6 @@ p_away.other	%1$d일째 안 보임
 p_move.other	사진 %1$d장 이동
 p_add.other	사진 %1$d장 추가
 p_delete_ask.other	모두에게서 사진 %1$d장을 삭제할까요?
-p_delete_album_why.other	사진 %1$d장이 모두에게서 사라져요. 관리자는 30일 동안 앨범을 복원할 수 있어요.
 p_devices.other	기기 %1$d대
 p_gone_in.other	%1$d일 후 완전히 삭제
 p_pages.other	%1$d쪽 · A4 · 날짜순
@@ -481,3 +477,10 @@ g_c1c100	업데이트
 g_10814f	업데이트하는 중입니다. 끝나면 Leporello가 다시 열립니다.
 g_6982fd	업데이트하지 못했어요
 g_a61ab1	이 기기에서 빼기
+make_album	앨범으로 묶을까요?
+give_up_why	다른 사람의 사진은 타임라인에 남습니다.
+give_up	앨범만
+give_up_own	앨범과 내 사진
+g_099d55	다른 사람의 사진은 타임라인에 남습니다.
+g_704d52	앨범만
+g_dec841	앨범과 내 사진

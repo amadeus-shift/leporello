@@ -1,7 +1,6 @@
 photos	Fotod
 albums	Albumid
 family	Pere
-trip	Reis
 trip_end	Lõpp: %1$s
 open	Ava
 close	Sulge
@@ -88,7 +87,7 @@ share	Jaga
 delete	Kustuta
 delete_why	Need kaovad kogu pere jaoks.
 new_album	Uus album
-new_album_what	Reis või sündmus
+new_album_what	Reis, pidu või teema
 album_name	Albumi nimi
 create_album	Loo album
 fits_date	Sobib kuupäevaga
@@ -117,7 +116,6 @@ drop	Eemalda sellest telefonist
 drop_what	Vabastab %1$s
 drop_ask	Kas eemaldada sellest telefonist?
 drop_why	See vabastab %1$s. Perele jääb „%2$s“ alles ja saad selle tagasi tuua.
-only_admin	Ainult administraatorile
 search	Otsi
 search_hint	Album, kuu või inimene
 remove_filter	Eemalda filter
@@ -207,7 +205,6 @@ new_device	%1$s: uus seade
 new_device_why	Kui see tundub vale, küsi üle.
 was_removed	%1$s eemaldas: %2$s
 and	%1$s ja %2$s
-make_trip	Kas teha sellest reis?
 head	Peaadministraator
 takeover	Ülevõtmist on taotletud
 take_over	Hakka peaadministraatoriks
@@ -233,8 +230,6 @@ p_add.one	Lisa %1$d pilt
 p_add.other	Lisa %1$d pilti
 p_delete_ask.one	Kas kustutada %1$d pilt kõigi jaoks?
 p_delete_ask.other	Kas kustutada %1$d pilti kõigi jaoks?
-p_delete_album_why.one	%1$d pilt kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.
-p_delete_album_why.other	%1$d pilti kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.
 p_devices.one	%1$d seade
 p_devices.other	%1$d seadet
 p_gone_in.one	Kaob jäädavalt %1$d päeva pärast
@@ -503,3 +498,10 @@ g_c1c100	Uuenda
 g_10814f	Uuendamine. Seejärel avaneb Leporello uuesti.
 g_6982fd	Uuendamine ei õnnestunud
 g_a61ab1	Eemalda sellest seadmest
+make_album	Kas teha sellest album?
+give_up_why	Teiste pildid jäävad ajajoonele.
+give_up	Ainult album
+give_up_own	Album ja minu pildid
+g_099d55	Teiste pildid jäävad ajajoonele.
+g_704d52	Ainult album
+g_dec841	Album ja minu pildid

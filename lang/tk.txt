@@ -1,7 +1,6 @@
 photos	Suratlar
 albums	Albomlar
 family	Maşgala
-trip	Syýahat
 trip_end	%1$s – ahyry
 open	Aç
 close	Ýap
@@ -88,7 +87,7 @@ share	Paýlaş
 delete	Poz
 delete_why	Olar maşgaladaky hemmeler üçin ýitýär.
 new_album	Täze albom
-new_album_what	Syýahat ýa-da waka
+new_album_what	Syýahat, baýram ýa-da tema
 album_name	Albomyň ady
 create_album	Albom döret
 fits_date	Senä gabat gelýär
@@ -117,7 +116,6 @@ drop	Bu telefondan aýyr
 drop_what	%1$s ýer açýar
 drop_ask	Bu telefondan aýrylsynmy?
 drop_why	Bu %1$s ýer açýar. Maşgala “%2$s” albomyny saklaýar, sen ony yzyna alyp bilersiň.
-only_admin	Diňe dolandyryjy bolup
 search	Gözle
 search_hint	Albom, aý ýa-da adam
 remove_filter	Süzgüji aýyr
@@ -207,7 +205,6 @@ new_device	%1$s täze enjam goşdy
 new_device_why	Nädogry ýaly görünse, sora.
 was_removed	%1$s %2$s atly agzany aýyrdy
 and	%1$s we %2$s
-make_trip	Muny syýahat edeliňmi?
 head	Baş dolandyryjy
 takeover	Wezipäni almak soraldy
 take_over	Baş dolandyryjy bol
@@ -233,8 +230,6 @@ p_add.one	%1$d surat goş
 p_add.other	%1$d surat goş
 p_delete_ask.one	%1$d surat hemmeler üçin pozulsynmy?
 p_delete_ask.other	%1$d surat hemmeler üçin pozulsynmy?
-p_delete_album_why.one	%1$d surat hemmeler üçin ýitýär. Dolandyryjylar albomy 30 günüň dowamynda yzyna gaýtaryp biler.
-p_delete_album_why.other	%1$d surat hemmeler üçin ýitýär. Dolandyryjylar albomy 30 günüň dowamynda yzyna gaýtaryp biler.
 p_devices.one	%1$d enjam
 p_devices.other	%1$d enjam
 p_gone_in.one	%1$d günden hemişelik ýitýär
@@ -503,3 +498,10 @@ g_c1c100	Täzele
 g_10814f	Täzelenýär. Soňra Leporello gaýtadan açylar.
 g_6982fd	Täzelemek başartmady
 g_a61ab1	Bu enjamdan aýyr
+make_album	Muny albom edeliňmi?
+give_up_why	Beýlekileriň suratlary wagt zolagynda galýar.
+give_up	Diňe albom
+give_up_own	Albom we meniň suratlarym
+g_099d55	Beýlekileriň suratlary wagt zolagynda galýar.
+g_704d52	Diňe albom
+g_dec841	Albom we meniň suratlarym

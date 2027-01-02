@@ -31,14 +31,15 @@ Info	Infó
 Rename	Átnevezés
 Take Off This Device	Levétel erről az eszközről
 This frees {0}. The family keeps “{1}”, and you can get it back.	Ez {0} helyet szabadít fel. A család megtartja („{1}”), és visszahozhatod.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} kép mindenkinél eltűnik. Az adminok 30 napig visszaállíthatják az albumot.
 Delete “{}” for Everybody?	Törlöd mindenkinél: „{}”?
+Pictures from others stay in the timeline.	Mások képei az idővonalon maradnak.
+Cancel	Mégse
+Only the Album	Csak az albumot
+Album and My Pictures	Az albumot és a képeimet
 More	Több
 Done	Kész
 Name of the Album	Az album neve
 Get “{}” Back?	Visszahozod: „{}”?
-Cancel	Mégse
 Get It	Letöltés
 %-d %B %Y	%Y. %B %-d.
 Still Empty	Még üres

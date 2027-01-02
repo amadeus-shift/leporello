@@ -91,6 +91,9 @@ pub enum Fact {
     Knew { device: Agent, items: ByteBuf },
     /// What the devices of one person tell each other, see [`crate::own`].
     Own { to: Vec<(Agent, ByteBuf)> },
+    /// Whoever made the album, or an admin, wants it no longer. Unlike [`Fact::DeleteAlbum`] of
+    /// earlier versions it takes no pictures away.
+    GiveUp { album: AlbumId },
 }
 
 impl Fact {
@@ -262,6 +265,8 @@ pub struct Album {
     pub by: PersonId,
     pub since: i64,
     pub deleted: Option<i64>,
+    /// Given up: no album any more, but its pictures stay, outside of any album.
+    pub loose: bool,
     /// How many pictures each device has completely.
     pub has: BTreeMap<Agent, u32>,
     /// Who asked to take it off their device, and who promised to keep it for them.
@@ -797,6 +802,7 @@ impl Family {
                     by: me,
                     since: time,
                     deleted: None,
+                    loose: false,
                     has: BTreeMap::new(),
                     drops: BTreeMap::new(),
                 });
@@ -808,6 +814,7 @@ impl Family {
                 a.deleted.take_if(|t| time < *t + BIN);
             }),
             Fact::DeleteAlbum { .. } | Fact::RestoreAlbum { .. } => {}
+            Fact::GiveUp { album } => self.album(album, |a| a.loose |= (admin || a.by == me) && a.year.is_none()),
             Fact::Seat { album, agent, proof } => {
                 if good(agent, &seat_words(album, &device), proof) {
                     self.seats.insert(*agent, device);

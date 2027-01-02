@@ -31,14 +31,15 @@ Info	వివరాలు
 Rename	పేరు మార్చు
 Take Off This Device	ఈ పరికరం నుండి తీసివేయి
 This frees {0}. The family keeps “{1}”, and you can get it back.	దీంతో {0} ఖాళీ అవుతుంది. “{1}” కుటుంబం వద్ద ఉంటుంది, మీరు తిరిగి తెచ్చుకోవచ్చు.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} ఫోటో అందరికీ కనిపించకుండా పోతుంది. అడ్మిన్‌లు 30 రోజులలోపు ఆల్బమ్‌ను తిరిగి తేవచ్చు.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} ఫోటోలు అందరికీ కనిపించకుండా పోతాయి. అడ్మిన్‌లు 30 రోజులలోపు ఆల్బమ్‌ను తిరిగి తేవచ్చు.
 Delete “{}” for Everybody?	“{}”ను అందరికీ తొలగించాలా?
+Pictures from others stay in the timeline.	ఇతరుల ఫోటోలు టైమ్‌లైన్‌లో ఉంటాయి.
+Cancel	రద్దు చేయి
+Only the Album	ఆల్బమ్ మాత్రమే
+Album and My Pictures	ఆల్బమ్ మరియు నా ఫోటోలు
 More	మరిన్ని
 Done	పూర్తయింది
 Name of the Album	ఆల్బమ్ పేరు
 Get “{}” Back?	“{}”ను తిరిగి తెచ్చుకోవాలా?
-Cancel	రద్దు చేయి
 Get It	తెచ్చుకో
 %-d %B %Y	%-d %B %Y
 Still Empty	ఇంకా ఖాళీగా ఉంది

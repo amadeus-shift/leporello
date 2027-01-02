@@ -4,7 +4,6 @@
     <string name="photos">Picha</string>
     <string name="albums">Albamu</string>
     <string name="family">Familia</string>
-    <string name="trip">Safari</string>
     <string name="trip_end">Mwisho wa %1$s</string>
     <string name="open">Fungua</string>
     <string name="close">Funga</string>
@@ -91,7 +90,7 @@
     <string name="delete">Futa</string>
     <string name="delete_why">Zitatoweka kwa kila mtu katika familia.</string>
     <string name="new_album">Albamu mpya</string>
-    <string name="new_album_what">Safari au tukio</string>
+    <string name="new_album_what">Safari, sherehe au mada</string>
     <string name="album_name">Jina la albamu</string>
     <string name="create_album">Unda albamu</string>
     <string name="fits_date">Inalingana na tarehe</string>
@@ -113,6 +112,9 @@
     <string name="done">Imekamilika</string>
     <string name="more">Zaidi</string>
     <string name="rename">Badilisha jina</string>
+    <string name="give_up_why">Picha za wengine zinabaki kwenye mfuatano wa muda.</string>
+    <string name="give_up">Albamu tu</string>
+    <string name="give_up_own">Albamu na picha zangu</string>
     <string name="delete_album_ask">Ufute “%1$s” kwa wote?</string>
     <string name="export">Hamisha</string>
     <string name="export_what">Ili kuchapisha au kuhifadhi</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Inaweka wazi %1$s</string>
     <string name="drop_ask">Uondoe kwenye simu hii?</string>
     <string name="drop_why">Hii inaweka wazi %1$s. Familia inabaki na “%2$s”, na unaweza kuirudisha.</string>
-    <string name="only_admin">Msimamizi tu</string>
     <string name="search">Tafuta</string>
     <string name="search_hint">Albamu, mwezi au mtu</string>
     <string name="remove_filter">Ondoa kichujio</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Ikionekana si sahihi, uliza.</string>
     <string name="was_removed">%1$s amemwondoa %2$s</string>
     <string name="and">%1$s na %2$s</string>
-    <string name="make_trip">Uifanye safari?</string>
+    <string name="make_album">Uifanye albamu?</string>
     <string name="head">Msimamizi mkuu</string>
     <string name="takeover">Ombi la kuchukua nafasi</string>
     <string name="take_over">Kuwa msimamizi mkuu</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Ufute picha %1$d kwa wote?</item>
         <item quantity="other">Ufute picha %1$d kwa wote?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">Picha %1$d itatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.</item>
-        <item quantity="other">Picha %1$d zitatoweka kwa wote. Wasimamizi wanaweza kurudisha albamu ndani ya siku 30.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">Kifaa %1$d</item>

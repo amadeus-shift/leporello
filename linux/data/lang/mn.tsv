@@ -31,14 +31,15 @@ Info	Мэдээлэл
 Rename	Нэр өөрчлөх
 Take Off This Device	Энэ төхөөрөмжөөс хасах
 This frees {0}. The family keeps “{1}”, and you can get it back.	Энэ нь {0} зай чөлөөлнө. “{1}” гэр бүлд хадгалагдана, та буцааж татаж болно.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} зураг бүгдэд алга болно. Админууд 30 хоногийн дотор цомгийг сэргээж чадна.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} зураг бүгдэд алга болно. Админууд 30 хоногийн дотор цомгийг сэргээж чадна.
 Delete “{}” for Everybody?	“{}”-г бүгдэд устгах уу?
+Pictures from others stay in the timeline.	Бусдын зургууд он цагийн дараалалд үлдэнэ.
+Cancel	Цуцлах
+Only the Album	Зөвхөн цомог
+Album and My Pictures	Цомог ба миний зургууд
 More	Бусад
 Done	Болсон
 Name of the Album	Цомгийн нэр
 Get “{}” Back?	“{}”-г буцааж татах уу?
-Cancel	Цуцлах
 Get It	Татах
 %-d %B %Y	%Y оны %B %-d
 Still Empty	Одоохондоо хоосон

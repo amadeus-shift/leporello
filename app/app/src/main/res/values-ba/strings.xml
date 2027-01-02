@@ -4,7 +4,6 @@
     <string name="photos">Фотолар</string>
     <string name="albums">Альбомдар</string>
     <string name="family">Ғаилә</string>
-    <string name="trip">Сәйәхәт</string>
     <string name="trip_end">%1$s – аҙағы</string>
     <string name="open">Асыу</string>
     <string name="close">Ябыу</string>
@@ -91,7 +90,7 @@
     <string name="delete">Юйыу</string>
     <string name="delete_why">Улар ғаиләләге һәр кем өсөн юҡҡа сыға.</string>
     <string name="new_album">Яңы альбом</string>
-    <string name="new_album_what">Сәйәхәт йәки ваҡиға</string>
+    <string name="new_album_what">Сәйәхәт, байрам йәки тема</string>
     <string name="album_name">Альбом исеме</string>
     <string name="create_album">Альбом булдырыу</string>
     <string name="fits_date">Датаға тап килә</string>
@@ -113,6 +112,9 @@
     <string name="done">Әҙер</string>
     <string name="more">Тағы</string>
     <string name="rename">Исемен үҙгәртеү</string>
+    <string name="give_up_why">Башҡаларҙың фотолары ваҡыт таҫмаһында ҡала.</string>
+    <string name="give_up">Альбом ғына</string>
+    <string name="give_up_own">Альбом һәм минең фотолар</string>
     <string name="delete_album_ask">“%1$s” һәр кем өсөн юйылһынмы?</string>
     <string name="export">Экспорт</string>
     <string name="export_what">Баҫтырыу йәки һаҡлау өсөн</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s урын бушата</string>
     <string name="drop_ask">Был телефондан алынһынмы?</string>
     <string name="drop_why">Был %1$s урын бушата. Ғаилә “%2$s” альбомын һаҡлай, һин уны кире ала алаһың.</string>
-    <string name="only_admin">Идарәсе булараҡ ҡына</string>
     <string name="search">Эҙләү</string>
     <string name="search_hint">Альбом, ай йәки кеше</string>
     <string name="remove_filter">Фильтрҙы алыу</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Был дөрөҫ түгел кеүек булһа, һора.</string>
     <string name="was_removed">%1$s %2$s исемле ағзаны сығарҙы</string>
     <string name="and">%1$s һәм %2$s</string>
-    <string name="make_trip">Быны сәйәхәт итәбеҙме?</string>
+    <string name="make_album">Быны альбом итәбеҙме?</string>
     <string name="head">Баш идарәсе</string>
     <string name="takeover">Вазифаны алыу һоралды</string>
     <string name="take_over">Баш идарәсе булыу</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d һүрәт һәр кем өсөн юйылһынмы?</item>
         <item quantity="other">%1$d һүрәт һәр кем өсөн юйылһынмы?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d һүрәт һәр кем өсөн юҡҡа сыға. Идарәселәр альбомды 30 көн эсендә кире ҡайтара ала.</item>
-        <item quantity="other">%1$d һүрәт һәр кем өсөн юҡҡа сыға. Идарәселәр альбомды 30 көн эсендә кире ҡайтара ала.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d ҡоролма</item>

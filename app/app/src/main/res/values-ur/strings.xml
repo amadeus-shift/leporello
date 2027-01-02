@@ -4,7 +4,6 @@
     <string name="photos">تصاویر</string>
     <string name="albums">البمز</string>
     <string name="family">خاندان</string>
-    <string name="trip">سفر</string>
     <string name="trip_end">%1$s کا اختتام</string>
     <string name="open">کھولیں</string>
     <string name="close">بند کریں</string>
@@ -91,7 +90,7 @@
     <string name="delete">حذف کریں</string>
     <string name="delete_why">یہ خاندان میں سب کے لیے غائب ہو جائیں گی۔</string>
     <string name="new_album">نیا البم</string>
-    <string name="new_album_what">سفر یا تقریب</string>
+    <string name="new_album_what">سفر، جشن یا موضوع</string>
     <string name="album_name">البم کا نام</string>
     <string name="create_album">البم بنائیں</string>
     <string name="fits_date">تاریخ سے ملتا ہے</string>
@@ -113,6 +112,9 @@
     <string name="done">ہو گیا</string>
     <string name="more">مزید</string>
     <string name="rename">نام بدلیں</string>
+    <string name="give_up_why">دوسروں کی تصاویر ٹائم لائن میں رہیں گی۔</string>
+    <string name="give_up">صرف البم</string>
+    <string name="give_up_own">البم اور میری تصاویر</string>
     <string name="delete_album_ask">“%1$s” سب کے لیے حذف کریں؟</string>
     <string name="export">برآمد کریں</string>
     <string name="export_what">چھاپنے یا محفوظ رکھنے کے لیے</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s خالی ہوگا</string>
     <string name="drop_ask">اس فون سے اتاریں؟</string>
     <string name="drop_why">اس سے %1$s خالی ہوگا۔ خاندان کے پاس “%2$s” رہے گا اور آپ اسے واپس لا سکتے ہیں۔</string>
-    <string name="only_admin">صرف ایڈمن کے طور پر</string>
     <string name="search">تلاش کریں</string>
     <string name="search_hint">البم، مہینہ یا شخص</string>
     <string name="remove_filter">فلٹر ہٹائیں</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">اگر یہ غلط لگے تو پوچھیں۔</string>
     <string name="was_removed">%1$s نے %2$s کو نکال دیا</string>
     <string name="and">%1$s اور %2$s</string>
-    <string name="make_trip">اسے سفر بنائیں؟</string>
+    <string name="make_album">اس کا البم بنائیں؟</string>
     <string name="head">مرکزی ایڈمن</string>
     <string name="takeover">ذمہ داری سنبھالنے کی درخواست</string>
     <string name="take_over">مرکزی ایڈمن بنیں</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d تصویر سب کے لیے حذف کریں؟</item>
         <item quantity="other">%1$d تصاویر سب کے لیے حذف کریں؟</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d تصویر سب کے لیے غائب ہو جائے گی۔ ایڈمن 30 دن تک البم واپس لا سکتے ہیں۔</item>
-        <item quantity="other">%1$d تصاویر سب کے لیے غائب ہو جائیں گی۔ ایڈمن 30 دن تک البم واپس لا سکتے ہیں۔</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d آلہ</item>

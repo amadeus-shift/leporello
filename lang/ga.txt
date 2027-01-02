@@ -1,7 +1,6 @@
 photos	Grianghraif
 albums	Albaim
 family	Teaghlach
-trip	Turas
 trip_end	Deireadh %1$s
 open	Oscail
 close	Dún
@@ -88,7 +87,7 @@ share	Comhroinn
 delete	Scrios
 delete_why	Imeoidh siad do gach duine sa teaghlach.
 new_album	Albam nua
-new_album_what	Turas nó ócáid
+new_album_what	Turas, ceiliúradh nó téama
 album_name	Ainm an albaim
 create_album	Cruthaigh albam
 fits_date	Oireann don dáta
@@ -117,7 +116,6 @@ drop	Bain den fhón seo
 drop_what	Saorann %1$s
 drop_ask	Bain den fhón seo?
 drop_why	Saorfaidh sé seo %1$s. Coinníonn an teaghlach “%2$s”, agus is féidir leat é a fháil ar ais.
-only_admin	Mar riarthóir amháin
 search	Cuardaigh
 search_hint	Albam, mí nó duine
 remove_filter	Bain an scagaire
@@ -210,7 +208,6 @@ new_device	Tá gléas nua ag %1$s
 new_device_why	Má tá cuma mhícheart air sin, fiafraigh.
 was_removed	Bhain %1$s %2$s amach
 and	%1$s agus %2$s
-make_trip	Déan turas de?
 head	Príomhriarthóir
 takeover	Iarradh an ról a ghlacadh
 take_over	Bí i do phríomhriarthóir
@@ -254,11 +251,6 @@ p_delete_ask.two	Scrios %1$d phictiúr do chách?
 p_delete_ask.few	Scrios %1$d phictiúr do chách?
 p_delete_ask.many	Scrios %1$d bpictiúr do chách?
 p_delete_ask.other	Scrios %1$d pictiúr do chách?
-p_delete_album_why.one	Imeoidh %1$d phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
-p_delete_album_why.two	Imeoidh %1$d phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
-p_delete_album_why.few	Imeoidh %1$d phictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
-p_delete_album_why.many	Imeoidh %1$d bpictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
-p_delete_album_why.other	Imeoidh %1$d pictiúr do chách. Is féidir le riarthóirí an t-albam a thabhairt ar ais ar feadh 30 lá.
 p_devices.one	%1$d ghléas
 p_devices.two	%1$d ghléas
 p_devices.few	%1$d ghléas
@@ -569,3 +561,10 @@ g_c1c100	Nuashonraigh
 g_10814f	Á nuashonrú. Osclóidh Leporello arís ina dhiaidh sin.
 g_6982fd	Níor éirigh leis an nuashonrú
 g_a61ab1	Bain den ghléas seo
+make_album	Déan albam de?
+give_up_why	Fanann grianghraif daoine eile san amlíne.
+give_up	An t-albam amháin
+give_up_own	An t-albam agus mo ghrianghraif
+g_099d55	Fanann grianghraif daoine eile san amlíne.
+g_704d52	An t-albam amháin
+g_dec841	An t-albam agus mo ghrianghraif

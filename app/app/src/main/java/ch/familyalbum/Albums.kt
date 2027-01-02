@@ -168,7 +168,7 @@ fun Empty(title: String, why: String, actions: @Composable () -> Unit) = BoxWith
 }
 
 @Composable
-fun AlbumPage(album: Album, isAdmin: Boolean, node: Node, previews: Previews, seen: Long?, open: (Screen) -> Unit, onPhoto: (Photo) -> Unit, back: () -> Unit) =
+fun AlbumPage(album: Album, node: Node, previews: Previews, seen: Long?, open: (Screen) -> Unit, onPhoto: (Photo) -> Unit, back: () -> Unit) =
     BoxWithConstraints(Modifier.background(MaterialTheme.colorScheme.background)) {
         val columns = columns(3, maxWidth)
         val rows = remember(album.photos, columns) { albumRows(album.id, album.photos, columns) }
@@ -235,7 +235,7 @@ fun AlbumPage(album: Album, isAdmin: Boolean, node: Node, previews: Previews, se
             picker.launch(PickVisualMediaRequest(PickVisualMedia.ImageAndVideo))
         }
         SelectionBar(selection, album.photos, node, previews, Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 16.dp))
-        if (menu) AlbumMenu(album, isAdmin, node, { open(Screen.Export(album.id)) }, back) { menu = false }
+        if (menu) AlbumMenu(album, node, { open(Screen.Export(album.id)) }, back) { menu = false }
         writing?.let { (day) ->
             Write(day?.let { date(it, "EEEE, d. MMMM") } ?: album.title, (if (day == null) album.text else album.days[day])?.text.orEmpty(), { writing = null }) { node.write(album.id, day, it) }
         }
@@ -280,10 +280,10 @@ private fun Write(title: String, before: String, close: () -> Unit, onDone: (Str
 }
 
 @Composable
-private fun AlbumMenu(album: Album, isAdmin: Boolean, node: Node, onExport: () -> Unit, gone: () -> Unit, close: () -> Unit) {
+private fun AlbumMenu(album: Album, node: Node, onExport: () -> Unit, gone: () -> Unit, close: () -> Unit) {
     var asking by rememberSaveable { mutableStateOf("") }
     var name by rememberSaveable { mutableStateOf(album.title) }
-    val count = if (isAdmin) 4 else 3
+    val count = if (album.mayDelete) 4 else 3
     when (asking) {
         "rename" -> Sheet(stringResource(R.string.rename), close) {
             val done = {
@@ -300,10 +300,8 @@ private fun AlbumMenu(album: Album, isAdmin: Boolean, node: Node, onExport: () -
             close()
             gone()
         }
-        "delete" -> Ask(
-            stringResource(R.string.delete_album_ask, album.title), pluralStringResource(R.plurals.delete_album_why, album.count, album.count), stringResource(R.string.delete_all), onNo = close,
-        ) {
-            node.delete(album.id)
+        "delete" -> AskGiveUp(album, close) { own ->
+            node.delete(album.id, own)
             close()
             gone()
         }
@@ -311,9 +309,20 @@ private fun AlbumMenu(album: Album, isAdmin: Boolean, node: Node, onExport: () -
             Choice(stringResource(R.string.export), stringResource(R.string.export_what), group(0, count), start = { Sign(Icons.upload) }) { close(); onExport() }
             Choice(stringResource(R.string.rename), null, group(1, count), start = { Sign(Icons.edit) }) { asking = "rename" }
             Choice(stringResource(R.string.drop), stringResource(R.string.drop_what, size(album.bytes)), group(2, count), start = { Sign(Icons.phone) }) { asking = "drop" }
-            if (isAdmin) Choice(stringResource(R.string.delete_all), stringResource(R.string.only_admin), group(3, count), start = { Sign(Icons.delete) }) { asking = "delete" }
+            if (album.mayDelete) Choice(stringResource(R.string.delete_all), null, group(3, count), start = { Sign(Icons.delete) }) { asking = "delete" }
         }
     }
+}
+
+/** Only the album, or one's own pictures with it. As elsewhere, more than one takes the lock of the phone. */
+@Composable
+private fun AskGiveUp(album: Album, no: () -> Unit, yes: (Boolean) -> Unit) {
+    val unlock = rememberUnlock()
+    val title = stringResource(R.string.delete_album_ask, album.title)
+    Ask(
+        title, stringResource(R.string.give_up_why), stringResource(R.string.give_up), onNo = no,
+        also = stringResource(R.string.give_up_own).takeIf { album.own > 0 }, onAlso = { if (album.own > 1) unlock(title, false) { yes(true) } else yes(true) },
+    ) { yes(false) }
 }
 
 @Composable

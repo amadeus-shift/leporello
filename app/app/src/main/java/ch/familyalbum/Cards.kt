@@ -122,7 +122,7 @@ private fun Waiting(blocks: List<Block>, albums: List<Album>, family: Family, no
         )
     }
 
-    TripCard(blocks, node, previews)
+    TripCard(node, previews)
 }
 
 @Composable
@@ -147,7 +147,9 @@ private fun UpdateCard() {
 
 /** Many pictures on days in a row without an album look like a trip. */
 @Composable
-private fun TripCard(blocks: List<Block>, node: Node, previews: Previews) {
+private fun TripCard(node: Node, previews: Previews) {
+    // Here single means without an album, so not as the timeline shows it.
+    val blocks by node.timeline.collectAsStateWithLifecycle()
     val prefs = Prefs(LocalContext.current)
     val scope = rememberCoroutineScope()
     var declined by remember { mutableLongStateOf(prefs.noTrip) }
@@ -159,7 +161,7 @@ private fun TripCard(blocks: List<Block>, node: Node, previews: Previews) {
         prefs.noTrip = declined
     }
     val span = "${range(photos.first().day, photos.last().day)} · ${pluralStringResource(R.plurals.pictures, photos.size, photos.size)}"
-    Card(stringResource(R.string.make_trip), span, picture = { Box(Modifier.size(56.dp)) { Preview(photos[photos.size / 3].id, previews, null, RoundedCornerShape(16.dp)) } }, close = ::away) { naming = true }
+    Card(stringResource(R.string.make_album), span, picture = { Box(Modifier.size(56.dp)) { Preview(photos[photos.size / 3].id, previews, null, RoundedCornerShape(16.dp)) } }, close = ::away) { naming = true }
     if (naming) {
         var name by rememberSaveable { mutableStateOf("") }
         val create = {

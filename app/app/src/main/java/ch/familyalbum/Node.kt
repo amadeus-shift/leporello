@@ -70,6 +70,10 @@ data class Album(
     val deleted: Instant? = null,
     /** Pictures of a year that belong to no album. */
     val year: Int? = null,
+    /** This person made it, or is an admin. */
+    val mayDelete: Boolean = false,
+    /** So many pictures in it are theirs. */
+    val own: Int = 0,
 ) {
     val bytes = away?.bytes ?: photos.sumOf { it.bytes }
     val count = away?.count ?: photos.size
@@ -207,7 +211,9 @@ interface Node {
 
     fun rename(album: Long, title: String)
 
-    fun delete(album: Long)
+
+    /** Its pictures stay in the timeline. With [own] this person takes theirs away as well, never those of others. */
+    fun delete(album: Long, own: Boolean)
 
     fun restore(album: Long)
     fun restore(photos: List<Long>)

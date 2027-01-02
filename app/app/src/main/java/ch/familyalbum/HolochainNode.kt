@@ -91,7 +91,7 @@ class HolochainNode(private val context: Context, private val servers: Servers) 
     @Volatile private var looking = false
     @Volatile private var hurrying = false
 
-    private fun pace(core: Core) = core.pace(if (looking) 1_000uL else if (hurrying) 2_000uL else 10_000uL)
+    private fun pace(core: Core) = core.pace(if (looking) 1_000uL else if (hurrying) 2_000uL else 60_000uL)
 
     override fun online() = act { it.online() }
 
@@ -131,7 +131,7 @@ class HolochainNode(private val context: Context, private val servers: Servers) 
                 a.cover, texts[null], texts.entries.mapNotNull { (day, text) -> day?.let { LocalDate.ofEpochDay(it.toLong()) to text } }.toMap(),
                 a.place is Whereabouts.Leaving,
                 (a.place as? Whereabouts.Away)?.let { Away(LocalDate.ofEpochDay(it.first.toLong()), LocalDate.ofEpochDay(it.last.toLong()), it.pictures.toInt(), it.bytes.toLong(), bitmap(it.cover)) },
-                a.deleted?.let(Instant::ofEpochMilli), a.year,
+                a.deleted?.let(Instant::ofEpochMilli), a.year, a.mayDelete, a.own.toInt(),
             )
         }
         val byId = albums.value.associateBy { it.id }
@@ -254,7 +254,7 @@ class HolochainNode(private val context: Context, private val servers: Servers) 
 
     override fun rename(album: Long, title: String) = act { it.renameAlbum(album, title) }
 
-    override fun delete(album: Long) = act { it.deleteAlbum(album) }
+    override fun delete(album: Long, own: Boolean) = act { it.deleteAlbum(album, own) }
 
     override fun restore(album: Long) = act { it.restoreAlbum(album) }
 

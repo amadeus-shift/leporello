@@ -82,6 +82,7 @@ fun SettingsPage(family: Family, albums: List<Album>, node: Node, open: (Screen)
         fun receive() {
             background = !background
             prefs.background = background
+            Keeper.start(context, node)
             Sync.plan(context)
         }
         if (!node.throughVolla) Choice(stringResource(R.string.background), stringResource(R.string.background_what), group(i++, count), end = { Switch(background, null) }) { receive() }

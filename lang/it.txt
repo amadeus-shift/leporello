@@ -164,3 +164,6 @@ g_c1c100	Aggiorna
 g_10814f	Aggiornamento in corso. Poi Leporello si riapre.
 g_6982fd	L’aggiornamento non è riuscito
 g_a61ab1	Togli da questo dispositivo
+g_099d55	Le foto degli altri restano nella cronologia.
+g_704d52	Solo l’album
+g_dec841	L’album e le mie foto

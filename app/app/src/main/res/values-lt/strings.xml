@@ -4,7 +4,6 @@
     <string name="photos">Nuotraukos</string>
     <string name="albums">Albumai</string>
     <string name="family">Šeima</string>
-    <string name="trip">Kelionė</string>
     <string name="trip_end">Pabaiga: %1$s</string>
     <string name="open">Atverti</string>
     <string name="close">Užverti</string>
@@ -91,7 +90,7 @@
     <string name="delete">Ištrinti</string>
     <string name="delete_why">Jos dings visiems šeimos nariams.</string>
     <string name="new_album">Naujas albumas</string>
-    <string name="new_album_what">Kelionė ar proga</string>
+    <string name="new_album_what">Kelionė, šventė ar tema</string>
     <string name="album_name">Albumo pavadinimas</string>
     <string name="create_album">Sukurti albumą</string>
     <string name="fits_date">Tinka pagal datą</string>
@@ -113,6 +112,9 @@
     <string name="done">Atlikta</string>
     <string name="more">Daugiau</string>
     <string name="rename">Pervadinti</string>
+    <string name="give_up_why">Kitų nuotraukos lieka laiko juostoje.</string>
+    <string name="give_up">Tik albumą</string>
+    <string name="give_up_own">Albumą ir mano nuotraukas</string>
     <string name="delete_album_ask">Ištrinti „%1$s“ visiems?</string>
     <string name="export">Eksportuoti</string>
     <string name="export_what">Spausdinti ar pasilikti</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Atlaisvins %1$s</string>
     <string name="drop_ask">Pašalinti iš šio telefono?</string>
     <string name="drop_why">Taip atsilaisvins %1$s. Šeima išsaugos „%2$s“, ir galėsi jį susigrąžinti.</string>
-    <string name="only_admin">Tik administratoriui</string>
     <string name="search">Ieškoti</string>
     <string name="search_hint">Albumas, mėnuo ar žmogus</string>
     <string name="remove_filter">Šalinti filtrą</string>
@@ -217,7 +218,7 @@
     <string name="new_device_why">Jei kas atrodo įtartina, paklausk.</string>
     <string name="was_removed">%1$s pašalino: %2$s</string>
     <string name="and">%1$s ir %2$s</string>
-    <string name="make_trip">Padaryti iš to kelionę?</string>
+    <string name="make_album">Padaryti iš to albumą?</string>
     <string name="head">Vyriausiasis administratorius</string>
     <string name="takeover">Prašoma perimti pareigas</string>
     <string name="take_over">Tapti vyriausiuoju administratoriumi</string>
@@ -266,12 +267,6 @@
         <item quantity="few">Ištrinti %1$d nuotraukas visiems?</item>
         <item quantity="many">Ištrinti %1$d nuotraukos visiems?</item>
         <item quantity="other">Ištrinti %1$d nuotraukų visiems?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d nuotrauka dings visiems. Administratoriai gali atkurti albumą 30 dienų.</item>
-        <item quantity="few">%1$d nuotraukos dings visiems. Administratoriai gali atkurti albumą 30 dienų.</item>
-        <item quantity="many">%1$d nuotraukos dings visiems. Administratoriai gali atkurti albumą 30 dienų.</item>
-        <item quantity="other">%1$d nuotraukų dings visiems. Administratoriai gali atkurti albumą 30 dienų.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d įrenginys</item>

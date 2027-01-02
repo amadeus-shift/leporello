@@ -5,6 +5,7 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
+import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
@@ -27,8 +28,11 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 import java.time.Instant
 import java.time.temporal.ChronoUnit
 
@@ -85,22 +89,16 @@ class Live(private val context: Context, private val node: Node, private val vis
             }
         } finally {
             node.hurry(false)
-            latest = null
-            context.stopService(Intent(context, Keeper::class.java))
+            if (!Keeper.wanted(context, node)) context.stopService(Intent(context, Keeper::class.java))
             manager.cancel(ID)
         }
     }
 
     private fun show(notification: Notification) {
-        latest = notification
         when {
             Keeper.running || Sync.running -> manager.notify(ID, notification)
             // Android only allows it from an app that is open.
-            visible() -> try {
-                context.startForegroundService(Intent(context, Keeper::class.java))
-            } catch (e: IllegalStateException) {
-                Log.i("FamilyAlbum", "cannot keep going: $e")
-            }
+            visible() -> Keeper.launch(context)
         }
     }
 
@@ -169,37 +167,82 @@ class Live(private val context: Context, private val node: Node, private val vis
         private const val SIZE = 96
         private const val FINE = 20
         private val ROCK = listOf(-12f, 0f, 12f, 0f)
-
-        @Volatile
-        var latest: Notification? = null
     }
 }
 
-/** As long as it runs Android lets the exchange go on behind other apps. */
+/**
+ * As long as it runs Android lets Leporello go on behind other apps. Without Volla Cloud it always runs, as nobody else could
+ * take in what the family sends. It holds no wake lock: the processor sleeps until something arrives.
+ */
 class Keeper : Service() {
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        val notification = Live.latest
-        // Android insists on a notification even if everything is over by now.
-        ServiceCompat.startForeground(
-            this, Live.ID, notification ?: NotificationCompat.Builder(this, "live").setSmallIcon(R.drawable.ic_notice).build(),
-            if (Build.VERSION.SDK_INT >= 29) ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC else 0,
-        )
+        val manager = getSystemService(NotificationManager::class.java)
+        // Out of the way: no sign at the top of the screen. The person may also switch it off, all goes on without it.
+        manager.createNotificationChannel(NotificationChannel(CHANNEL, getString(R.string.background), NotificationManager.IMPORTANCE_MIN).apply { setShowBadge(false) })
+        val open = PendingIntent.getActivity(this, ID, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
+        val notification = NotificationCompat.Builder(this, CHANNEL).setSmallIcon(R.drawable.ic_notice).setContentTitle(getString(R.string.background))
+            .setContentIntent(open).setOngoing(true).setSilent(true).setShowWhen(false).setVisibility(NotificationCompat.VISIBILITY_SECRET).build()
+        try {
+            ServiceCompat.startForeground(this, ID, notification, if (Build.VERSION.SDK_INT >= 34) ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE else 0)
+        } catch (e: IllegalStateException) {
+            // Android brought it back at a moment when it does not allow this. The next look in the background tries again.
+            Log.i("FamilyAlbum", "cannot stay: $e")
+            stopSelf()
+            return START_NOT_STICKY
+        }
         running = true
-        if (notification == null) stopSelf()
-        return START_NOT_STICKY
+        return START_STICKY
     }
-
-    /** Android's limit for one day is used up. */
-    override fun onTimeout(startId: Int, fgsType: Int) = stopSelf()
 
     override fun onDestroy() {
         running = false
     }
 
     companion object {
+        private const val ID = 2
+        private const val CHANNEL = "background"
+
         @Volatile
         var running = false
+            private set
+
+        /** Only with a family, and not if Volla Cloud does it or the person does not want it. */
+        fun wanted(context: Context, node: Node) = !node.throughVolla && Prefs(context).background && node.families.value.isNotEmpty()
+
+        /** Begins with the first family and ends with the last. */
+        fun follow(context: Context, node: Node) {
+            CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
+                node.families.map { it.isNotEmpty() }.distinctUntilChanged().collect { start(context, node) }
+            }
+        }
+
+        fun start(context: Context, node: Node) {
+            if (wanted(context, node)) { if (!running) launch(context) } else if (running) context.stopService(Intent(context, Keeper::class.java))
+        }
+
+        /** Android allows it while the app is open, and just after the phone was switched on or the app was updated. */
+        fun launch(context: Context) = try {
+            context.startForegroundService(Intent(context, Keeper::class.java))
+            Unit
+        } catch (e: IllegalStateException) {
+            Log.i("FamilyAlbum", "cannot stay: $e")
+            Unit
+        }
+    }
+}
+
+/** The phone was switched on, or the app was updated: back to work without being opened. */
+class Started : BroadcastReceiver() {
+    override fun onReceive(context: Context, intent: Intent) {
+        // Starting the process was enough to read the families; that takes a moment.
+        val wait = goAsync()
+        val node = (context.applicationContext as AlbumApp).node
+        CoroutineScope(Dispatchers.Default).launch {
+            withTimeoutOrNull(8_000) { node.families.first { it.isNotEmpty() } }
+            Keeper.start(context.applicationContext, node)
+            wait.finish()
+        }
     }
 }

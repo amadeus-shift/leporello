@@ -31,14 +31,15 @@ Info	Upplýsingar
 Rename	Endurnefna
 Take Off This Device	Fjarlægja úr þessu tæki
 This frees {0}. The family keeps “{1}”, and you can get it back.	Þetta losar {0}. Fjölskyldan heldur „{1}“ og þú getur sótt það aftur.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} mynd hverfur hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} myndir hverfa hjá öllum. Stjórnendur geta endurheimt albúmið í 30 daga.
 Delete “{}” for Everybody?	Eyða „{}“ hjá öllum?
+Pictures from others stay in the timeline.	Myndir annarra verða áfram á tímalínunni.
+Cancel	Hætta við
+Only the Album	Aðeins albúmið
+Album and My Pictures	Albúmið og myndirnar mínar
 More	Meira
 Done	Lokið
 Name of the Album	Heiti albúmsins
 Get “{}” Back?	Sækja „{}“ aftur?
-Cancel	Hætta við
 Get It	Sækja
 %-d %B %Y	%-d. %B %Y
 Still Empty	Enn tómt

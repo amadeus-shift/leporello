@@ -4,7 +4,6 @@
     <string name="photos">Зургууд</string>
     <string name="albums">Цомгууд</string>
     <string name="family">Гэр бүл</string>
-    <string name="trip">Аялал</string>
     <string name="trip_end">%1$s – төгсгөл</string>
     <string name="open">Нээх</string>
     <string name="close">Хаах</string>
@@ -91,7 +90,7 @@
     <string name="delete">Устгах</string>
     <string name="delete_why">Гэр бүлийн бүх хүнд алга болно.</string>
     <string name="new_album">Шинэ цомог</string>
-    <string name="new_album_what">Аялал эсвэл үйл явдал</string>
+    <string name="new_album_what">Аялал, баяр эсвэл сэдэв</string>
     <string name="album_name">Цомгийн нэр</string>
     <string name="create_album">Цомог үүсгэх</string>
     <string name="fits_date">Огноонд таарна</string>
@@ -113,6 +112,9 @@
     <string name="done">Болсон</string>
     <string name="more">Бусад</string>
     <string name="rename">Нэр өөрчлөх</string>
+    <string name="give_up_why">Бусдын зургууд он цагийн дараалалд үлдэнэ.</string>
+    <string name="give_up">Зөвхөн цомог</string>
+    <string name="give_up_own">Цомог ба миний зургууд</string>
     <string name="delete_album_ask">“%1$s”-г бүгдэд устгах уу?</string>
     <string name="export">Экспорт</string>
     <string name="export_what">Хэвлэх эсвэл хадгалах</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s зай чөлөөлнө</string>
     <string name="drop_ask">Энэ утаснаас хасах уу?</string>
     <string name="drop_why">Энэ нь %1$s зай чөлөөлнө. “%2$s” гэр бүлд хадгалагдана, та буцааж татаж болно.</string>
-    <string name="only_admin">Зөвхөн админ</string>
     <string name="search">Хайх</string>
     <string name="search_hint">Цомог, сар эсвэл хүн</string>
     <string name="remove_filter">Шүүлтүүр арилгах</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Буруу санагдвал асуугаарай.</string>
     <string name="was_removed">%1$s нь %2$s-г хаслаа</string>
     <string name="and">%1$s ба %2$s</string>
-    <string name="make_trip">Үүнийг аялал болгох уу?</string>
+    <string name="make_album">Үүнийг цомог болгох уу?</string>
     <string name="head">Ерөнхий админ</string>
     <string name="takeover">Эрх авах хүсэлт гарсан</string>
     <string name="take_over">Ерөнхий админ болох</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d зургийг бүгдэд устгах уу?</item>
         <item quantity="other">%1$d зургийг бүгдэд устгах уу?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d зураг бүгдэд алга болно. Админууд 30 хоногийн дотор цомгийг сэргээж чадна.</item>
-        <item quantity="other">%1$d зураг бүгдэд алга болно. Админууд 30 хоногийн дотор цомгийг сэргээж чадна.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d төхөөрөмж</item>

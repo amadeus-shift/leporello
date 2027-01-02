@@ -4,7 +4,6 @@
     <string name="photos">Argazkiak</string>
     <string name="albums">Albumak</string>
     <string name="family">Familia</string>
-    <string name="trip">Bidaia</string>
     <string name="trip_end">Amaiera: %1$s</string>
     <string name="open">Ireki</string>
     <string name="close">Itxi</string>
@@ -91,7 +90,7 @@
     <string name="delete">Ezabatu</string>
     <string name="delete_why">Familiako guztientzat desagertuko dira.</string>
     <string name="new_album">Album berria</string>
-    <string name="new_album_what">Bidaia edo ospakizuna</string>
+    <string name="new_album_what">Bidaia, festa edo gaia</string>
     <string name="album_name">Albumaren izena</string>
     <string name="create_album">Sortu albuma</string>
     <string name="fits_date">Datarekin bat dator</string>
@@ -113,6 +112,9 @@
     <string name="done">Eginda</string>
     <string name="more">Gehiago</string>
     <string name="rename">Aldatu izena</string>
+    <string name="give_up_why">Besteen argazkiak denbora-lerroan geratzen dira.</string>
+    <string name="give_up">Albuma soilik</string>
+    <string name="give_up_own">Albuma eta nire argazkiak</string>
     <string name="delete_album_ask">“%1$s” guztientzat ezabatu?</string>
     <string name="export">Esportatu</string>
     <string name="export_what">Inprimatzeko edo gordetzeko</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s askatzen ditu</string>
     <string name="drop_ask">Telefono honetatik kendu?</string>
     <string name="drop_why">Horrek %1$s askatuko ditu. Familiak “%2$s” gordeko du, eta berreskuratu ahal izango duzu.</string>
-    <string name="only_admin">Administratzaile gisa soilik</string>
     <string name="search">Bilatu</string>
     <string name="search_hint">Albuma, hilabetea edo pertsona</string>
     <string name="remove_filter">Kendu iragazkia</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Arraroa iruditzen bazaizu, galdetu.</string>
     <string name="was_removed">%1$s erabiltzaileak %2$s kendu du</string>
     <string name="and">%1$s eta %2$s</string>
-    <string name="make_trip">Bidaia bihurtu?</string>
+    <string name="make_album">Album bihurtu?</string>
     <string name="head">Administratzaile nagusia</string>
     <string name="takeover">Kargu-hartzea eskatuta</string>
     <string name="take_over">Izan administratzaile nagusi</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Irudi %1$d guztientzat ezabatu?</item>
         <item quantity="other">%1$d irudi guztientzat ezabatu?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">Irudi %1$d desagertuko da guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.</item>
-        <item quantity="other">%1$d irudi desagertuko dira guztientzat. Administratzaileek 30 egunez berreskura dezakete albuma.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">Gailu %1$d</item>

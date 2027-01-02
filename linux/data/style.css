@@ -9,6 +9,31 @@ button.tile { padding: 0; border-radius: 12px; }
 .write:focus-within { outline: 2px solid var(--accent-color); outline-offset: -2px; }
 button.emoji { padding: 2px 6px; min-height: 28px; min-width: 24px; }
 
+/* Somebody else's reaction floats up through the picture. */
+.cheer { animation: cheer 2.4s linear both; }
+.cheer-emoji { font-size: 96px; }
+.rise { animation: rise-0 1.9s linear both; }
+.rise-0 { font-size: 22px; animation-name: rise-0; animation-delay: 0s; }
+.rise-1 { font-size: 30px; animation-name: rise-1; animation-delay: 0.1s; }
+.rise-2 { font-size: 26px; animation-name: rise-2; animation-delay: 0.2s; }
+.rise-3 { font-size: 20px; animation-name: rise-3; animation-delay: 0.3s; }
+.rise-4 { font-size: 30px; animation-name: rise-4; animation-delay: 0.4s; }
+.rise-5 { font-size: 24px; animation-name: rise-5; animation-delay: 0.48s; }
+@keyframes cheer {
+  0% { transform: translate(-40px, 220px) rotate(-14deg) scale(0.5); opacity: 0; }
+  12% { transform: translate(-30px, 125px) rotate(-7deg) scale(0.65); opacity: 1; }
+  38% { transform: translate(-10px, 15px) rotate(1deg) scale(1); }
+  62% { transform: translate(10px, -15px) rotate(-1deg) scale(1); }
+  80% { transform: translate(24px, -75px) rotate(8deg) scale(1); opacity: 1; }
+  100% { transform: translate(40px, -220px) rotate(14deg) scale(1); opacity: 0; }
+}
+@keyframes rise-0 { 0% { transform: translate(-95px, 200px) rotate(12deg); opacity: 0; } 15% { opacity: 0.9; } 40% { transform: translate(-83px, 5px); } 60% { transform: translate(-107px, -45px); } 80% { opacity: 0.9; } 100% { transform: translate(-95px, -240px) rotate(-12deg); opacity: 0; } }
+@keyframes rise-1 { 0% { transform: translate(110px, 235px) rotate(-12deg); opacity: 0; } 15% { opacity: 0.9; } 40% { transform: translate(122px, 40px); } 60% { transform: translate(98px, -10px); } 80% { opacity: 0.9; } 100% { transform: translate(110px, -205px) rotate(12deg); opacity: 0; } }
+@keyframes rise-2 { 0% { transform: translate(-120px, 245px) rotate(12deg); opacity: 0; } 15% { opacity: 0.9; } 40% { transform: translate(-108px, 50px); } 60% { transform: translate(-132px, 0px); } 80% { opacity: 0.9; } 100% { transform: translate(-120px, -195px) rotate(-12deg); opacity: 0; } }
+@keyframes rise-3 { 0% { transform: translate(80px, 195px) rotate(-12deg); opacity: 0; } 15% { opacity: 0.9; } 40% { transform: translate(92px, 0px); } 60% { transform: translate(68px, -50px); } 80% { opacity: 0.9; } 100% { transform: translate(80px, -245px) rotate(12deg); opacity: 0; } }
+@keyframes rise-4 { 0% { transform: translate(-75px, 230px) rotate(12deg); opacity: 0; } 15% { opacity: 0.9; } 40% { transform: translate(-63px, 35px); } 60% { transform: translate(-87px, -15px); } 80% { opacity: 0.9; } 100% { transform: translate(-75px, -210px) rotate(-12deg); opacity: 0; } }
+@keyframes rise-5 { 0% { transform: translate(125px, 215px) rotate(-12deg); opacity: 0; } 15% { opacity: 0.9; } 40% { transform: translate(137px, 20px); } 60% { transform: translate(113px, -30px); } 80% { opacity: 0.9; } 100% { transform: translate(125px, -225px) rotate(12deg); opacity: 0; } }
+
 /* Each family has a colour of its own, as soon as there are several. */
 .family-0 { --family: var(--accent-bg-color); }
 .family-1 { --family: var(--accent-purple); }

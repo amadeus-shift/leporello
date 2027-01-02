@@ -31,14 +31,15 @@ Info	Маълумот
 Rename	Ивази ном
 Take Off This Device	Аз ин дастгоҳ бардоштан
 This frees {0}. The family keeps “{1}”, and you can get it back.	Ин {0} холӣ мекунад. «{1}» дар оила мемонад ва онро баргардонда метавонед.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} расм барои ҳама нест мешавад. Маъмурон метавонанд албомро дар давоми 30 рӯз баргардонанд.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} расм барои ҳама нест мешавад. Маъмурон метавонанд албомро дар давоми 30 рӯз баргардонанд.
 Delete “{}” for Everybody?	«{}» барои ҳама нест карда шавад?
+Pictures from others stay in the timeline.	Аксҳои дигарон дар хати вақт мемонанд.
+Cancel	Бекор кардан
+Only the Album	Танҳо албом
+Album and My Pictures	Албом ва аксҳои ман
 More	Боз
 Done	Тайёр
 Name of the Album	Номи албом
 Get “{}” Back?	«{}» баргардонда шавад?
-Cancel	Бекор кардан
 Get It	Боргирӣ кардан
 %-d %B %Y	%-d %B %Y
 Still Empty	Ҳанӯз холӣ аст

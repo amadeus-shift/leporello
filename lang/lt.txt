@@ -1,7 +1,6 @@
 photos	Nuotraukos
 albums	Albumai
 family	Šeima
-trip	Kelionė
 trip_end	Pabaiga: %1$s
 open	Atverti
 close	Užverti
@@ -88,7 +87,7 @@ share	Dalytis
 delete	Ištrinti
 delete_why	Jos dings visiems šeimos nariams.
 new_album	Naujas albumas
-new_album_what	Kelionė ar proga
+new_album_what	Kelionė, šventė ar tema
 album_name	Albumo pavadinimas
 create_album	Sukurti albumą
 fits_date	Tinka pagal datą
@@ -117,7 +116,6 @@ drop	Pašalinti iš šio telefono
 drop_what	Atlaisvins %1$s
 drop_ask	Pašalinti iš šio telefono?
 drop_why	Taip atsilaisvins %1$s. Šeima išsaugos „%2$s“, ir galėsi jį susigrąžinti.
-only_admin	Tik administratoriui
 search	Ieškoti
 search_hint	Albumas, mėnuo ar žmogus
 remove_filter	Šalinti filtrą
@@ -209,7 +207,6 @@ new_device	%1$s turi naują įrenginį
 new_device_why	Jei kas atrodo įtartina, paklausk.
 was_removed	%1$s pašalino: %2$s
 and	%1$s ir %2$s
-make_trip	Padaryti iš to kelionę?
 head	Vyriausiasis administratorius
 takeover	Prašoma perimti pareigas
 take_over	Tapti vyriausiuoju administratoriumi
@@ -247,10 +244,6 @@ p_delete_ask.one	Ištrinti %1$d nuotrauką visiems?
 p_delete_ask.few	Ištrinti %1$d nuotraukas visiems?
 p_delete_ask.many	Ištrinti %1$d nuotraukos visiems?
 p_delete_ask.other	Ištrinti %1$d nuotraukų visiems?
-p_delete_album_why.one	%1$d nuotrauka dings visiems. Administratoriai gali atkurti albumą 30 dienų.
-p_delete_album_why.few	%1$d nuotraukos dings visiems. Administratoriai gali atkurti albumą 30 dienų.
-p_delete_album_why.many	%1$d nuotraukos dings visiems. Administratoriai gali atkurti albumą 30 dienų.
-p_delete_album_why.other	%1$d nuotraukų dings visiems. Administratoriai gali atkurti albumą 30 dienų.
 p_devices.one	%1$d įrenginys
 p_devices.few	%1$d įrenginiai
 p_devices.many	%1$d įrenginio
@@ -547,3 +540,10 @@ g_c1c100	Atnaujinti
 g_10814f	Atnaujinama. Po to Leporello atsivers iš naujo.
 g_6982fd	Atnaujinti nepavyko
 g_a61ab1	Pašalinti iš šio įrenginio
+make_album	Padaryti iš to albumą?
+give_up_why	Kitų nuotraukos lieka laiko juostoje.
+give_up	Tik albumą
+give_up_own	Albumą ir mano nuotraukas
+g_099d55	Kitų nuotraukos lieka laiko juostoje.
+g_704d52	Tik albumą
+g_dec841	Albumą ir mano nuotraukas

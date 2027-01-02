@@ -1,7 +1,6 @@
 photos	Fotos
 albums	Álbums
 family	Familia
-trip	Viaxe
 trip_end	Fin de %1$s
 open	Abrir
 close	Pechar
@@ -88,7 +87,7 @@ share	Compartir
 delete	Eliminar
 delete_why	Desaparecerán para todos na familia.
 new_album	Novo álbum
-new_album_what	Viaxe ou ocasión
+new_album_what	Viaxe, festa ou tema
 album_name	Nome do álbum
 create_album	Crear álbum
 fits_date	Coincide coa data
@@ -117,7 +116,6 @@ drop	Quitar deste teléfono
 drop_what	Libera %1$s
 drop_ask	Quitar deste teléfono?
 drop_why	Isto libera %1$s. A familia conserva «%2$s» e podes recuperalo.
-only_admin	Só como administrador
 search	Buscar
 search_hint	Álbum, mes ou persoa
 remove_filter	Quitar o filtro
@@ -207,7 +205,6 @@ new_device	%1$s ten un dispositivo novo
 new_device_why	Se che parece raro, pregunta.
 was_removed	%1$s quitou a %2$s
 and	%1$s e %2$s
-make_trip	Facer disto unha viaxe?
 head	Administrador principal
 takeover	Relevo solicitado
 take_over	Ser administrador principal
@@ -233,8 +230,6 @@ p_add.one	Engadir %1$d imaxe
 p_add.other	Engadir %1$d imaxes
 p_delete_ask.one	Eliminar %1$d imaxe para todos?
 p_delete_ask.other	Eliminar %1$d imaxes para todos?
-p_delete_album_why.one	%1$d imaxe desaparece para todos. Os administradores poden recuperar o álbum durante 30 días.
-p_delete_album_why.other	%1$d imaxes desaparecen para todos. Os administradores poden recuperar o álbum durante 30 días.
 p_devices.one	%1$d dispositivo
 p_devices.other	%1$d dispositivos
 p_gone_in.one	Desaparece para sempre en %1$d día
@@ -503,3 +498,10 @@ g_c1c100	Actualizar
 g_10814f	Actualizando. Despois, Leporello abrirase de novo.
 g_6982fd	A actualización non funcionou
 g_a61ab1	Quitar deste dispositivo
+make_album	Facer disto un álbum?
+give_up_why	As fotos dos demais quedan na cronoloxía.
+give_up	Só o álbum
+give_up_own	O álbum e as miñas fotos
+g_099d55	As fotos dos demais quedan na cronoloxía.
+g_704d52	Só o álbum
+g_dec841	O álbum e as miñas fotos

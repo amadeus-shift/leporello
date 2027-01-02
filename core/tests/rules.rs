@@ -4,8 +4,9 @@ use family_album_core::family::*;
 use family_album_core::keys::DevicePublic;
 use family_album_core::original::Header;
 use family_album_core::signed::{comment_words, picture_words, seat_words, Signed};
-use family_album_core::{Agent, Hash};
+use family_album_core::{Agent, AlbumId, Hash};
 use ed25519_dalek::{Signer, SigningKey};
+use std::collections::BTreeMap;
 
 const MAMA: Agent = [1; 32];
 const PAPA: Agent = [2; 32];
@@ -333,9 +334,10 @@ fn album_rules() {
     items.push(album::Item { hash: [201; 32], author: seat_of(12), time: 111, fact: album::Fact::Moved { picture: mine, to: [8; 16], checksum: [1; 32] } });
     let mut all = Contents::replay(&family, items);
     assert_eq!(all.pictures.len(), 1);
-    all.let_go(|_, _| false);
+    all.let_go(&BTreeMap::new());
     assert_eq!(all.pictures.len(), 1, "not there yet, so it stays");
-    all.let_go(|to, sum| *to == [8; 16] && *sum == [1; 32]);
+    let there = Contents::replay(&family, vec![item(90, 12, 112, album::Fact::Picture(picture(1).into()))]);
+    all.let_go(&BTreeMap::from([([8; 16], there.arrived())]));
     assert!(all.pictures.is_empty());
 }
 
@@ -630,4 +632,56 @@ fn a_deleted_picture_comes_back_from_the_bin() {
     assert_eq!(with(vec![back(4, 11, 103)]), (1, 0, 1), "an admin");
     assert_eq!(with(vec![back(4, 12, 103), item(5, 11, 104, album::Fact::Delete { picture: one })]), (0, 1, 0), "and gone again");
     assert_eq!(with(vec![back(4, 12, 102 + 30 * day)]), (0, 1, 0), "too late");
+}
+
+#[test]
+fn whoever_made_an_album_or_an_admin_gives_it_up() {
+    let mut log = Log::three();
+    let (lina, papa, year) = ([7; 16], [8; 16], [9; 16]);
+    log.fact(LINA, 31, Fact::Album { id: lina, network: [5; 32], title: "Tessin".into(), year: None });
+    log.fact(PAPA, 31, Fact::Album { id: papa, network: [6; 32], title: "Garten".into(), year: None });
+    log.fact(LINA, 31, Fact::Album { id: year, network: [4; 32], title: String::new(), year: Some(2026) });
+    for album in [lina, papa, year] {
+        log.fact(LINA, 32, Fact::GiveUp { album });
+    }
+    let family = log.see(100);
+    assert!(family.albums[&lina].loose, "her own");
+    assert!(!family.albums[&papa].loose, "not that of somebody else");
+    assert!(!family.albums[&year].loose, "a year is no album");
+    assert!(family.albums.values().all(|a| a.deleted.is_none()), "the pictures stay");
+    log.fact(MAMA, 33, Fact::GiveUp { album: papa });
+    assert!(log.see(100).albums[&papa].loose, "an admin may");
+}
+
+#[test]
+fn a_moved_picture_is_in_one_place_only() {
+    let family = shared().see(100);
+    let (a, b, c) = ([21; 16], [22; 16], [23; 16]);
+    let put = |n, time| item(n, 12, time, album::Fact::Picture(picture(1).into()));
+    let copy = |n, time| item(n, 12, time, album::Fact::Picture(Picture { origin: Some((PAPA, 50)), signed: Some(sign(12, &picture_words(&[1; 32], &[1; 32]))), ..picture(1) }.into()));
+    let moved = |n, time, picture: u8, to| item(n, 12, time, album::Fact::Moved { picture: [picture; 32], to, checksum: [1; 32] });
+    let delete = |n, seat, picture: u8| item(n, seat, 90, album::Fact::Delete { picture: [picture; 32] });
+    // What each album shows, when all are read anew and when only the first one is.
+    let shown = |logs: Vec<(AlbumId, Vec<album::Item>)>| {
+        let read = |i: usize| Contents::replay(&family, logs[i].1.clone());
+        let mut all: Vec<Contents> = (0..logs.len()).map(read).collect();
+        for again in [None, Some(0), Some(0)] {
+            if let Some(i) = again {
+                all[i] = read(i);
+            }
+            let there: BTreeMap<_, _> = logs.iter().zip(&all).map(|((id, _), c)| (*id, c.arrived())).collect();
+            all.iter_mut().for_each(|c| c.let_go(&there));
+        }
+        all.iter().map(|c| c.pictures.len()).collect::<Vec<_>>()
+    };
+    assert_eq!(shown(vec![(a, vec![put(1, 50), moved(2, 60, 1, b)]), (b, vec![])]), [1, 0], "not there yet");
+    assert_eq!(shown(vec![(a, vec![put(1, 50), moved(2, 60, 1, b)]), (b, vec![copy(3, 60)])]), [0, 1]);
+    assert_eq!(shown(vec![(a, vec![put(1, 50), moved(2, 60, 1, b)]), (b, vec![copy(3, 60), delete(4, 12, 3)])]), [0, 0], "deleted there");
+    // Somebody else puts the same file there and deletes it.
+    let other = item(3, 13, 60, album::Fact::Picture(picture(1).into()));
+    assert_eq!(shown(vec![(a, vec![put(1, 50), moved(2, 60, 1, b)]), (b, vec![other, delete(4, 13, 3)])]), [1, 0], "it was not hers");
+    assert_eq!(shown(vec![(a, vec![put(1, 50), moved(2, 60, 1, b)]), (b, vec![copy(3, 60), moved(4, 70, 3, c)]), (c, vec![copy(5, 70)])]), [0, 0, 1], "and on");
+    for back in [0, 9] {
+        assert_eq!(shown(vec![(a, vec![put(1, 50), moved(2, 60, 1, b), copy(back, 70)]), (b, vec![copy(3, 60), moved(4, 70, 3, a)])]), [1, 0], "and back");
+    }
 }

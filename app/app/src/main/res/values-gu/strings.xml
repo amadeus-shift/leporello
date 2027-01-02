@@ -4,7 +4,6 @@
     <string name="photos">ફોટા</string>
     <string name="albums">આલ્બમ</string>
     <string name="family">પરિવાર</string>
-    <string name="trip">પ્રવાસ</string>
     <string name="trip_end">%1$sનો અંત</string>
     <string name="open">ખોલો</string>
     <string name="close">બંધ કરો</string>
@@ -91,7 +90,7 @@
     <string name="delete">ડિલીટ કરો</string>
     <string name="delete_why">તે પરિવારમાં બધા માટે ગાયબ થઈ જશે.</string>
     <string name="new_album">નવું આલ્બમ</string>
-    <string name="new_album_what">પ્રવાસ કે પ્રસંગ</string>
+    <string name="new_album_what">પ્રવાસ, ઉત્સવ કે વિષય</string>
     <string name="album_name">આલ્બમનું નામ</string>
     <string name="create_album">આલ્બમ બનાવો</string>
     <string name="fits_date">તારીખ સાથે મેળ ખાય છે</string>
@@ -113,6 +112,9 @@
     <string name="done">થઈ ગયું</string>
     <string name="more">વધુ</string>
     <string name="rename">નામ બદલો</string>
+    <string name="give_up_why">બીજાના ફોટા ટાઇમલાઇનમાં રહેશે.</string>
+    <string name="give_up">ફક્ત આલ્બમ</string>
+    <string name="give_up_own">આલ્બમ અને મારા ફોટા</string>
     <string name="delete_album_ask">બધા માટે “%1$s” ડિલીટ કરવું છે?</string>
     <string name="export">એક્સપોર્ટ કરો</string>
     <string name="export_what">છાપવા કે સાચવી રાખવા</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s ખાલી થશે</string>
     <string name="drop_ask">આ ફોનમાંથી હટાવવું છે?</string>
     <string name="drop_why">આનાથી %1$s ખાલી થશે. પરિવાર પાસે “%2$s” રહેશે અને તમે તેને પાછું લાવી શકશો.</string>
-    <string name="only_admin">ફક્ત એડમિન તરીકે</string>
     <string name="search">શોધો</string>
     <string name="search_hint">આલ્બમ, મહિનો કે વ્યક્તિ</string>
     <string name="remove_filter">ફિલ્ટર હટાવો</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">કંઈ ખોટું લાગે તો પૂછો.</string>
     <string name="was_removed">%1$sએ %2$sને કાઢ્યા</string>
     <string name="and">%1$s અને %2$s</string>
-    <string name="make_trip">આનો પ્રવાસ બનાવવો છે?</string>
+    <string name="make_album">આનું આલ્બમ બનાવવું છે?</string>
     <string name="head">મુખ્ય એડમિન</string>
     <string name="takeover">જવાબદારી લેવાની વિનંતી</string>
     <string name="take_over">મુખ્ય એડમિન બનો</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">બધા માટે %1$d ચિત્ર ડિલીટ કરવું છે?</item>
         <item quantity="other">બધા માટે %1$d ચિત્રો ડિલીટ કરવાં છે?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d ચિત્ર બધા માટે ગાયબ થશે. એડમિન 30 દિવસ સુધી આલ્બમ પાછું લાવી શકે છે.</item>
-        <item quantity="other">%1$d ચિત્રો બધા માટે ગાયબ થશે. એડમિન 30 દિવસ સુધી આલ્બમ પાછું લાવી શકે છે.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d ડિવાઇસ</item>

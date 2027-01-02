@@ -31,14 +31,15 @@ Info	Teave
 Rename	Nimeta ümber
 Take Off This Device	Eemalda sellest seadmest
 This frees {0}. The family keeps “{1}”, and you can get it back.	See vabastab {0}. Perele jääb „{1}“ alles ja saad selle tagasi tuua.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} pilt kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} pilti kaob kõigi jaoks. Administraatorid saavad albumi 30 päeva jooksul taastada.
 Delete “{}” for Everybody?	Kas kustutada „{}“ kõigi jaoks?
+Pictures from others stay in the timeline.	Teiste pildid jäävad ajajoonele.
+Cancel	Loobu
+Only the Album	Ainult album
+Album and My Pictures	Album ja minu pildid
 More	Veel
 Done	Valmis
 Name of the Album	Albumi nimi
 Get “{}” Back?	Kas tuua „{}“ tagasi?
-Cancel	Loobu
 Get It	Too tagasi
 %-d %B %Y	%-d. %B %Y
 Still Empty	Veel tühi

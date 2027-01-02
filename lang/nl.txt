@@ -1,7 +1,6 @@
 photos	Foto’s
 albums	Albums
 family	Familie
-trip	Reis
 trip_end	Einde van %1$s
 open	Openen
 close	Sluiten
@@ -88,7 +87,7 @@ share	Delen
 delete	Verwijderen
 delete_why	Ze verdwijnen voor iedereen in de familie.
 new_album	Nieuw album
-new_album_what	Reis of gelegenheid
+new_album_what	Reis, feest of thema
 album_name	Naam van het album
 create_album	Album maken
 fits_date	Past bij de datum
@@ -117,7 +116,6 @@ drop	Van deze telefoon halen
 drop_what	Maakt %1$s vrij
 drop_ask	Van deze telefoon halen?
 drop_why	Dit maakt %1$s vrij. De familie houdt ‘%2$s’ en je kunt het weer terughalen.
-only_admin	Alleen als beheerder
 search	Zoeken
 search_hint	Album, maand of persoon
 remove_filter	Filter verwijderen
@@ -207,7 +205,6 @@ new_device	%1$s heeft een nieuw apparaat
 new_device_why	Vraag het na als dat niet klopt.
 was_removed	%1$s heeft %2$s verwijderd
 and	%1$s en %2$s
-make_trip	Er een reis van maken?
 head	Hoofdbeheerder
 takeover	Overname aangevraagd
 take_over	Hoofdbeheerder worden
@@ -233,8 +230,6 @@ p_add.one	%1$d foto toevoegen
 p_add.other	%1$d foto’s toevoegen
 p_delete_ask.one	%1$d foto voor iedereen verwijderen?
 p_delete_ask.other	%1$d foto’s voor iedereen verwijderen?
-p_delete_album_why.one	%1$d foto verdwijnt voor iedereen. Beheerders kunnen het album nog 30 dagen terughalen.
-p_delete_album_why.other	%1$d foto’s verdwijnen voor iedereen. Beheerders kunnen het album nog 30 dagen terughalen.
 p_devices.one	%1$d apparaat
 p_devices.other	%1$d apparaten
 p_gone_in.one	Over %1$d dag definitief weg
@@ -503,3 +498,10 @@ g_c1c100	Bijwerken
 g_10814f	Wordt bijgewerkt. Daarna opent Leporello opnieuw.
 g_6982fd	Bijwerken is niet gelukt
 g_a61ab1	Van dit apparaat halen
+make_album	Er een album van maken?
+give_up_why	Foto’s van anderen blijven in de tijdlijn.
+give_up	Alleen het album
+give_up_own	Album en mijn foto’s
+g_099d55	Foto’s van anderen blijven in de tijdlijn.
+g_704d52	Alleen het album
+g_dec841	Album en mijn foto’s

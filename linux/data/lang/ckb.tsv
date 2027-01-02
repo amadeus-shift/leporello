@@ -31,14 +31,15 @@ Info	زانیاری
 Rename	ناو بگۆڕە
 Take Off This Device	لەم ئامێرە لایبە
 This frees {0}. The family keeps “{1}”, and you can get it back.	ئەمە {0} بەتاڵ دەکات. خێزان «{1}» دەهێڵێتەوە و دەتوانیت بیهێنیتەوە.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} وێنە بۆ هەمووان نامێنێت. بەڕێوەبەرەکان دەتوانن تا ٣٠ ڕۆژ ئەلبوومەکە بگەڕێننەوە.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} وێنە بۆ هەمووان نامێنن. بەڕێوەبەرەکان دەتوانن تا ٣٠ ڕۆژ ئەلبوومەکە بگەڕێننەوە.
 Delete “{}” for Everybody?	«{}» بۆ هەمووان بسڕێتەوە؟
+Pictures from others stay in the timeline.	وێنەکانی ئەوانی تر لە هێڵی کاتدا دەمێننەوە.
+Cancel	هەڵوەشاندنەوە
+Only the Album	تەنها ئەلبوومەکە
+Album and My Pictures	ئەلبووم و وێنەکانم
 More	زیاتر
 Done	تەواو
 Name of the Album	ناوی ئەلبووم
 Get “{}” Back?	«{}» بهێنرێتەوە؟
-Cancel	هەڵوەشاندنەوە
 Get It	بیهێنەرەوە
 %-d %B %Y	%-d %B %Y
 Still Empty	هێشتا بەتاڵە

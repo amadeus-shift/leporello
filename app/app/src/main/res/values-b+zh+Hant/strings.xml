@@ -4,7 +4,6 @@
     <string name="photos">照片</string>
     <string name="albums">相簿</string>
     <string name="family">家庭</string>
-    <string name="trip">旅行</string>
     <string name="trip_end">%1$s結束</string>
     <string name="open">展開</string>
     <string name="close">收合</string>
@@ -91,7 +90,7 @@
     <string name="delete">刪除</string>
     <string name="delete_why">全家人那裡都會消失。</string>
     <string name="new_album">新增相簿</string>
-    <string name="new_album_what">旅行或活動</string>
+    <string name="new_album_what">旅行、慶祝或主題</string>
     <string name="album_name">相簿名稱</string>
     <string name="create_album">建立相簿</string>
     <string name="fits_date">日期相符</string>
@@ -113,6 +112,9 @@
     <string name="done">完成</string>
     <string name="more">更多</string>
     <string name="rename">重新命名</string>
+    <string name="give_up_why">其他人的照片會留在時間軸。</string>
+    <string name="give_up">僅相簿</string>
+    <string name="give_up_own">相簿和我的照片</string>
     <string name="delete_album_ask">要為所有人刪除「%1$s」嗎？</string>
     <string name="export">匯出</string>
     <string name="export_what">用於列印或保存</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">釋出%1$s</string>
     <string name="drop_ask">要從這支手機移除嗎？</string>
     <string name="drop_why">將釋出%1$s。家庭仍保留「%2$s」，你可以隨時取回。</string>
-    <string name="only_admin">僅限管理員</string>
     <string name="search">搜尋</string>
     <string name="search_hint">相簿、月份或人物</string>
     <string name="remove_filter">移除篩選條件</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">如果覺得不對勁，請問一下本人。</string>
     <string name="was_removed">%1$s移除了%2$s</string>
     <string name="and">%1$s和%2$s</string>
-    <string name="make_trip">要把它們整理成一趟旅行嗎？</string>
+    <string name="make_album">要把它們整理成一本相簿嗎？</string>
     <string name="head">主要管理員</string>
     <string name="takeover">有人要求接任</string>
     <string name="take_over">成為主要管理員</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">要為所有人刪除%1$d張照片嗎？</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">%1$d張照片會在所有人那裡消失。管理員可在30天內還原相簿。</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">%1$d部裝置</item>

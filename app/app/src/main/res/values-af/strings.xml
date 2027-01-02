@@ -4,7 +4,6 @@
     <string name="photos">Foto\'s</string>
     <string name="albums">Albums</string>
     <string name="family">Familie</string>
-    <string name="trip">Reis</string>
     <string name="trip_end">Einde van %1$s</string>
     <string name="open">Maak oop</string>
     <string name="close">Maak toe</string>
@@ -91,7 +90,7 @@
     <string name="delete">Vee uit</string>
     <string name="delete_why">Hulle verdwyn vir almal in die familie.</string>
     <string name="new_album">Nuwe album</string>
-    <string name="new_album_what">Reis of geleentheid</string>
+    <string name="new_album_what">Reis, fees of tema</string>
     <string name="album_name">Naam van die album</string>
     <string name="create_album">Skep album</string>
     <string name="fits_date">Pas by die datum</string>
@@ -113,6 +112,9 @@
     <string name="done">Klaar</string>
     <string name="more">Meer</string>
     <string name="rename">Hernoem</string>
+    <string name="give_up_why">Foto\'s van ander bly in die tydlyn.</string>
+    <string name="give_up">Net die album</string>
+    <string name="give_up_own">Album en my foto\'s</string>
     <string name="delete_album_ask">Vee “%1$s” vir almal uit?</string>
     <string name="export">Voer uit</string>
     <string name="export_what">Om te druk of te hou</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Maak %1$s vry</string>
     <string name="drop_ask">Haal van hierdie foon af?</string>
     <string name="drop_why">Dit maak %1$s vry. Die familie hou “%2$s”, en jy kan dit terugkry.</string>
-    <string name="only_admin">Net as admin</string>
     <string name="search">Soek</string>
     <string name="search_hint">Album, maand of persoon</string>
     <string name="remove_filter">Verwyder filter</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">As dit verkeerd lyk, vra.</string>
     <string name="was_removed">%1$s het %2$s verwyder</string>
     <string name="and">%1$s en %2$s</string>
-    <string name="make_trip">Maak ’n reis daarvan?</string>
+    <string name="make_album">Maak ’n album daarvan?</string>
     <string name="head">Hoofadmin</string>
     <string name="takeover">Oorname aangevra</string>
     <string name="take_over">Word hoofadmin</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">Vee %1$d prent vir almal uit?</item>
         <item quantity="other">Vee %1$d prente vir almal uit?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d prent verdwyn vir almal. Admins kan die album vir 30 dae terugbring.</item>
-        <item quantity="other">%1$d prente verdwyn vir almal. Admins kan die album vir 30 dae terugbring.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d toestel</item>

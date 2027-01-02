@@ -31,14 +31,15 @@ Info	情報
 Rename	名前を変更
 Take Off This Device	この端末から外す
 This frees {0}. The family keeps “{1}”, and you can get it back.	{0}空きます。「{1}」は家族に残り、いつでも取り戻せます。
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	写真{}枚が全員の端末から消えます。管理者は30日以内ならアルバムを元に戻せます。
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	写真{}枚が全員の端末から消えます。管理者は30日以内ならアルバムを元に戻せます。
 Delete “{}” for Everybody?	「{}」を全員分削除しますか？
+Pictures from others stay in the timeline.	ほかの人の写真はタイムラインに残ります。
+Cancel	キャンセル
+Only the Album	アルバムのみ
+Album and My Pictures	アルバムと自分の写真
 More	もっと見る
 Done	完了
 Name of the Album	アルバム名
 Get “{}” Back?	「{}」を取り戻しますか？
-Cancel	キャンセル
 Get It	取り戻す
 %-d %B %Y	%Y年%-m月%-d日
 Still Empty	まだ空です

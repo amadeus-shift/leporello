@@ -31,14 +31,15 @@ Info	Məlumat
 Rename	Adını dəyiş
 Take Off This Device	Bu cihazdan çıxar
 This frees {0}. The family keeps “{1}”, and you can get it back.	Bu, {0} yer açır. “{1}” ailədə qalır və geri gətirə bilərsiniz.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} şəkil hamı üçün yox olacaq. Adminlər albomu 30 gün ərzində geri gətirə bilər.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} şəkil hamı üçün yox olacaq. Adminlər albomu 30 gün ərzində geri gətirə bilər.
 Delete “{}” for Everybody?	“{}” hamı üçün silinsin?
+Pictures from others stay in the timeline.	Başqalarının şəkilləri zaman xəttində qalır.
+Cancel	Ləğv et
+Only the Album	Yalnız albom
+Album and My Pictures	Albom və mənim şəkillərim
 More	Daha çox
 Done	Hazırdır
 Name of the Album	Albomun adı
 Get “{}” Back?	“{}” geri gətirilsin?
-Cancel	Ləğv et
 Get It	Endir
 %-d %B %Y	%-d %B %Y
 Still Empty	Hələ boşdur

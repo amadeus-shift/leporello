@@ -4,7 +4,6 @@
     <string name="photos">Фотосуреттер</string>
     <string name="albums">Альбомдар</string>
     <string name="family">Отбасы</string>
-    <string name="trip">Саяхат</string>
     <string name="trip_end">Соңы: %1$s</string>
     <string name="open">Ашу</string>
     <string name="close">Жабу</string>
@@ -91,7 +90,7 @@
     <string name="delete">Жою</string>
     <string name="delete_why">Олар отбасындағы барлық адамнан жоғалады.</string>
     <string name="new_album">Жаңа альбом</string>
-    <string name="new_album_what">Саяхат немесе оқиға</string>
+    <string name="new_album_what">Саяхат, мереке немесе тақырып</string>
     <string name="album_name">Альбом атауы</string>
     <string name="create_album">Альбом жасау</string>
     <string name="fits_date">Күніне сай келеді</string>
@@ -113,6 +112,9 @@
     <string name="done">Дайын</string>
     <string name="more">Тағы</string>
     <string name="rename">Атын өзгерту</string>
+    <string name="give_up_why">Басқалардың суреттері уақыт желісінде қалады.</string>
+    <string name="give_up">Тек альбом</string>
+    <string name="give_up_own">Альбом және менің суреттерім</string>
     <string name="delete_album_ask">«%1$s» барлығынан жойылсын ба?</string>
     <string name="export">Экспорттау</string>
     <string name="export_what">Басып шығару немесе сақтау үшін</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s босатады</string>
     <string name="drop_ask">Осы телефоннан алып тасталсын ба?</string>
     <string name="drop_why">Бұл %1$s босатады. «%2$s» отбасында қалады және оны қайтара аласыз.</string>
-    <string name="only_admin">Тек әкімші үшін</string>
     <string name="search">Іздеу</string>
     <string name="search_hint">Альбом, ай немесе адам</string>
     <string name="remove_filter">Сүзгіні алып тастау</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Күмәнді көрінсе, сұрап алыңыз.</string>
     <string name="was_removed">%1$s %2$s дегенді шығарды</string>
     <string name="and">%1$s және %2$s</string>
-    <string name="make_trip">Мұны саяхат ету керек пе?</string>
+    <string name="make_album">Мұны альбом ету керек пе?</string>
     <string name="head">Бас әкімші</string>
     <string name="takeover">Рөлді алу сұралды</string>
     <string name="take_over">Бас әкімші болу</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d сурет барлығынан жойылсын ба?</item>
         <item quantity="other">%1$d сурет барлығынан жойылсын ба?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d сурет барлығынан жоғалады. Әкімшілер альбомды 30 күн ішінде қайтара алады.</item>
-        <item quantity="other">%1$d сурет барлығынан жоғалады. Әкімшілер альбомды 30 күн ішінде қайтара алады.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d құрылғы</item>

@@ -31,14 +31,15 @@ Info	اطلاعات
 Rename	تغییر نام
 Take Off This Device	برداشتن از این دستگاه
 This frees {0}. The family keeps “{1}”, and you can get it back.	با این کار {0} آزاد می‌شود. خانواده «{1}» را نگه می‌دارد و می‌توانید دوباره دریافتش کنید.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} عکس برای همه ناپدید می‌شود. مدیران می‌توانند تا ۳۰ روز آلبوم را بازگردانند.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} عکس برای همه ناپدید می‌شود. مدیران می‌توانند تا ۳۰ روز آلبوم را بازگردانند.
 Delete “{}” for Everybody?	«{}» برای همه حذف شود؟
+Pictures from others stay in the timeline.	عکس‌های دیگران در خط زمان می‌مانند.
+Cancel	لغو
+Only the Album	فقط آلبوم
+Album and My Pictures	آلبوم و عکس‌های من
 More	بیشتر
 Done	انجام شد
 Name of the Album	نام آلبوم
 Get “{}” Back?	«{}» دوباره دریافت شود؟
-Cancel	لغو
 Get It	دریافت
 %-d %B %Y	%-d %B %Y
 Still Empty	هنوز خالی است

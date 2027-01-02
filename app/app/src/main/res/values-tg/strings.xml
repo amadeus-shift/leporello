@@ -4,7 +4,6 @@
     <string name="photos">Суратҳо</string>
     <string name="albums">Албомҳо</string>
     <string name="family">Оила</string>
-    <string name="trip">Сафар</string>
     <string name="trip_end">Анҷом: %1$s</string>
     <string name="open">Кушодан</string>
     <string name="close">Пӯшидан</string>
@@ -91,7 +90,7 @@
     <string name="delete">Нест кардан</string>
     <string name="delete_why">Онҳо барои ҳамаи аъзои оила нест мешаванд.</string>
     <string name="new_album">Албоми нав</string>
-    <string name="new_album_what">Сафар ё чорабинӣ</string>
+    <string name="new_album_what">Сафар, ҷашн ё мавзӯъ</string>
     <string name="album_name">Номи албом</string>
     <string name="create_album">Сохтани албом</string>
     <string name="fits_date">Ба сана мувофиқ аст</string>
@@ -113,6 +112,9 @@
     <string name="done">Тайёр</string>
     <string name="more">Боз</string>
     <string name="rename">Ивази ном</string>
+    <string name="give_up_why">Аксҳои дигарон дар хати вақт мемонанд.</string>
+    <string name="give_up">Танҳо албом</string>
+    <string name="give_up_own">Албом ва аксҳои ман</string>
     <string name="delete_album_ask">«%1$s» барои ҳама нест карда шавад?</string>
     <string name="export">Содирот</string>
     <string name="export_what">Барои чоп ё нигоҳ доштан</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">%1$s холӣ мекунад</string>
     <string name="drop_ask">Аз ин телефон бардошта шавад?</string>
     <string name="drop_why">Ин %1$s холӣ мекунад. «%2$s» дар оила мемонад ва онро баргардонда метавонед.</string>
-    <string name="only_admin">Танҳо барои маъмур</string>
     <string name="search">Ҷустуҷӯ</string>
     <string name="search_hint">Албом, моҳ ё шахс</string>
     <string name="remove_filter">Бардоштани филтр</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Агар шубҳанок намояд, пурсед.</string>
     <string name="was_removed">%1$s %2$s-ро хориҷ кард</string>
     <string name="and">%1$s ва %2$s</string>
-    <string name="make_trip">Аз ин сафар созем?</string>
+    <string name="make_album">Аз ин албом созем?</string>
     <string name="head">Сармаъмур</string>
     <string name="takeover">Гирифтани нақш дархост шуд</string>
     <string name="take_over">Сармаъмур шудан</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d расм барои ҳама нест карда шавад?</item>
         <item quantity="other">%1$d расм барои ҳама нест карда шавад?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d расм барои ҳама нест мешавад. Маъмурон метавонанд албомро дар давоми 30 рӯз баргардонанд.</item>
-        <item quantity="other">%1$d расм барои ҳама нест мешавад. Маъмурон метавонанд албомро дар давоми 30 рӯз баргардонанд.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d дастгоҳ</item>

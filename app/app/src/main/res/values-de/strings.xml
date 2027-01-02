@@ -2,7 +2,6 @@
     <string name="photos">Fotos</string>
     <string name="albums">Alben</string>
     <string name="family">Familie</string>
-    <string name="trip">Reise</string>
     <string name="trip_end">Ende %1$s</string>
     <string name="open">Aufklappen</string>
     <string name="close">Zuklappen</string>
@@ -89,7 +88,7 @@
     <string name="delete">Löschen</string>
     <string name="delete_why">Sie verschwinden bei allen in der Familie.</string>
     <string name="new_album">Neues Album</string>
-    <string name="new_album_what">Reise oder Anlass</string>
+    <string name="new_album_what">Reise, Fest oder Thema</string>
     <string name="album_name">Name des Albums</string>
     <string name="create_album">Album anlegen</string>
     <string name="fits_date">Passt zum Datum</string>
@@ -111,6 +110,9 @@
     <string name="done">Fertig</string>
     <string name="more">Mehr</string>
     <string name="rename">Umbenennen</string>
+    <string name="give_up_why">Die Bilder der anderen bleiben in der Zeitleiste.</string>
+    <string name="give_up">Nur das Album</string>
+    <string name="give_up_own">Album und meine Bilder</string>
     <string name="delete_album_ask">«%1$s» für alle löschen?</string>
     <string name="export">Exportieren</string>
     <string name="export_what">Zum Drucken oder Aufbewahren</string>
@@ -118,7 +120,6 @@
     <string name="drop_what">Macht %1$s frei</string>
     <string name="drop_ask">Vom Handy nehmen?</string>
     <string name="drop_why">%1$s werden frei. Die Familie behält «%2$s», und du kannst es wieder laden.</string>
-    <string name="only_admin">Nur als Admin</string>
     <string name="search">Suchen</string>
     <string name="search_hint">Album, Monat oder Person</string>
     <string name="remove_filter">Filter entfernen</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">Falls das nicht stimmt, frag nach.</string>
     <string name="was_removed">%1$s hat %2$s entfernt</string>
     <string name="and">%1$s und %2$s</string>
-    <string name="make_trip">Reise daraus machen?</string>
+    <string name="make_album">Album daraus machen?</string>
     <string name="head">Haupt-Admin</string>
     <string name="takeover">Übernahme beantragt</string>
     <string name="take_over">Haupt-Admin übernehmen</string>
@@ -251,10 +252,6 @@
     <plurals name="delete_ask">
         <item quantity="one">%1$d Bild für alle löschen?</item>
         <item quantity="other">%1$d Bilder für alle löschen?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d Bild verschwindet bei allen. Admins können das Album 30 Tage lang zurückholen.</item>
-        <item quantity="other">%1$d Bilder verschwinden bei allen. Admins können das Album 30 Tage lang zurückholen.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d Gerät</item>

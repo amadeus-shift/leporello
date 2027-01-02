@@ -132,6 +132,13 @@ pub struct Binned {
     pub time: i64,
 }
 
+/// See [`Contents::arrived`].
+#[derive(Default)]
+pub struct Arrived {
+    files: BTreeSet<[u8; 32]>,
+    bin: BTreeSet<([u8; 32], PersonId)>,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct Contents {
     pub pictures: BTreeMap<Hash, Shown>,
@@ -147,6 +154,8 @@ pub struct Contents {
     pub got: BTreeMap<Hash, BTreeSet<PersonId>>,
     /// Pictures that wait for their arrival in another album.
     pub moved: Vec<(Hash, AlbumId, [u8; 32])>,
+    /// The files that went on to another album. Whatever was moved here before has arrived all the same.
+    pub left: BTreeSet<[u8; 32]>,
     /// As in [`Family`], by key in this album.
     pub weighty: BTreeMap<Agent, Vec<Hash>>,
     pub unheard: Vec<(Agent, Hash)>,
@@ -262,15 +271,21 @@ impl Contents {
 
     /// The same file put in twice is shown once, the first one. Its comments come together.
     fn once(&mut self) {
-        let mut order: Vec<(i64, Hash, [u8; 32])> = self.pictures.iter().map(|(h, s)| (s.since, *h, s.picture.checksum)).collect();
+        let moved: BTreeSet<Hash> = self.moved.iter().map(|(hash, ..)| *hash).collect();
+        // One that came back counts, not the one that had gone, or both would be hidden.
+        let mut order: Vec<(bool, i64, Hash, [u8; 32])> = self.pictures.iter().map(|(h, s)| (s.picture.origin.is_none() || moved.contains(h), s.since, *h, s.picture.checksum)).collect();
         order.sort_unstable();
         let mut first: BTreeMap<[u8; 32], Hash> = BTreeMap::new();
-        for (_, hash, checksum) in order {
+        for (_, _, hash, checksum) in order {
             let kept = *first.entry(checksum).or_insert(hash);
             if kept != hash {
                 self.pictures.remove(&hash);
                 let got = self.got.remove(&hash).unwrap_or_default();
                 self.got.entry(kept).or_default().extend(got);
+                // What was said about it came back along with the other one.
+                if moved.contains(&hash) && !moved.contains(&kept) {
+                    continue;
+                }
                 for (who, emoji) in self.reactions.remove(&hash).unwrap_or_default() {
                     self.reactions.entry(kept).or_default().entry(who).or_insert(emoji);
                 }
@@ -282,17 +297,28 @@ impl Contents {
         }
     }
 
-    pub fn checksums(&self) -> BTreeSet<[u8; 32]> {
-        self.pictures.values().map(|p| p.picture.checksum).collect()
+    /// True if the file is here to stay, and not only until it has arrived elsewhere.
+    pub fn holds(&self, checksum: &[u8; 32]) -> bool {
+        self.pictures.iter().any(|(hash, p)| p.picture.checksum == *checksum && !self.moved.iter().any(|(moved, ..)| moved == hash))
+    }
+
+    /// Every file that is or was here. In the bin it only stands for that of the same person,
+    /// so that nobody makes a picture of somebody else disappear by deleting a copy of it.
+    pub fn arrived(&self) -> Arrived {
+        Arrived {
+            files: self.pictures.values().map(|p| p.picture.checksum).chain(self.left.iter().copied()).collect(),
+            bin: self.bin.values().map(|b| (b.shown.picture.checksum, b.shown.by)).collect(),
+        }
     }
 
     /// Hides pictures that have really arrived in the album they were moved to.
-    pub fn let_go(&mut self, arrived: impl Fn(&AlbumId, &[u8; 32]) -> bool) {
+    pub fn let_go(&mut self, arrived: &BTreeMap<AlbumId, Arrived>) {
         for (picture, to, checksum) in std::mem::take(&mut self.moved) {
-            let same = self.pictures.get(&picture).is_some_and(|p| p.picture.checksum == checksum);
-            if same && arrived(&to, &checksum) {
+            let Some(by) = self.pictures.get(&picture).filter(|p| p.picture.checksum == checksum).map(|p| p.by) else { continue };
+            if arrived.get(&to).is_some_and(|a| a.files.contains(&checksum) || a.bin.contains(&(checksum, by))) {
                 self.pictures.remove(&picture);
-            } else if same {
+                self.left.insert(checksum);
+            } else {
                 self.moved.push((picture, to, checksum));
             }
         }

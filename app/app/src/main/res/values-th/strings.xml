@@ -4,7 +4,6 @@
     <string name="photos">รูปภาพ</string>
     <string name="albums">อัลบั้ม</string>
     <string name="family">ครอบครัว</string>
-    <string name="trip">ทริป</string>
     <string name="trip_end">สิ้นสุด %1$s</string>
     <string name="open">เปิด</string>
     <string name="close">ปิด</string>
@@ -91,7 +90,7 @@
     <string name="delete">ลบ</string>
     <string name="delete_why">รูปจะหายไปสำหรับทุกคนในครอบครัว</string>
     <string name="new_album">อัลบั้มใหม่</string>
-    <string name="new_album_what">ทริปหรือโอกาสพิเศษ</string>
+    <string name="new_album_what">ทริป งานฉลอง หรือธีม</string>
     <string name="album_name">ชื่ออัลบั้ม</string>
     <string name="create_album">สร้างอัลบั้ม</string>
     <string name="fits_date">ตรงกับวันที่</string>
@@ -113,6 +112,9 @@
     <string name="done">เสร็จ</string>
     <string name="more">เพิ่มเติม</string>
     <string name="rename">เปลี่ยนชื่อ</string>
+    <string name="give_up_why">รูปของคนอื่นยังอยู่ในไทม์ไลน์</string>
+    <string name="give_up">เฉพาะอัลบั้ม</string>
+    <string name="give_up_own">อัลบั้มและรูปของฉัน</string>
     <string name="delete_album_ask">ลบ “%1$s” สำหรับทุกคนไหม</string>
     <string name="export">ส่งออก</string>
     <string name="export_what">เพื่อพิมพ์หรือเก็บไว้</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">ได้พื้นที่คืน %1$s</string>
     <string name="drop_ask">เอาออกจากโทรศัพท์นี้ไหม</string>
     <string name="drop_why">จะได้พื้นที่คืน %1$s ครอบครัวยังเก็บ “%2$s” ไว้ และคุณดึงกลับมาได้</string>
-    <string name="only_admin">เฉพาะผู้ดูแล</string>
     <string name="search">ค้นหา</string>
     <string name="search_hint">อัลบั้ม เดือน หรือคน</string>
     <string name="remove_filter">เอาตัวกรองออก</string>
@@ -214,7 +215,7 @@
     <string name="new_device_why">ถ้าดูแปลก ๆ ลองถามดู</string>
     <string name="was_removed">%1$s นำ %2$s ออกแล้ว</string>
     <string name="and">%1$s และ %2$s</string>
-    <string name="make_trip">ทำเป็นทริปไหม</string>
+    <string name="make_album">ทำเป็นอัลบั้มไหม</string>
     <string name="head">ผู้ดูแลหลัก</string>
     <string name="takeover">มีคำขอรับช่วงต่อ</string>
     <string name="take_over">เป็นผู้ดูแลหลัก</string>
@@ -245,9 +246,6 @@
     </plurals>
     <plurals name="delete_ask">
         <item quantity="other">ลบ %1$d รูปสำหรับทุกคนไหม</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="other">%1$d รูปจะหายไปสำหรับทุกคน ผู้ดูแลนำอัลบั้มกลับมาได้ภายใน 30 วัน</item>
     </plurals>
     <plurals name="devices">
         <item quantity="other">%1$d อุปกรณ์</item>

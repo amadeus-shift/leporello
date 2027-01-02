@@ -1,7 +1,6 @@
 photos	Fotos
 albums	Álbumes
 family	Familia
-trip	Viaje
 trip_end	Fin de %1$s
 open	Abrir
 close	Cerrar
@@ -88,7 +87,7 @@ share	Compartir
 delete	Eliminar
 delete_why	Desaparecen para toda la familia.
 new_album	Álbum nuevo
-new_album_what	Viaje u ocasión
+new_album_what	Viaje, fiesta o tema
 album_name	Nombre del álbum
 create_album	Crear álbum
 fits_date	Coincide con la fecha
@@ -117,7 +116,6 @@ drop	Quitar de este teléfono
 drop_what	Libera %1$s
 drop_ask	¿Quitar de este teléfono?
 drop_why	Así se liberan %1$s. La familia conserva «%2$s» y puedes recuperarlo.
-only_admin	Solo como administrador
 search	Buscar
 search_hint	Álbum, mes o persona
 remove_filter	Quitar filtro
@@ -208,7 +206,6 @@ new_device	%1$s tiene un dispositivo nuevo
 new_device_why	Si te parece raro, pregunta.
 was_removed	%1$s ha quitado a %2$s
 and	%1$s y %2$s
-make_trip	¿Convertirlo en un viaje?
 head	Administrador principal
 takeover	Relevo solicitado
 take_over	Ser administrador principal
@@ -240,9 +237,6 @@ p_add.other	Añadir %1$d fotos
 p_delete_ask.one	¿Eliminar %1$d foto para todos?
 p_delete_ask.many	¿Eliminar %1$d fotos para todos?
 p_delete_ask.other	¿Eliminar %1$d fotos para todos?
-p_delete_album_why.one	%1$d foto desaparece para todos. Los administradores pueden recuperar el álbum durante 30 días.
-p_delete_album_why.many	%1$d fotos desaparecen para todos. Los administradores pueden recuperar el álbum durante 30 días.
-p_delete_album_why.other	%1$d fotos desaparecen para todos. Los administradores pueden recuperar el álbum durante 30 días.
 p_devices.one	%1$d dispositivo
 p_devices.many	%1$d dispositivos
 p_devices.other	%1$d dispositivos
@@ -525,3 +519,10 @@ g_c1c100	Actualizar
 g_10814f	Actualizando. Después, Leporello se abrirá de nuevo.
 g_6982fd	La actualización ha fallado
 g_a61ab1	Quitar de este dispositivo
+make_album	¿Convertirlo en un álbum?
+give_up_why	Las fotos de los demás se quedan en la cronología.
+give_up	Solo el álbum
+give_up_own	El álbum y mis fotos
+g_099d55	Las fotos de los demás se quedan en la cronología.
+g_704d52	Solo el álbum
+g_dec841	El álbum y mis fotos

@@ -31,14 +31,15 @@ Info	Πληροφορίες
 Rename	Μετονομασία
 Take Off This Device	Αφαίρεση από αυτή τη συσκευή
 This frees {0}. The family keeps “{1}”, and you can get it back.	Ελευθερώνονται {0}. Η οικογένεια κρατά το «{1}» και μπορείτε να το επαναφέρετε.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} εικόνα εξαφανίζεται για όλους. Οι διαχειριστές μπορούν να επαναφέρουν το άλμπουμ για 30 ημέρες.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} εικόνες εξαφανίζονται για όλους. Οι διαχειριστές μπορούν να επαναφέρουν το άλμπουμ για 30 ημέρες.
 Delete “{}” for Everybody?	Διαγραφή «{}» για όλους;
+Pictures from others stay in the timeline.	Οι φωτογραφίες των άλλων μένουν στο χρονολόγιο.
+Cancel	Ακύρωση
+Only the Album	Μόνο το άλμπουμ
+Album and My Pictures	Το άλμπουμ και τις φωτογραφίες μου
 More	Περισσότερα
 Done	Τέλος
 Name of the Album	Όνομα άλμπουμ
 Get “{}” Back?	Να επανέλθει το «{}»;
-Cancel	Ακύρωση
 Get It	Επαναφορά
 %-d %B %Y	%-d %B %Y
 Still Empty	Ακόμη κενό

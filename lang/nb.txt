@@ -1,7 +1,6 @@
 photos	Bilder
 albums	Album
 family	Familie
-trip	Reise
 trip_end	Slutten på %1$s
 open	Åpne
 close	Lukk
@@ -88,7 +87,7 @@ share	Del
 delete	Slett
 delete_why	De forsvinner for alle i familien.
 new_album	Nytt album
-new_album_what	Reise eller anledning
+new_album_what	Reise, fest eller tema
 album_name	Navnet på albumet
 create_album	Opprett album
 fits_date	Passer til datoen
@@ -117,7 +116,6 @@ drop	Fjern fra denne telefonen
 drop_what	Frigjør %1$s
 drop_ask	Fjerne fra denne telefonen?
 drop_why	Dette frigjør %1$s. Familien beholder «%2$s», og du kan hente det igjen.
-only_admin	Bare som administrator
 search	Søk
 search_hint	Album, måned eller person
 remove_filter	Fjern filter
@@ -207,7 +205,6 @@ new_device	%1$s har en ny enhet
 new_device_why	Spør hvis det virker feil.
 was_removed	%1$s har fjernet %2$s
 and	%1$s og %2$s
-make_trip	Gjøre det til en reise?
 head	Hovedadministrator
 takeover	Overtakelse ønsket
 take_over	Bli hovedadministrator
@@ -233,8 +230,6 @@ p_add.one	Legg til %1$d bilde
 p_add.other	Legg til %1$d bilder
 p_delete_ask.one	Slette %1$d bilde for alle?
 p_delete_ask.other	Slette %1$d bilder for alle?
-p_delete_album_why.one	%1$d bilde forsvinner for alle. Administratorer kan hente tilbake albumet i 30 dager.
-p_delete_album_why.other	%1$d bilder forsvinner for alle. Administratorer kan hente tilbake albumet i 30 dager.
 p_devices.one	%1$d enhet
 p_devices.other	%1$d enheter
 p_gone_in.one	Borte for godt om %1$d dag
@@ -503,3 +498,10 @@ g_c1c100	Oppdater
 g_10814f	Oppdaterer. Leporello åpnes igjen etterpå.
 g_6982fd	Oppdateringen gikk ikke
 g_a61ab1	Fjern fra denne enheten
+make_album	Gjøre det til et album?
+give_up_why	De andres bilder blir på tidslinjen.
+give_up	Bare albumet
+give_up_own	Albumet og bildene mine
+g_099d55	De andres bilder blir på tidslinjen.
+g_704d52	Bare albumet
+g_dec841	Albumet og bildene mine

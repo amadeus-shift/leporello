@@ -385,9 +385,9 @@ impl State {
     }
 
     fn let_go(&mut self) {
-        let there: BTreeMap<AlbumId, _> = self.albums.iter().map(|(id, a)| (*id, a.contents.checksums())).collect();
+        let there: BTreeMap<AlbumId, _> = self.albums.iter().map(|(id, a)| (*id, a.contents.arrived())).collect();
         for open in self.albums.values_mut() {
-            open.contents.let_go(|to, sum| there.get(to).is_some_and(|sums| sums.contains(sum)));
+            open.contents.let_go(&there);
         }
     }
 
@@ -986,7 +986,7 @@ impl Engine {
             }
         }
         let checksum = sha.finish();
-        if self.see(|s| s.album(&album).is_some_and(|c| c.checksums().contains(&checksum))) {
+        if self.see(|s| s.album(&album).is_some_and(|c| c.holds(&checksum))) {
             return Ok(None);
         }
         file.rewind().map_err(fail)?;
@@ -1018,7 +1018,7 @@ impl Engine {
             Some((s.picture(&from, &picture)?.clone(), comments, s.album(&from)?.reactions.clone(), s.albums.get(&from)?.net.clone(), s.albums.get(&to)?.net.clone()))
         }).ok_or_else(missing)?;
         let checksum = shown.picture.checksum;
-        if !self.see(|s| s.album(&to).is_some_and(|c| c.checksums().contains(&checksum))) {
+        if !self.see(|s| s.album(&to).is_some_and(|c| c.holds(&checksum))) {
             // Same key and header, so the encrypted pieces can be handed on as they are.
             let mut copy = shown.picture.clone();
             for piece in &mut copy.pieces {

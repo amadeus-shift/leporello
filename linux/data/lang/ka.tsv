@@ -31,14 +31,15 @@ Info	ინფორმაცია
 Rename	სახელის შეცვლა
 Take Off This Device	ამ მოწყობილობიდან მოხსნა
 This frees {0}. The family keeps “{1}”, and you can get it back.	გათავისუფლდება {0}. „{1}“ ოჯახში დარჩება და შეგიძლია დაიბრუნო.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} სურათი ყველასთვის გაქრება. ადმინებს 30 დღის განმავლობაში შეუძლიათ ალბომის დაბრუნება.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} სურათი ყველასთვის გაქრება. ადმინებს 30 დღის განმავლობაში შეუძლიათ ალბომის დაბრუნება.
 Delete “{}” for Everybody?	წავშალოთ „{}“ ყველასთვის?
+Pictures from others stay in the timeline.	სხვების ფოტოები ქრონოლოგიაში რჩება.
+Cancel	გაუქმება
+Only the Album	მხოლოდ ალბომი
+Album and My Pictures	ალბომი და ჩემი ფოტოები
 More	მეტი
 Done	მზადაა
 Name of the Album	ალბომის სახელი
 Get “{}” Back?	დავაბრუნოთ „{}“?
-Cancel	გაუქმება
 Get It	ჩამოტვირთვა
 %-d %B %Y	%-d %B, %Y
 Still Empty	ჯერ ცარიელია

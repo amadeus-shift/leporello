@@ -26,6 +26,15 @@ class RowsTest {
     )
 
     @Test
+    fun aThemeStaysOnItsDaysAndATripTogether() {
+        val garden = Block.Trip(8, "Garten", 60, photos(60, 1, "2024-05-01") + photos(61, 1, "2026-08-04") + photos(0, 1, "2026-08-20"))
+        val spread = spread(blocks.take(2) + garden + trip + blocks.last())
+        assertEquals(listOf("m2026-08", "p0", "p5", "t7", "p61", "m2026-07", "p50", "m2024-05", "p60"), rows(spread, 3, emptySet()).map { it.key })
+        assertEquals((blocks + garden).photos().map { it.id }.toSet(), spread.photos().map { it.id }.toSet())
+        assertEquals(blocks, spread(blocks))
+    }
+
+    @Test
     fun noPhotoIsLostAndKeysAreUniqueAtEveryDensity() {
         val all = blocks.flatMap { if (it is Block.Single) it.photos else trip.photos }
         for (columns in 2..6) {

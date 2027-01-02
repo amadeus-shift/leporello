@@ -4,7 +4,6 @@
     <string name="photos">Фота</string>
     <string name="albums">Альбомы</string>
     <string name="family">Сям’я</string>
-    <string name="trip">Паездка</string>
     <string name="trip_end">Канец: %1$s</string>
     <string name="open">Адкрыць</string>
     <string name="close">Закрыць</string>
@@ -91,7 +90,7 @@
     <string name="delete">Выдаліць</string>
     <string name="delete_why">Яны знікнуць для ўсіх у сям’і.</string>
     <string name="new_album">Новы альбом</string>
-    <string name="new_album_what">Паездка ці падзея</string>
+    <string name="new_album_what">Паездка, свята ці тэма</string>
     <string name="album_name">Назва альбома</string>
     <string name="create_album">Стварыць альбом</string>
     <string name="fits_date">Падыходзіць па даце</string>
@@ -113,6 +112,9 @@
     <string name="done">Гатова</string>
     <string name="more">Яшчэ</string>
     <string name="rename">Перайменаваць</string>
+    <string name="give_up_why">Фота іншых застаюцца ў стужцы.</string>
+    <string name="give_up">Толькі альбом</string>
+    <string name="give_up_own">Альбом і мае фота</string>
     <string name="delete_album_ask">Выдаліць «%1$s» для ўсіх?</string>
     <string name="export">Экспартаваць</string>
     <string name="export_what">Для друку ці захавання</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Вызваліць %1$s</string>
     <string name="drop_ask">Прыбраць з гэтага тэлефона?</string>
     <string name="drop_why">Гэта вызваліць %1$s. «%2$s» застанецца ў сям’і, і яго можна вярнуць.</string>
-    <string name="only_admin">Толькі для адміністратара</string>
     <string name="search">Пошук</string>
     <string name="search_hint">Альбом, месяц ці чалавек</string>
     <string name="remove_filter">Прыбраць фільтр</string>
@@ -217,7 +218,7 @@
     <string name="new_device_why">Калі гэта дзіўна, спытай.</string>
     <string name="was_removed">%1$s выдаляе %2$s з сям’і</string>
     <string name="and">%1$s і %2$s</string>
-    <string name="make_trip">Зрабіць з гэтага паездку?</string>
+    <string name="make_album">Зрабіць з гэтага альбом?</string>
     <string name="head">Галоўны адміністратар</string>
     <string name="takeover">Запытана перадача ролі</string>
     <string name="take_over">Стаць галоўным адміністратарам</string>
@@ -266,12 +267,6 @@
         <item quantity="few">Выдаліць %1$d здымкі для ўсіх?</item>
         <item quantity="many">Выдаліць %1$d здымкаў для ўсіх?</item>
         <item quantity="other">Выдаліць %1$d здымка для ўсіх?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d здымак знікне для ўсіх. Адміністратары могуць вярнуць альбом на працягу 30 дзён.</item>
-        <item quantity="few">%1$d здымкі знікнуць для ўсіх. Адміністратары могуць вярнуць альбом на працягу 30 дзён.</item>
-        <item quantity="many">%1$d здымкаў знікнуць для ўсіх. Адміністратары могуць вярнуць альбом на працягу 30 дзён.</item>
-        <item quantity="other">%1$d здымка знікне для ўсіх. Адміністратары могуць вярнуць альбом на працягу 30 дзён.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d прылада</item>

@@ -4,7 +4,6 @@
     <string name="photos">Mga larawan</string>
     <string name="albums">Mga album</string>
     <string name="family">Pamilya</string>
-    <string name="trip">Biyahe</string>
     <string name="trip_end">Katapusan ng %1$s</string>
     <string name="open">Buksan</string>
     <string name="close">Isara</string>
@@ -91,7 +90,7 @@
     <string name="delete">I-delete</string>
     <string name="delete_why">Mawawala ang mga ito para sa lahat sa pamilya.</string>
     <string name="new_album">Bagong album</string>
-    <string name="new_album_what">Biyahe o okasyon</string>
+    <string name="new_album_what">Biyahe, pagdiriwang o tema</string>
     <string name="album_name">Pangalan ng album</string>
     <string name="create_album">Gumawa ng album</string>
     <string name="fits_date">Tugma sa petsa</string>
@@ -113,6 +112,9 @@
     <string name="done">Tapos na</string>
     <string name="more">Higit pa</string>
     <string name="rename">Palitan ang pangalan</string>
+    <string name="give_up_why">Mananatili sa timeline ang mga larawan ng iba.</string>
+    <string name="give_up">Ang album lang</string>
+    <string name="give_up_own">Album at mga larawan ko</string>
     <string name="delete_album_ask">I-delete ang “%1$s” para sa lahat?</string>
     <string name="export">I-export</string>
     <string name="export_what">Para i-print o itabi</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Magbabakante ng %1$s</string>
     <string name="drop_ask">Alisin sa teleponong ito?</string>
     <string name="drop_why">Magbabakante ito ng %1$s. Nasa pamilya pa rin ang “%2$s”, at puwede mo itong kunin ulit.</string>
-    <string name="only_admin">Admin lang</string>
     <string name="search">Maghanap</string>
     <string name="search_hint">Album, buwan o tao</string>
     <string name="remove_filter">Alisin ang filter</string>
@@ -215,7 +216,7 @@
     <string name="new_device_why">Kung parang mali, magtanong.</string>
     <string name="was_removed">Inalis ni %1$s si %2$s</string>
     <string name="and">%1$s at %2$s</string>
-    <string name="make_trip">Gawing biyahe?</string>
+    <string name="make_album">Gawing album?</string>
     <string name="head">Punong admin</string>
     <string name="takeover">May humihiling na pumalit</string>
     <string name="take_over">Maging punong admin</string>
@@ -252,10 +253,6 @@
     <plurals name="delete_ask">
         <item quantity="one">I-delete ang %1$d larawan para sa lahat?</item>
         <item quantity="other">I-delete ang %1$d larawan para sa lahat?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.</item>
-        <item quantity="other">%1$d larawan ang mawawala para sa lahat. Maibabalik ng mga admin ang album sa loob ng 30 araw.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d device</item>

@@ -4,7 +4,6 @@
     <string name="photos">Fotografije</string>
     <string name="albums">Albumi</string>
     <string name="family">Družina</string>
-    <string name="trip">Izlet</string>
     <string name="trip_end">Konec: %1$s</string>
     <string name="open">Odpri</string>
     <string name="close">Zapri</string>
@@ -91,7 +90,7 @@
     <string name="delete">Izbriši</string>
     <string name="delete_why">Izginejo vsem v družini.</string>
     <string name="new_album">Nov album</string>
-    <string name="new_album_what">Izlet ali priložnost</string>
+    <string name="new_album_what">Izlet, praznovanje ali tema</string>
     <string name="album_name">Ime albuma</string>
     <string name="create_album">Ustvari album</string>
     <string name="fits_date">Ustreza datumu</string>
@@ -113,6 +112,9 @@
     <string name="done">Končano</string>
     <string name="more">Več</string>
     <string name="rename">Preimenuj</string>
+    <string name="give_up_why">Slike drugih ostanejo na časovnici.</string>
+    <string name="give_up">Samo album</string>
+    <string name="give_up_own">Album in moje slike</string>
     <string name="delete_album_ask">Izbrišem »%1$s« za vse?</string>
     <string name="export">Izvozi</string>
     <string name="export_what">Za tisk ali za spomin</string>
@@ -120,7 +122,6 @@
     <string name="drop_what">Sprosti %1$s</string>
     <string name="drop_ask">Odstranim s tega telefona?</string>
     <string name="drop_why">To sprosti %1$s. Družina obdrži »%2$s« in lahko ga dobiš nazaj.</string>
-    <string name="only_admin">Samo kot skrbnik</string>
     <string name="search">Išči</string>
     <string name="search_hint">Album, mesec ali oseba</string>
     <string name="remove_filter">Odstrani filter</string>
@@ -217,7 +218,7 @@
     <string name="new_device_why">Če se ti zdi narobe, vprašaj.</string>
     <string name="was_removed">%1$s odstranjuje: %2$s</string>
     <string name="and">%1$s in %2$s</string>
-    <string name="make_trip">Naj bo to izlet?</string>
+    <string name="make_album">Naj bo to album?</string>
     <string name="head">Glavni skrbnik</string>
     <string name="takeover">Zahtevan prevzem</string>
     <string name="take_over">Postani glavni skrbnik</string>
@@ -266,12 +267,6 @@
         <item quantity="two">Izbrišem %1$d sliki za vse?</item>
         <item quantity="few">Izbrišem %1$d slike za vse?</item>
         <item quantity="other">Izbrišem %1$d slik za vse?</item>
-    </plurals>
-    <plurals name="delete_album_why">
-        <item quantity="one">%1$d slika izgine vsem. Skrbniki lahko album obnovijo še 30 dni.</item>
-        <item quantity="two">%1$d sliki izgineta vsem. Skrbniki lahko album obnovijo še 30 dni.</item>
-        <item quantity="few">%1$d slike izginejo vsem. Skrbniki lahko album obnovijo še 30 dni.</item>
-        <item quantity="other">%1$d slik izgine vsem. Skrbniki lahko album obnovijo še 30 dni.</item>
     </plurals>
     <plurals name="devices">
         <item quantity="one">%1$d naprava</item>

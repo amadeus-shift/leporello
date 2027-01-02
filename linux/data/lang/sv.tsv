@@ -31,14 +31,15 @@ Info	Info
 Rename	Byt namn
 Take Off This Device	Ta bort från den här enheten
 This frees {0}. The family keeps “{1}”, and you can get it back.	Det frigör {0}. Familjen behåller ”{1}” och du kan hämta tillbaka det.
-{} picture disappears for everyone. Admins can bring the album back for 30 days.	{} bild försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.
-{} pictures disappear for everyone. Admins can bring the album back for 30 days.	{} bilder försvinner för alla. Administratörer kan hämta tillbaka albumet i 30 dagar.
 Delete “{}” for Everybody?	Radera ”{}” för alla?
+Pictures from others stay in the timeline.	De andras bilder blir kvar på tidslinjen.
+Cancel	Avbryt
+Only the Album	Bara albumet
+Album and My Pictures	Albumet och mina bilder
 More	Mer
 Done	Klar
 Name of the Album	Albumets namn
 Get “{}” Back?	Hämta tillbaka ”{}”?
-Cancel	Avbryt
 Get It	Hämta
 %-d %B %Y	%-d %B %Y
 Still Empty	Tomt än

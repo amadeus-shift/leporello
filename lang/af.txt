@@ -1,7 +1,6 @@
 photos	Foto's
 albums	Albums
 family	Familie
-trip	Reis
 trip_end	Einde van %1$s
 open	Maak oop
 close	Maak toe
@@ -88,7 +87,7 @@ share	Deel
 delete	Vee uit
 delete_why	Hulle verdwyn vir almal in die familie.
 new_album	Nuwe album
-new_album_what	Reis of geleentheid
+new_album_what	Reis, fees of tema
 album_name	Naam van die album
 create_album	Skep album
 fits_date	Pas by die datum
@@ -117,7 +116,6 @@ drop	Haal van hierdie foon af
 drop_what	Maak %1$s vry
 drop_ask	Haal van hierdie foon af?
 drop_why	Dit maak %1$s vry. Die familie hou “%2$s”, en jy kan dit terugkry.
-only_admin	Net as admin
 search	Soek
 search_hint	Album, maand of persoon
 remove_filter	Verwyder filter
@@ -207,7 +205,6 @@ new_device	%1$s het ’n nuwe toestel
 new_device_why	As dit verkeerd lyk, vra.
 was_removed	%1$s het %2$s verwyder
 and	%1$s en %2$s
-make_trip	Maak ’n reis daarvan?
 head	Hoofadmin
 takeover	Oorname aangevra
 take_over	Word hoofadmin
@@ -233,8 +230,6 @@ p_add.one	Voeg %1$d prent by
 p_add.other	Voeg %1$d prente by
 p_delete_ask.one	Vee %1$d prent vir almal uit?
 p_delete_ask.other	Vee %1$d prente vir almal uit?
-p_delete_album_why.one	%1$d prent verdwyn vir almal. Admins kan die album vir 30 dae terugbring.
-p_delete_album_why.other	%1$d prente verdwyn vir almal. Admins kan die album vir 30 dae terugbring.
 p_devices.one	%1$d toestel
 p_devices.other	%1$d toestelle
 p_gone_in.one	Oor %1$d dag vir goed weg
@@ -503,3 +498,10 @@ g_c1c100	Werk by
 g_10814f	Werk tans by. Leporello maak daarna weer oop.
 g_6982fd	Die bywerking het nie gewerk nie
 g_a61ab1	Haal van hierdie toestel af
+make_album	Maak ’n album daarvan?
+give_up_why	Foto's van ander bly in die tydlyn.
+give_up	Net die album
+give_up_own	Album en my foto's
+g_099d55	Foto's van ander bly in die tydlyn.
+g_704d52	Net die album
+g_dec841	Album en my foto's
